@@ -77,7 +77,11 @@ function SearchBar({ onSearch, baseUrl }) {
                   <img
                     src={item.image_url}
                     srcSet={item.image_url_srcset}
+                    sizes="80px"
+                    width="80"
+                    height="80"
                     alt={item.name}
+                    crossOrigin="anonymous"
                     loading="lazy"
                     decoding="async"
                     className="w-20 h-auto rounded-t-xl"

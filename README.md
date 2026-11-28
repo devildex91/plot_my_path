@@ -903,6 +903,9 @@ img
 
 #### HTML tests 
 ---
+**All HTML code has been tested at https://validator.w3.org/ All tests have passed with no errors unless stated in the below explanation**
+
+The W3C validator reports an error because the Django Allauth form component generates a form element with an empty action="" attribute. This issue originates from the inherited Allauth UI template component and is not explicitly defined in my custom login template. The HTML specification recommends omitting the action attribute when the form should submit to the current page. This has been documented as a third-party template validation issue.
 [back to top](#plot-my-path)
 #### CSS tests 
 ---

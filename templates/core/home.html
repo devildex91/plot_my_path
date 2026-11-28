@@ -53,6 +53,7 @@
     <img
     src="{{ destination.get_image_url }}"
     srcset="{{ destination.get_image_url_srcset }}"
+    sizes="(max-width: 767px) calc(100vw - 32px), calc(50vw - 24px)
     alt="{{ destination.name }}"
     crossorigin="anonymous"
     loading="lazy"
