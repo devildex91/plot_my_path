@@ -21,7 +21,7 @@
   <div class="card bg-base-200 shadow-sm border border-primary">
     <div class="card-body">
 
-      <form action="" method="post" class="space-y-5">
+      <form  method="post" class="space-y-5">
         {% csrf_token %}
         {{ wizard.management_form }}
         {% if wizard.form.forms %}
