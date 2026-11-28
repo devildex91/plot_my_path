@@ -3,16 +3,20 @@ from django.urls import path
 from . import views
 
 urlpatterns = [
-    path("", views.CreateTripView.as_view(), name="organise_trip"),
+    path(
+        "",
+        views.CreateTripView.as_view(),
+        name="trip_builder",
+    ),
     path(
         "<int:trip_id>/itinerary/",
         views.itinerary_builder,
         name="itinerary_builder",
     ),
     path(
-        "my_trips/",
-        views.my_trips,
-        name="my_trips",
+        "upcoming_trips/",
+        views.upcoming_trips,
+        name="upcoming_trips",
     ),
     path("<int:trip_id>/delete/", views.delete_trip, name="delete_trip"),
     path(

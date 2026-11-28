@@ -87,7 +87,7 @@ class CreateTripView(LoginRequiredMixin, SessionWizardView):
 
 
 @login_required
-def my_trips(request):
+def upcoming_trips(request):
     """Render the signed-in user's trips, with the most recent start date first."""
     trips = request.user.trips.select_related("destination").order_by("-start_date")
     return render(request, "trips/upcoming_trips.html", {"trips": trips})
@@ -100,7 +100,7 @@ def delete_trip(request, trip_id):
     trip = get_object_or_404(Trip, id=trip_id, user=request.user)
     trip.delete()
     messages.success(request, "Trip deleted.")
-    return redirect("my_trips")
+    return redirect("upcoming_trips")
 
 
 @login_required

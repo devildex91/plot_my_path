@@ -259,7 +259,7 @@ class TripsViewTestBase(TestCase):
 class MyTripsViewTests(TripsViewTestBase):
     def setUp(self):
         super().setUp()
-        self.url = reverse("my_trips")
+        self.url = reverse("upcoming_trips")
 
     def test_login_is_required(self):
         self.client.logout()
@@ -285,7 +285,7 @@ class DeleteTripViewTests(TripsViewTestBase):
 
         self.assertRedirects(
             response,
-            reverse("my_trips"),
+            reverse("upcoming_trips"),
             fetch_redirect_response=False,
         )
         self.assertFalse(Trip.objects.filter(pk=self.trip.pk).exists())
@@ -579,7 +579,7 @@ class CreateTripViewTests(TestCase):
     def setUpTestData(cls):
         cls.user = User.objects.create_user(username="alice", password="pass12345")
         cls.destination = make_destination()
-        cls.url = reverse("organise_trip")
+        cls.url = reverse("trip_builder")
 
     def setUp(self):
         self.today = timezone.now().date()

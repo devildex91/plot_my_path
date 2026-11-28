@@ -323,6 +323,7 @@ class SearchDestinationsViewTests(LoggedInTestCase):
                 "description": "A place.",
                 "cost": "150.00",  # Decimal is serialised as a string
                 "image_url": "https://res.cloudinary.com/testcloud/image/upload/c_limit,w_1080,q_auto,f_auto/v1/paris",
+                "image_url_srcset": self.paris.get_image_url_srcset,
             },
         )
 

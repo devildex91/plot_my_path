@@ -444,33 +444,33 @@ Django, django-allauth, React, Vite (via django-vite), Tailwind CSS with daisyUI
 ---
 | User Story No | Implemented | Evidence or still to implement                                                                                                                                                                                                                                                                                                            |
 |---------------|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1             | Yes         |  [sign up evidence](../plot_my_path/static/images/readme-img/Account-onboarding-evidence-1.png),  [sign up fields](../plot_my_path/static/images/readme-img/Account-signup-evidence-2.png),  [account verification email](../plot_my_path/static/images/readme-img/account-verification-email.png)                                        |
-| 2             | Yes         | [landing page](../plot_my_path/static/images/readme-img/landing-page-us2.png), [onboarding page1](../plot_my_path/static/images/readme-img/onboarding1-us2.png), [onboarding page 2](../plot_my_path/static/images/readme-img/onboarding2-us2.png), [onboarding page 3](../plot_my_path/static/images/readme-img/onboarding3-us2.png)     |
-| 3             | Yes         | [hoempage greeting ](../plot_my_path/static/images/readme-img/homepage-greeting.png), [popular destinations on homepage](../plot_my_path/static/images/readme-img/homepage-popdestinations.png)                                                                                                                                           |
-| 4             | Yes         | [profile page](../plot_my_path/static/images/readme-img/profile-page.png)                                                                                                                                                                                                                                                                 |
-| 5             | yes         | [all destinations](../plot_my_path/static/images/readme-img/destinations-all.png), [continent filtered results ](../plot_my_path/static/images/readme-img/filtered-destinations.png)                                                                                                                                                      |
-| 6             | yes         | [empty search with no results ](../plot_my_path/static/images/readme-img/destination-empty-search.png), [search results after typing](../plot_my_path/static/images/readme-img/destination-search-results.png)                                                                                                                            |
-| 7             | yes         | [destination detail page](../plot_my_path/static/images/readme-img/destination-detail.png)                                                                                                                                                                                                                                                |
+| 1             | Yes         |  [sign up evidence](/static/images/readme-img/Account-onboarding-evidence-1.png),  [sign up fields](/static/images/readme-img/Account-signup-evidence-2.png),  [account verification email](/static/images/readme-img/account-verification-email.png)                                        |
+| 2             | Yes         | [landing page](/static/images/readme-img/landing-page-us2.png), [onboarding page1](/static/images/readme-img/onboarding1-us2.png), [onboarding page 2](/static/images/readme-img/onboarding2-us2.png), [onboarding page 3](/static/images/readme-img/onboarding3-us2.png)     |
+| 3             | Yes         | [hoempage greeting ](/static/images/readme-img/homepage-greeting.png), [popular destinations on homepage](/static/images/readme-img/homepage-popdestinations.png)                                                                                                                                           |
+| 4             | Yes         | [profile page](/static/images/readme-img/profile-page.png)                                                                                                                                                                                                                                                                 |
+| 5             | yes         | [all destinations](/static/images/readme-img/destinations-all.png), [continent filtered results ](/static/images/readme-img/filtered-destinations.png)                                                                                                                                                      |
+| 6             | yes         | [empty search with no results ](/static/images/readme-img/destination-empty-search.png), [search results after typing](/static/images/readme-img/destination-search-results.png)                                                                                                                            |
+| 7             | yes         | [destination detail page](/static/images/readme-img/destination-detail.png)                                                                                                                                                                                                                                                |
 | 8             | No          | Currently only shows brief description of attraction but backend data is in place for later development.                                                                                                                                                                                                                                  |
-| 9             | yes         | [favourite button ](../plot_my_path/static/images/readme-img/favourite-button.png), [saved destination page with no duplicates](../plot_my_path/static/images/readme-img/saved-destinations.png)                                                                                                                                          |
-| 10            | yes         | [saved destinations page ](../plot_my_path/static/images/readme-img/saved-destinations.png)                                                                                                                                                                                                                                               |
-| 11            | yes         | [wizard form page 1 ](../plot_my_path/static/images/readme-img/wizard-form-1.png), [wizard form page 2](../plot_my_path/static/images/readme-img/wizard-form-2.png), [wizard form page 3 ](../plot_my_path/static/images/readme-img/wizard-form-3.png), [waizard form page 4](../plot_my_path/static/images/readme-img/wizard-form-4.png) |
-| 12            | yes         | [if preferences are saved it will match interest in itinerary builder on both drop down and flag up once selected](../plot_my_path/static/images/readme-img/preferences-saved.png)                                                                                                                                                        |
-| 13            | yes         | [start date in past error ](../plot_my_path/static/images/readme-img/same-day-error.png), [end date before start date error ](../plot_my_path/static/images/readme-img/past-date-error.png), [no longer than one day error message](../plot_my_path/static/images/readme-img/end-date-error.png)                                          |
-| 14            | yes         | [profile redirect with message after free useage](../plot_my_path/static/images/readme-img/profile-page-warning.png)                                                                                                                                                                                                                      |
-| 15            | yes         | [trip page](../plot_my_path/static/images/readme-img/trips-page.png)                                                                                                                                                                                                                                                                      |
-| 16            | yes         | [deleting a trip warning ](../plot_my_path/static/images/readme-img/trip-deletion-1.png), [deleting a trip confirmation ](../plot_my_path/static/images/readme-img/trip-deletion-2.png)                                                                                                                                                         |
-| 17            | yes         | [days display on itinerary page](../plot_my_path/static/images/readme-img/itinerary-page-days.png)                                                                                                                                                                                                                                           |
-| 18            | yes         | [adding attraction](../plot_my_path/static/images/readme-img/adding-attraction.png), [no attraction selected error ](../plot_my_path/static/images/readme-img/no-attraction-error.png), [start time error message](../plot_my_path/static/images/readme-img/attraction-start-time-error.png)                                                       |
+| 9             | yes         | [favourite button ](/static/images/readme-img/favourite-button.png), [saved destination page with no duplicates](/static/images/readme-img/saved-destinations.png)                                                                                                                                          |
+| 10            | yes         | [saved destinations page ](/static/images/readme-img/saved-destinations.png)                                                                                                                                                                                                                                               |
+| 11            | yes         | [wizard form page 1 ](/static/images/readme-img/wizard-form-1.png), [wizard form page 2](/static/images/readme-img/wizard-form-2.png), [wizard form page 3 ](/static/images/readme-img/wizard-form-3.png), [waizard form page 4](/static/images/readme-img/wizard-form-4.png) |
+| 12            | yes         | [if preferences are saved it will match interest in itinerary builder on both drop down and flag up once selected](/static/images/readme-img/preferences-saved.png)                                                                                                                                                        |
+| 13            | yes         | [start date in past error ](/static/images/readme-img/same-day-error.png), [end date before start date error ](/static/images/readme-img/past-date-error.png), [no longer than one day error message](/static/images/readme-img/end-date-error.png)                                          |
+| 14            | yes         | [profile redirect with message after free useage](/static/images/readme-img/profile-page-warning.png)                                                                                                                                                                                                                      |
+| 15            | yes         | [trip page](/static/images/readme-img/trips-page.png)                                                                                                                                                                                                                                                                      |
+| 16            | yes         | [deleting a trip warning ](/static/images/readme-img/trip-deletion-1.png), [deleting a trip confirmation ](/static/images/readme-img/trip-deletion-2.png)                                                                                                                                                         |
+| 17            | yes         | [days display on itinerary page](/static/images/readme-img/itinerary-page-days.png)                                                                                                                                                                                                                                           |
+| 18            | yes         | [adding attraction](/static/images/readme-img/adding-attraction.png), [no attraction selected error ](/static/images/readme-img/no-attraction-error.png), [start time error message](/static/images/readme-img/attraction-start-time-error.png)                                                       |
 | 19            | no          | Currently can only remove activity, cannot update it. Feature to be added in later update                                                                                                                                                                                                                                                 |
-| 20            | yes         | [normal weather page](../plot_my_path/static/images/readme-img/weather.png), [no weather to display page](../plot_my_path/static/images/readme-img/no-weather.png)                                                                                                                                                                        |
+| 20            | yes         | [normal weather page](/static/images/readme-img/weather.png), [no weather to display page](/static/images/readme-img/no-weather.png)                                                                                                                                                                        |
 | 21            | yes         | Each trip is assigned to that users id so unless signed in as that user you do not even know if they have any trips planned let alone view them.                                                                                                                                                                                          |
-| 22            | yes         | [stripe payment page](../plot_my_path/static/images/readme-img/stripe-payment-page.png), [Cancel and refund button appears so that being charged twice is not an option as you cannot be redirected](../plot_my_path/static/images/readme-img/cancel-refund-button.png)                                                                         |
-| 23            | Yes         | [payment success page](../plot_my_path/static/images/readme-img/payment-success.png), [premium memnership badge](../plot_my_path/static/images/readme-img/premium-membership-profile.png)                                                                                                                                                       |
-| 24            | Yes         | [payment failed page](../plot_my_path/static/images/readme-img/payment-failed.png)                                                                                                                                                                                                                                                        |
-| 25            | Yes         | [cancel button](../plot_my_path/static/images/readme-img/cancel-refund-button.png), [cancel message](../plot_my_path/static/images/readme-img/cancel-message.png), [cancel message 2](../plot_my_path/static/images/readme-img/cancel-message2.png)-                                                                                      |
+| 22            | yes         | [stripe payment page](/static/images/readme-img/stripe-payment-page.png), [Cancel and refund button appears so that being charged twice is not an option as you cannot be redirected](/static/images/readme-img/cancel-refund-button.png)                                                                         |
+| 23            | Yes         | [payment success page](/static/images/readme-img/payment-success.png), [premium memnership badge](/static/images/readme-img/premium-membership-profile.png)                                                                                                                                                       |
+| 24            | Yes         | [payment failed page](/static/images/readme-img/payment-failed.png)                                                                                                                                                                                                                                                        |
+| 25            | Yes         | [cancel button](/static/images/readme-img/cancel-refund-button.png), [cancel message](/static/images/readme-img/cancel-message.png), [cancel message 2](/static/images/readme-img/cancel-message2.png)-                                                                                      |
 | 26            | No          | Comes up with matches your criteria but does not give any reasons. Will be added in a later update                                                                                                                                                                                                                                        |
-| 27            | Yes         | [contact form](../plot_my_path/static/images/readme-img/contact-form.png), [email confirmation](../plot_my_path/static/images/readme-img/email-confirmation.png)                                                                                                                                                                          |
+| 27            | Yes         | [contact form](/static/images/readme-img/contact-form.png), [email confirmation](/static/images/readme-img/email-confirmation.png)                                                                                                                                                                          |
 ---
 [back to top](#plot-my-path)
 ### Technologies used
@@ -506,8 +506,8 @@ Django, django-allauth, React, Vite (via django-vite), Tailwind CSS with daisyUI
 | First Test Score  | 78          | 100           | 96             | 91  |
 | Second Test Score | 100         | 100           | 96             | 100 |
 
-![Lighthouse mobile test 1](../plot_my_path/static/images/readme-img/landing-lighthouse-1.png)
-![Lighthouse mobile test 2](../plot_my_path/static/images/readme-img/landing-lighthouse-2.png)
+![Lighthouse mobile test 1](/static/images/readme-img/landing-lighthouse-1.png)
+![Lighthouse mobile test 2](/static/images/readme-img/landing-lighthouse-2.png)
 
 - The first round of mobile testing showed that the Best Practices score was being affected by a console error caused by a missing favicon.ico. I resolved this by creating the favicon, which removed the error.
 - I then compressed the landing page image and added meta descriptions to the page. Together, these changes raised the Performance score from 78 to 100 and the SEO score from 91 to 100.
@@ -519,7 +519,7 @@ Django, django-allauth, React, Vite (via django-vite), Tailwind CSS with daisyUI
 |------------------|-------------|---------------|----------------|-----|
 | First Test Score | 91          | 100           | 100            | 100 |
 
-![Lighthouse desktop test](../plot_my_path/static/images/readme-img/landing-desktop-lighthouse-1.png)
+![Lighthouse desktop test](/static/images/readme-img/landing-desktop-lighthouse-1.png)
 
 - Following the mobile testing, all necessary changes had already been applied, so the desktop test achieved 100 in every category except Performance. This was due to layout shifts caused by the page adapting between mobile and desktop views. As the score of 91 was already high, I decided no further changes to the page were necessary.
 
@@ -533,8 +533,8 @@ Django, django-allauth, React, Vite (via django-vite), Tailwind CSS with daisyUI
 | First Test Score  | 79          | 96            | 100            | 100 |
 | Second Test Score | 93          | 100           | 100            | 100 |
 
-![Lighthouse mobile test 1](../plot_my_path/static/images/readme-img/onboarding-lighthouse-1.png)
-![Lighthouse mobile test 2](../plot_my_path/static/images/readme-img/onboarding-lighthouse-2.png)
+![Lighthouse mobile test 1](/static/images/readme-img/onboarding-lighthouse-1.png)
+![Lighthouse mobile test 2](/static/images/readme-img/onboarding-lighthouse-2.png)
 
 - The first round of mobile testing showed that the MapLibre styles were being loaded on this page even though no map was displayed. All JavaScript runs through main.jsx, which statically imported the itinerary builder, so the builder, MapLibre and its stylesheet were bundled into every page.
 - To resolve this, I removed the static import from the top of main.jsx and replaced it with a dynamic import() inside the if (builder) block. The itinerary builder and its map code now only load on pages that use them, which raised the Performance score from 79 to 93.
@@ -546,7 +546,7 @@ Django, django-allauth, React, Vite (via django-vite), Tailwind CSS with daisyUI
 |------------------|-------------|---------------|----------------|-----|
 | First Test Score | 97          | 100           | 100            | 100 |
 
-![Lighthouse desktop test](../plot_my_path/static/images/readme-img/onboarding-desktop-lighthouse.png)
+![Lighthouse desktop test](/static/images/readme-img/onboarding-desktop-lighthouse.png)
 
 - As the mobile fixes had already been applied, the desktop test scored highly in every category. No further changes were needed.
 
@@ -560,9 +560,9 @@ Django, django-allauth, React, Vite (via django-vite), Tailwind CSS with daisyUI
 | Second Test Score | 99          | 93            | 100            | 100 |
 | Third Test Score  | 99          | 100           | 100            | 100 |
 
-![Lighthouse mobile test 1](../plot_my_path/static/images/readme-img/login-lighthouse-1.png)
-![Lighthouse mobile test 2](../plot_my_path/static/images/readme-img/login-lighthouse-2.png)
-![Lighthouse mobile test 3](../plot_my_path/static/images/readme-img/login-lighthouse-3.png)
+![Lighthouse mobile test 1](/static/images/readme-img/login-lighthouse-1.png)
+![Lighthouse mobile test 2](/static/images/readme-img/login-lighthouse-2.png)
+![Lighthouse mobile test 3](/static/images/readme-img/login-lighthouse-3.png)
 
 - After the first round of Lighthouse testing, the Accessibility score of 93 was caused by low-contrast text. I resolved this by removing the opacity from the affected text.
 - The second test showed two remaining issues: the page had no main landmark for screen readers, and some further text with 70% opacity was failing the contrast ratio check. This text was being styled by allauth UI, so I added a custom CSS rule targeting all form label text to override it.
@@ -576,7 +576,7 @@ Django, django-allauth, React, Vite (via django-vite), Tailwind CSS with daisyUI
 |------------------|-------------|---------------|----------------|-----|
 | First Test Score | 100         | 100           | 100            | 100 |
 
-![Lighthouse desktop test](../plot_my_path/static/images/readme-img/login-desktop-lighthouse.png)
+![Lighthouse desktop test](/static/images/readme-img/login-desktop-lighthouse.png)
 
 - As the mobile fixes had already been applied, the desktop test scored 100 in every category. No further changes were needed.
 
@@ -590,9 +590,9 @@ Django, django-allauth, React, Vite (via django-vite), Tailwind CSS with daisyUI
 | Second Test Score | 87          | 100           | 77             | 100 |
 | Third Test Score  | 93          | 100           | 100            | 100 |
 
-![Lighthouse mobile test 1](../plot_my_path/static/images/readme-img/home-lighthouse-1.png)
-![Lighthouse mobile test 2](../plot_my_path/static/images/readme-img/home-lighthouse-2.png)
-![Lighthouse mobile test 3](../plot_my_path/static/images/readme-img/home-lighthouse-3.png)
+![Lighthouse mobile test 1](/static/images/readme-img/home-lighthouse-1.png)
+![Lighthouse mobile test 2](/static/images/readme-img/home-lighthouse-2.png)
+![Lighthouse mobile test 3](/static/images/readme-img/home-lighthouse-3.png)
 
 - The first round of mobile testing showed that the main issues were image optimisation and a warning on the search bar input.
 - To address this, I added a preload for home_img in the head of the page and added a name to the search bar input to remove the warning. This cleared the search bar warning, but on retest the preload did not improve the scores enough and introduced a new warning of its own.
@@ -621,7 +621,7 @@ img
 |------------------|-------------|---------------|----------------|-----|
 | First Test Score | 100         | 100           | 100            | 100 |
 
-![Lighthouse desktop test](../plot_my_path/static/images/readme-img/home-desktop-lighthouse.png)
+![Lighthouse desktop test](/static/images/readme-img/home-desktop-lighthouse.png)
 
 - As the mobile fixes had already been applied, the desktop test scored highly in every category. No further changes were needed.
 
@@ -634,8 +634,8 @@ img
 | First Test Score  | 88          | 95            | 100            | 100 |
 | Second Test Score | 94          | 100           | 100            | 100 |
 
-![Lighthouse mobile test 1](../plot_my_path/static/images/readme-img/my-trips-lighthouse-1.png)
-![Lighthouse mobile test 2](../plot_my_path/static/images/readme-img/my-trips-lighthouse-2.png)
+![Lighthouse mobile test 1](/static/images/readme-img/my-trips-lighthouse-1.png)
+![Lighthouse mobile test 2](/static/images/readme-img/my-trips-lighthouse-2.png)
 
 - The first round of mobile testing showed that the images were lowering the Performance score because they were being downloaded at the wrong size.
 - To resolve this, I added sizes="(max-width: 767px) 100vw, 378px" to the img on the My Trips page, which raised the Performance score from 88 to 94.
@@ -659,8 +659,8 @@ img
 | First Test Score  | 93          | 100           | 100            | 100 |
 | Second Test Score | 97          | 100           | 100            | 100 |
 
-![Lighthouse mobile test 1](../plot_my_path/static/images/readme-img/destinations-lighthouse-1.png)
-![Lighthouse mobile test 2](../plot_my_path/static/images/readme-img/destinations-lighthouse-2.png)
+![Lighthouse mobile test 1](/static/images/readme-img/destinations-lighthouse-1.png)
+![Lighthouse mobile test 2](/static/images/readme-img/destinations-lighthouse-2.png)
 
 - Although the scores were already high, the first round of mobile testing showed the same image sizing issue that had occurred throughout testing.
 - To resolve this, I added the same sizes attribute used on the My Trips page to the img, which raised the Performance score from 93 to 97.
@@ -671,7 +671,7 @@ img
 |------------------|-------------|---------------|----------------|-----|
 | First Test Score | 100         | 100           | 100            | 100 |
 
-![Lighthouse desktop test](../plot_my_path/static/images/readme-img/destinations-desktop-lighthouse.png)
+![Lighthouse desktop test](/static/images/readme-img/destinations-desktop-lighthouse.png)
 
 - As the mobile fixes had already been applied, no further changes were needed for the desktop view.
 
@@ -684,8 +684,8 @@ img
 | First Test Score  | 97          | 92            | 100            | 100 |
 | Second Test Score | 96          | 100           | 100            | 100 |
 
-![Lighthouse mobile test 1](../plot_my_path/static/images/readme-img/destination-detail-lighthouse-1.png)
-![Lighthouse mobile test 2](../plot_my_path/static/images/readme-img/destination-detail-lighthouse-2.png)
+![Lighthouse mobile test 1](/static/images/readme-img/destination-detail-lighthouse-1.png)
+![Lighthouse mobile test 2](/static/images/readme-img/destination-detail-lighthouse-2.png)
 
 - The first round of mobile testing showed that the ARIA attributes on the favourite button were failing the Accessibility audit.
 - The aria-pressed value was being rendered with extra whitespace and line breaks, so it was not a valid true or false value. I moved the template logic onto a single line so the attribute renders exactly as true or false, which raised the Accessibility score from 92 to 100.
@@ -697,7 +697,7 @@ img
 |------------------|-------------|---------------|----------------|-----|
 | First Test Score | 99          | 100           | 100            | 100 |
 
-![Lighthouse desktop test](../plot_my_path/static/images/readme-img/destination-detail-desktop-lighthouse.png)
+![Lighthouse desktop test](/static/images/readme-img/destination-detail-desktop-lighthouse.png)
 
 - As the mobile fixes had already been applied, the desktop test passed first time and no further changes were needed.
 
@@ -711,7 +711,7 @@ img
 |------------------|-------------|---------------|----------------|-----|
 | First Test Score | 99          | 100           | 100            | 100 |
 
-![Lighthouse mobile test 1](../plot_my_path/static/images/readme-img/trip_builder-lighthouse-1.png)
+![Lighthouse mobile test 1](/static/images/readme-img/trip_builder-lighthouse-1.png)
 
 - As all of my pages inherit from base.html, the changes made while testing earlier pages were applied sitewide where possible. This is reflected in the scores, which were high on the first test for this page.
 - I also renamed the file to trip_builder and updated all links to the old filename, so that the name describes what the page does before anyone looks at the code.
@@ -722,7 +722,7 @@ img
 |------------------|-------------|---------------|----------------|-----|
 | First Test Score | 100         | 100           | 100            | 100 |
 
-![Lighthouse desktop test](../plot_my_path/static/images/readme-img/trip_builder-desktop-lighthouse.png)
+![Lighthouse desktop test](/static/images/readme-img/trip_builder-desktop-lighthouse.png)
 
 - As with the mobile tests, no further changes were required after testing.
 
@@ -734,7 +734,7 @@ img
 |------------------|-------------|---------------|----------------|-----|
 | First Test Score | 84          | 100           | 100            | 100 |
 
-![Lighthouse mobile test](../plot_my_path/static/images/readme-img/itinerary_builder-lighthouse-1.png)
+![Lighthouse mobile test](/static/images/readme-img/itinerary_builder-lighthouse-1.png)
 
 - The first round of mobile testing showed that the main factor affecting Performance was document request latency.
 - The site is hosted on Render's free tier, where server response time is outside of my control, so this was recorded as a known hosting limitation.
@@ -747,7 +747,7 @@ img
 |------------------|-------------|---------------|----------------|-----|
 | First Test Score | 99          | 100           | 100            | 100 |
 
-![Lighthouse desktop test](../plot_my_path/static/images/readme-img/itinerary-builder-desktop-lighthouse.png)
+![Lighthouse desktop test](/static/images/readme-img/itinerary-builder-desktop-lighthouse.png)
 
 - The desktop test scored 99, which supports the point that the mobile score was held back by document request latency and the throttled mobile conditions rather than the page itself. No further action was needed on this page.
 
@@ -760,8 +760,8 @@ img
 | First Test Score  | 99          | 95            | 100            | 100 |
 | Second Test Score | 99          | 100           | 100            | 100 |
 
-![Lighthouse mobile test 1](../plot_my_path/static/images/readme-img/profile-lighthouse-1.png)
-![Lighthouse mobile test 2](../plot_my_path/static/images/readme-img/profile-lighthouse-2.png)
+![Lighthouse mobile test 1](/static/images/readme-img/profile-lighthouse-1.png)
+![Lighthouse mobile test 2](/static/images/readme-img/profile-lighthouse-2.png)
 
 - The first round of mobile testing flagged the same contrast ratio problem on the cancel button that had appeared on a previous page.
 - To resolve this, I changed the button from btn-error btn-outline to a solid btn-error, which raised the Accessibility score from 95 to 100.
@@ -773,7 +773,7 @@ img
 |------------------|-------------|---------------|----------------|-----|
 | First Test Score | 100         | 100           | 100            | 100 |
 
-![Lighthouse desktop test](../plot_my_path/static/images/readme-img/profile-desktop-lighthouse.png)
+![Lighthouse desktop test](/static/images/readme-img/profile-desktop-lighthouse.png)
 
 - As the mobile fixes had already been applied, no further changes were needed for the desktop view.
 
@@ -787,9 +787,9 @@ img
 | Second Test Score | 78          | 98            | 100            | 100 |
 | Third Test Score  | 98          | 100           | 100            | 100 |
 
-![Lighthouse mobile test 1](../plot_my_path/static/images/readme-img/saved-destination-lighthouse-1.png)
-![Lighthouse mobile test 2](../plot_my_path/static/images/readme-img/saved-destination-lighthouse-2.png)
-![Lighthouse mobile test 3](../plot_my_path/static/images/readme-img/saved-destination-lighthouse-3.png)
+![Lighthouse mobile test 1](/static/images/readme-img/saved-destination-lighthouse-1.png)
+![Lighthouse mobile test 2](/static/images/readme-img/saved-destination-lighthouse-2.png)
+![Lighthouse mobile test 3](/static/images/readme-img/saved-destination-lighthouse-3.png)
 
 - The first round of mobile testing showed that when I updated get_image_url and get_image_url_srcset, I had not updated the images on this page. This caused both the Performance and Best Practices scores to drop, due to oversized images and third-party cookies.
 - I then updated the img and added the srcset, but did not update the sizes attribute, so the Performance score dropped to 78. The Best Practices score rose to 100 at this point, as the third-party cookie issue was resolved.
@@ -802,7 +802,7 @@ img
 |------------------|-------------|---------------|----------------|-----|
 | First Test Score | 100         | 100           | 100            | 100 |
 
-![Lighthouse desktop test](../plot_my_path/static/images/readme-img/saved-destination-desktop-lighthouse.png)
+![Lighthouse desktop test](/static/images/readme-img/saved-destination-desktop-lighthouse.png)
 
 - As the mobile fixes had already been applied, no further changes were needed for the desktop view.
 
@@ -816,9 +816,9 @@ img
 | Second Test Score | 97          | 93            | 100            | 100 |
 | Third Test Score  | 99          | 100           | 100            | 100 |
 
-![Lighthouse mobile test 1](../plot_my_path/static/images/readme-img/email-mobile-lighthouse-1.png)
-![Lighthouse mobile test 2](../plot_my_path/static/images/readme-img/email-mobile-lighthouse-2.png)
-![Lighthouse mobile test 3](../plot_my_path/static/images/readme-img/email-mobile-lighthouse-3.png)
+![Lighthouse mobile test 1](/static/images/readme-img/email-mobile-lighthouse-1.png)
+![Lighthouse mobile test 2](/static/images/readme-img/email-mobile-lighthouse-2.png)
+![Lighthouse mobile test 3](/static/images/readme-img/email-mobile-lighthouse-3.png)
 
 - After the first test, I noticed the remove button was still btn-error btn-outline, so I assumed this was causing the Accessibility issue. I changed it and retested, but the score stayed at 93, so this was not the cause.
 - On closer inspection, I found that the primary badge was a slightly lighter shade of blue than the primary colour, which gave it insufficient contrast. After correcting it, the Accessibility score rose from 93 to 100.
@@ -830,7 +830,7 @@ img
 |------------------|-------------|---------------|----------------|-----|
 | First Test Score | 100         | 100           | 100            | 100 |
 
-![Lighthouse desktop test](../plot_my_path/static/images/readme-img/email-desktop-lighthouse.png)
+![Lighthouse desktop test](/static/images/readme-img/email-desktop-lighthouse.png)
 
 - As the mobile fixes had already been applied, no further action was needed for the desktop view.
 
@@ -843,7 +843,7 @@ img
 |------------------|-------------|---------------|----------------|-----|
 | First Test Score | 99          | 100           | 100            | 100 |
 
-![Lighthouse mobile test](../plot_my_path/static/images/readme-img/password-change-lighthouse-1.png)
+![Lighthouse mobile test](/static/images/readme-img/password-change-lighthouse-1.png)
 
 - No actions were required.
 
@@ -853,7 +853,7 @@ img
 |------------------|-------------|---------------|----------------|-----|
 | First Test Score | 100         | 100           | 100            | 100 |
 
-![Lighthouse desktop test](../plot_my_path/static/images/readme-img/password-change-desktop-lighthouse.png)
+![Lighthouse desktop test](/static/images/readme-img/password-change-desktop-lighthouse.png)
 
 - No actions were required.
 
@@ -1341,11 +1341,11 @@ The CSP configuration is as follows:
 | `object-src 'none'`                               | Blocks potentially unsafe embedded objects such as Flash.                                                             |
 | `connect-src 'self' https://tiles.openfreemap.org` | Restricts network connections to the application and the OpenFreeMap tile service.                                   |
 
-![security test 1](../plot_my_path/static/images/readme-img/security-test-1.png)
+![security test 1](/static/images/readme-img/security-test-1.png)
  
  Having already carried out quite an extensive CSP policy the only error that flagged up following the first security test was the Strict Transport Security (HSTS) which had been set to one hour previously. THe recommended was one year which has since been adjusted and the second test below confirms that all tests passed. 
 
- ![security test 2](../plot_my_path/static/images/readme-img/security-test-2.png)
+ ![security test 2](/static/images/readme-img/security-test-2.png)
 
 Results 
 
@@ -1730,10 +1730,10 @@ Preserving test database for alias 'default'...
 ---
 | Theme   | Primary colour          | background colour     | Contrast Result | Evidence                                                                           |
 |---------|-------------------------|-----------------------|-----------------|------------------------------------------------------------------------------------|
-| Sunset  | primary(#FF865B)        | bg-base-100(#121C22)  | Pass            | [sunset-base-100](./static/images/readme-img/text-colour-bg-base-100-sunset.png)   |
-| Sunset  | primary(#FF865B)        | bg-baser-200(#0E171E) | Pass            | [sunset-base-200](./static/images/readme-img/text-colour-bg-base-200-sunset.png)   |
-| Fantasy | custom primary(#322EB5) | bg-base-100(#ffffff)  | Pass            | [fantasy-base-100](./static/images/readme-img/text-colour-bg-base-100-fantasy.png) |
-| Fantasy | custom-primary(#322EB5) | bg-base-200(#E8E8E8)  | Pass            | [fantasy-base-200](./static/images/readme-img/text-colour-bg-base-200-fantasy.png) |
+| Sunset  | primary(#FF865B)        | bg-base-100(#121C22)  | Pass            | [sunset-base-100](/static/images/readme-img/text-colour-bg-base-100-sunset.png)   |
+| Sunset  | primary(#FF865B)        | bg-baser-200(#0E171E) | Pass            | [sunset-base-200](/static/images/readme-img/text-colour-bg-base-200-sunset.png)   |
+| Fantasy | custom primary(#322EB5) | bg-base-100(#ffffff)  | Pass            | [fantasy-base-100](/static/images/readme-img/text-colour-bg-base-100-fantasy.png) |
+| Fantasy | custom-primary(#322EB5) | bg-base-200(#E8E8E8)  | Pass            | [fantasy-base-200](/static/images/readme-img/text-colour-bg-base-200-fantasy.png) |
 [back to top](#plot-my-path)
 #### Keyboard Accessibility tests 
 ---
