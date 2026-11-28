@@ -30,7 +30,7 @@
       {% for attraction in attractions %}
         <div class="card bg-base-200 w-full shadow-sm border border-primary">
           <figure class="aspect-[4/3]">
-            <img src="{{ attraction.get_image_url }}" srcset="{{ attraction.get_image_url_srcset }}"sizes="(max-width: 767px) 100vw, (max-width: 1024px) calc(50vw - 4px), 508px"  alt="{{ attraction.name }}" crossorigin="anonymous" loading="lazy" decoding="async" />
+            <img src="{{ attraction.get_image_url }}" srcset="{{ attraction.get_image_url_srcset }}" sizes="(max-width: 767px) 100vw, (max-width: 1024px) calc(50vw - 4px), 508px" alt="{{ attraction.name }}" crossorigin="anonymous" loading="lazy" decoding="async" />
           </figure>
           <div class="card-body">
             <h2 class="card-title text-xl font-bold">{{ attraction.name }}</h2>
