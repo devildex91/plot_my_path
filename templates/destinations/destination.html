@@ -14,7 +14,7 @@
             value="all"
             aria-label="All"
             {% if selected_continent == 'all' %}checked{% endif %}
-        />
+        >
 
         {% for continent in continents %}
             <input
@@ -24,7 +24,7 @@
                 value="{{ continent }}"
                 aria-label="{{ continent }}"
                 {% if selected_continent == continent %}checked{% endif %}
-            />
+            >
         {% endfor %}
 
     </div>
