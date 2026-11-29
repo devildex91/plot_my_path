@@ -935,6 +935,21 @@ img
 [back to top](#plot-my-path)
 #### CSS tests 
 ---
+**Non Tailwind CSS**
+---
+![non tailwind css](static/images/readme-img/css-without-tailwind.png)
+
+<p>
+    <a href="https://jigsaw.w3.org/css-validator/check/referer">
+        <img style="border:0;width:88px;height:31px"
+            src="https://jigsaw.w3.org/css-validator/images/vcss"
+            alt="Valid CSS!" />
+    
+
+**Tailwind CSS**
+---
+CSS verification does not recognise tailwind css and throws up the errors as shown in the screenshot below so could not be tested which is why i tested all of the non tailwind css seperatly as shown above which all passed with no errors. 
+![tailwind css](static/images/readme-img/tailwind-css.png)
 [back to top](#plot-my-path)
 #### Python code validation
 ---
