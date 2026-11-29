@@ -10,7 +10,7 @@
         {% for item in saved_destinations %}
           <div class="card bg-base-200 w-full shadow-sm border border-primary">
             <figure class="aspect-[4/3]">
-               <img src="{{ item.destination.get_image_url }}" sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, (max-width: 1279px) 33vw, 300px" srcset="{{ item.destination.get_image_url_srcset }}" alt="{{ item.destination }}" crossorigin="anonymous" loading="lazy" decoding="async" />
+               <img src="{{ item.destination.get_image_url }}" sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, (max-width: 1279px) 33vw, 300px" srcset="{{ item.destination.get_image_url_srcset }}" alt="{{ item.destination }}" crossorigin="anonymous" loading="lazy" decoding="async">
             </figure>
             <div class="card-body">
               <h2 class = "font-bold text-xl">{{ item.destination.name }}</h2>
