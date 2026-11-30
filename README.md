@@ -1831,9 +1831,124 @@ Preserving test database for alias 'default'...
 | Fantasy | custom primary(#322EB5) | bg-base-100(#ffffff)  | Pass            | [fantasy-base-100](/static/images/readme-img/text-colour-bg-base-100-fantasy.png) |
 | Fantasy | custom-primary(#322EB5) | bg-base-200(#E8E8E8)  | Pass            | [fantasy-base-200](/static/images/readme-img/text-colour-bg-base-200-fantasy.png) |
 [back to top](#plot-my-path)
-#### Keyboard Accessibility tests 
----
-[back to top](#plot-my-path)
+
+#### Keyboard Accessibility Testing
+
+Every page was tested using keyboard navigation only, with no mouse input. The keys used were:
+
+| Key | Purpose |
+|-----|---------|
+| Tab / Shift + Tab | Move forwards and backwards between interactive elements |
+| Enter | Activate links, buttons and form submissions |
+| Space | Toggle checkboxes and activate buttons |
+| Arrow keys | Move between options in radio groups, dropdowns and menus |
+
+### Results
+
+All pages and forms were easy to navigate by keyboard. Focus order follows the visual layout, and the focus indicator is clearly visible at every step, so the user always knows where they are on the page. No keyboard traps or unreachable elements were found.
+
+The screenshots below show the visible focus state on key features of select pages to show key functionality. Click a page to expand it.
+
+<details>
+<summary><strong>Landing Page</strong></summary>
+
+<br>
+
+![Keyboard focus visible on the landing page](static/images/readme-img/keyboard-accessibility-landing.png)
+
+</details>
+
+<details>
+<summary><strong>Onboarding</strong></summary>
+
+<br>
+
+![Keyboard focus visible on the onboarding page, step 1](static/images/readme-img/keyboard-accessibility-onboarding-1.png)
+![Keyboard focus visible on the onboarding page, step 2](static/images/readme-img/keyboard-accessibility-onboarding-2.png)
+
+</details>
+
+<details>
+<summary><strong>Sign In</strong></summary>
+
+<br>
+
+![Keyboard focus visible on the sign in page, view 1](static/images/readme-img/keyboard-accessibility-signin-1.png)
+![Keyboard focus visible on the sign in page, view 2](static/images/readme-img/keyboard-accessibility-signin-2.png)
+![Keyboard focus visible on the sign in page, view 3](static/images/readme-img/keyboard-accessibility-signin-3.png)
+![Keyboard focus visible on the sign in page, view 4](static/images/readme-img/keyboard-accessibility-signin-4.png)
+
+</details>
+
+<details>
+<summary><strong>Home</strong></summary>
+
+<br>
+
+![Keyboard focus visible on the home page, view 1](static/images/readme-img/keyboard-accessibility-home-2.png)
+![Keyboard focus visible on the home page, view 2](static/images/readme-img/keyboard-accessibility-home-3.png)
+
+</details>
+
+<details>
+<summary><strong>Destinations</strong></summary>
+
+<br>
+
+**Issue found and fixed:** the continent filter originally submitted on a change event, so every arrow key press reloaded the page and reset focus. I made two changes to the JavaScript:
+
+1. Replaced the change event with a click event, so mouse users still get instant filtering. Keyboard users could now move through the options, but could not apply a selection without the mouse.
+2. Added a keydown listener for the Enter key, so keyboard users can arrow to a continent and press Enter to apply the filter.
+
+The filter can now be fully operated by keyboard.
+
+![Keyboard focus visible on the continent filter](static/images/readme-img/keyboard-accessibility-destinations-1.png)
+![Keyboard focus visible on a destination card](static/images/readme-img/keyboard-accessibility-destinations-2.png)
+
+</details>
+
+<details>
+<summary><strong>Detail Page</strong></summary>
+
+<br>
+
+![Keyboard focus visible on the detail page](static/images/readme-img/keyboard-accessibility-detail-1.png)
+
+</details>
+
+<details>
+<summary><strong>Itinerary Builder</strong></summary>
+
+<br>
+
+![Keyboard focus visible on the itinerary builder](static/images/readme-img/keyboard-accessibility-itinerary-builder-1.png)
+
+</details>
+
+<details>
+<summary><strong>Trip Planner</strong></summary>
+
+<br>
+
+![Keyboard focus visible on the trip planner, view 1](static/images/readme-img/keyboard-accessibility-trip-planner-1.png)
+![Keyboard focus visible on the trip planner, view 2](static/images/readme-img/keyboard-accessibility-trip-planner-2.png)
+![Keyboard focus visible on the trip planner, view 3](static/images/readme-img/keyboard-accessibility-trip-planner-3.png)
+![Keyboard focus visible on the trip planner, view 4](static/images/readme-img/keyboard-accessibility-trip-planner-4.png)
+
+</details>
+
+<details>
+<summary><strong>Profile</strong></summary>
+
+<br>
+
+![keyboard focus on profile page, view 1](static/images/readme-img/keyboard-accessibility-profile-1.png)
+![keyboard focus on profile page, view 2](static/images/readme-img/keyboard-accessibility-profile-2.png)
+![keyboard focus on profile page, view 3](static/images/readme-img/keyboard-accessibility-profile-3.png)
+
+</details>
+[Back to top](#plot-my-path)
+
 #### Manual Features and Usability Testing Log
 ---
 [back to top](#plot-my-path)
