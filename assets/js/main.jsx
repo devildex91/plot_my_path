@@ -182,6 +182,12 @@ const setupContinentFilters = () => {
           radio.form.submit();
           };
         });
+        radio.addEventListener("keydown", (event) => {
+            if (event.key === "Enter") {
+                event.preventDefault();
+                radio.form.submit();
+            }
+        });
     });
 };
 
