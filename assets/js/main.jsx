@@ -177,8 +177,10 @@ if (document.readyState === "loading") {
 // Submit continent filter forms on change.
 const setupContinentFilters = () => {
     document.querySelectorAll(".continent-filter").forEach((radio) => {
-        radio.addEventListener("change", () => {
-            radio.form.submit();
+        radio.addEventListener("click", (event) => {
+          if(event.detail > 0) {  
+          radio.form.submit();
+          };
         });
     });
 };

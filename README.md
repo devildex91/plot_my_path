@@ -925,31 +925,33 @@ img
 | Connected Accounts  | Yes         | static/images/readme-img/account-connection-html.png | All passed with no warnings                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | Checkout            | Yes         | static/images/readme-img/checkout-html.png           | All passed with no warnings                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | google sign in      | with errors | static/images/readme-img/google-signin-html.png      | The W3C validator reports an error because the Django Allauth form component generates a form element with an empty action="" attribute. This issue originates from the inherited Allauth UI template component and is not explicitly defined in my custom login template. The HTML specification recommends omitting the action attribute when the form should submit to the current page. This has been documented as a third-party template validation issue. |
-|                     |             |                                                      |                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-|                     |             |                                                      |                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-|                     |             |                                                      |                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-|                     |             |                                                      |                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-|                     |             |                                                      |                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 
 
 [back to top](#plot-my-path)
-#### CSS tests 
+
+#### CSS Testing
 ---
-**Non Tailwind CSS**
----
-![non tailwind css](static/images/readme-img/css-without-tailwind.png)
+
+##### Non-Tailwind CSS
+
+The W3C CSS Validator was used to test the custom CSS written for this project. All of it passed with no errors.
+
+![W3C CSS validation result for non-Tailwind CSS](static/images/readme-img/css-without-tailwind.png)
 
 <p>
     <a href="https://jigsaw.w3.org/css-validator/check/referer">
         <img style="border:0;width:88px;height:31px"
             src="https://jigsaw.w3.org/css-validator/images/vcss"
             alt="Valid CSS!" />
-    
+    </a>
+</p>
 
-**Tailwind CSS**
----
-CSS verification does not recognise tailwind css and throws up the errors as shown in the screenshot below so could not be tested which is why i tested all of the non tailwind css seperatly as shown above which all passed with no errors. 
-![tailwind css](static/images/readme-img/tailwind-css.png)
+##### Tailwind CSS
+
+The W3C CSS Validator does not recognise Tailwind CSS syntax (such as @apply and @theme) and reports errors for it, as shown in the screenshot below. As a result, the Tailwind file could not be validated directly. To work around this, I tested all of the non-Tailwind CSS separately, as shown above, and it passed with no errors.
+
+![W3C CSS validation errors caused by Tailwind syntax](static/images/readme-img/tailwind-css.png)
+
 [back to top](#plot-my-path)
 #### Python code validation
 ---
@@ -1358,8 +1360,58 @@ The tests mock React mounting and API requests so that the application's JavaScr
       Tests  15 passed (15)
 [back to top](#plot-my-path)
 
-#### API Testing 
+#### API Testing
 ---
+
+Most of the data in this project is handled by React and Django, so the use of external APIs was limited. However, the weather forecast and the map in the itinerary builder both rely on external APIs, which were tested as described below.
+
+##### Maps
+
+The map API (OpenFreeMap) was tested on the live site using browser DevTools:
+
+1. I opened DevTools on an itinerary page and went to the **Network** tab.
+2. I checked that the request to the map API returned a `200 OK` response, as shown below.
+
+   ![Map API check](static/images/readme-img/map-api-check.png)
+
+3. As a secondary check, I visited `https://tiles.openfreemap.org/styles/positron` directly in the browser and confirmed that it returned a JSON style document, as shown below.
+
+   ![Map API JSON response](static/images/readme-img/map-api-json.png)
+
+##### Weather
+
+Weather data is passed to the page in the app-data script element, so I tested it by opening DevTools and checking that this element contained the forecast data. It returned the following (truncated) response:
+
+
+{
+  "weather": [
+    {
+      "date": "2026-11-28",
+      "tempmax": 18.3,
+      "tempmin": 9.2,
+      "conditions": "Rain, Partially cloudy",
+      "precipprob": 100.0,
+      "icon": "rain"
+    },
+    {
+      "date": "2026-11-29",
+      "tempmax": 13.7,
+      "tempmin": 7.7,
+      "conditions": "Partially cloudy",
+      "precipprob": 0.0,
+      "icon": "partly-cloudy-day"
+    }
+  ],
+  "weather_error": null
+}
+
+
+The forecast covered six days, and weather_error was null, confirming that the data loaded successfully.
+
+I then checked the Visual Crossing API directly, using its free URL, to confirm that the service was working. This was done without exposing my API key. The response is shown below.
+
+![Weather API response](static/images/readme-img/weather-json.png)
+
 [back to top](#plot-my-path)
 
 #### Security 
