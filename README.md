@@ -38,9 +38,6 @@
 - [Contrast tests](#contrast-tests) 
 - [Keyboard Accessibility tests](#keyboard-accessibility-tests) 
 - [Manual Features and Usability Testing Log](#manual-features-and-usability-testing-log) 
-- [Development bugs and fixes](#development-bugs-and-fixes) 
-- [Cross browser testing](#cross-browser-testing) 
-- [User Testing](#user-testing) 
 
 ## [Deployment](#deployment-1) 
 
@@ -1908,7 +1905,7 @@ The filter can now be fully operated by keyboard.
 </details>
 
 <details>
-<summary><strong>Detail Page</strong></summary>
+<summary><strong>Destination Detail Page</strong></summary>
 
 <br>
 
@@ -1949,176 +1946,587 @@ The filter can now be fully operated by keyboard.
 </details>
 [Back to top](#plot-my-path)
 
-#### Manual Features and Usability Testing Log
----
-[back to top](#plot-my-path)
-#### Development bugs and fixes
----
-[back to top](#plot-my-path)
-#### Cross browser testing
----
+### Manual Features and Usability Testing
 
-[back to top](#plot-my-path)
-#### User Testing 
----
-[back to top](#plot-my-path)
+All features were tested manually on the deployed site. Each test case lists the action, the expected result and the outcome in each browser tested.
+
+#### Browsers and devices tested
+
+| Label | Browser | Device |
+|-------|---------|--------|
+| Chrome | Chrome [158.0.8127.89 ] | Desktop |
+| Firefox | Firefox [161.0 (20261118180411)] | Desktop |
+| Edge | Edge [158.0.4370.45] | Desktop |
+| Mobile | Chrome mobile | [Pixel 9 pro] |
+
+#### Feature Testing
+
+<details>
+<summary><strong>Authentication (Sign Up / Sign In / Sign Out)</strong></summary>
+
+<br>
+
+| # | Action | Expected Result | Chrome | Firefox | Edge | Mobile |
+|---|--------|-----------------|--------|---------|------|--------|
+| 1 | Submit sign up form with valid details | Account created, redirected to onboarding |Pass |Pass |Pass |Pass |
+| 2 | Sign up with an existing email | Error shown, no duplicate account |Pass |Pass |Pass |Pass |
+| 3 | Sign in with correct credentials | User logged in and redirected |Pass |Pass |Pass |Pass |
+| 4 | Sign in with wrong password | Error message shown |Pass |Pass |Pass |Pass |
+| 5 | Sign out | Session ended, redirected to landing page |Pass |Pass |Pass |Pass |
+| 6 | Visit a protected page while signed out | Redirected to sign in |Pass |Pass |Pass |Pass |
+
+</details>
+
+<details>
+<summary><strong>Onboarding</strong></summary>
+
+<br>
+
+| # | Action | Expected Result | Chrome | Firefox | Edge | Mobile |
+|---|--------|-----------------|--------|---------|------|--------|
+| 1 | Load the onboarding page | Step 1 renders with no console errors and no blank screen |Pass |Pass |Pass |Pass |
+| 2 | Check the browser tab title | Shows "Plot My Path\|Onboarding" |Pass |Pass |Pass |Pass |
+| 3 | Click the skip button | Taken to the sign in page |Pass |Pass |Pass |Pass |
+| 4 | Go back from Page 2  | Page 1 is shown with previous choices kept |Pass |Pass |Pass |Pass |
+| 5 | Click the get started button | Taken to sign in page |Pass |Pass |Pass |Pass |
+| 6 | Refresh the page part-way through | Behaviour is sensible (progress kept or restarted cleanly, no error) |Pass |Pass |Pass |Pass |
+| 7 | View page at 320px, 768px and 1024px+ | Layout scales sensibly |Pass |Pass |Pass |Pass |
+
+</details>
+
+<details>
+<summary><strong>Home</strong></summary>
+
+<br>
+
+| # | Action | Expected Result | Chrome | Firefox | Edge | Mobile |
+|---|--------|-----------------|--------|---------|------|--------|
+| 1 | Sign in | User lands on the home page |Pass |Pass |Pass |Pass |
+| 2 | Visit the home page while signed out | Redirected to sign in |Pass |Pass |Pass |Pass |
+| 3 | Check the browser tab title | Shows "Plot My Path\|Homepage" |Pass |Pass |Pass |Pass |
+| 4 | View the greeting | Shows a time-appropriate greeting, the user's first name and the matching icon |Pass |Pass |Pass |Pass |
+| 5 | View the greeting for a user with no first name set | Page still displays cleanly with no stray comma or broken layout |Pass |Pass |Pass |Pass |
+| 6 | Check the greeting at different times of day (or by changing the system clock) | Greeting and icon change (morning, afternoon, evening) |Pass |Pass |Pass |Pass |
+| 7 | Type a destination name into the search box | Matching suggestions appear |Pass |Pass |Pass |Pass |
+| 8 | Select a search result | Correct destination detail page opens |Pass |Pass |Pass |Pass |
+| 9 | Clear the search box | Suggestions disappear |Pass |Pass |Pass |Pass |
+| 10 | Press Enter in the search box | No unexpected page reload or broken URL |Pass |Pass |Pass |Pass |
+| 11 | Click the "Explore" link in the hero text | Destinations page opens |Pass |Pass |Pass |Pass |
+| 12 | Click "Start Planning" in the hero | Trip builder opens on Step 1 |Pass |Pass |Pass |Pass |
+| 13 | Check the hero background image and overlay | Image loads, text is readable over it |Pass |Pass |Pass |Pass |
+| 14 | View the Popular Destinations section | Cards show image, name and average cost per day |Pass |Pass |Pass |Pass |
+| 15 | Click "View all" | Destinations page opens |Pass |Pass |Pass |Pass |
+| 16 | Click "View Details" on each popular destination | Correct detail page opens each time |Pass |Pass |Pass |Pass |
+| 17 | View a card where the image fails to load | Alt text shown, layout does not break |Pass |Pass |Pass |Pass |
+| 18 | View page at 320px width | Hero text and button readable, cards in one column |Pass |Pass |Pass |Pass |
+| 19 | View page at 768px width | Popular destinations display in two columns |Pass |Pass |Pass |Pass |
+| 20 | View page at 1024px+ | Layout scales sensibly, hero background not distorted |Pass |Pass |Pass |Pass |
+| 21 | Check in dark theme | Hero overlay, text, cards and search all have enough contrast |Pass |Pass |Pass |Pass |
+| 22 | Click the navbar and footer links from this page | Each goes to the right page |Pass |Pass |Pass |Pass |
+
+</details>
+
+<details>
+<summary><strong>Destinations</strong></summary>
+
+<br>
+
+| # | Action | Expected Result | Chrome | Firefox | Edge | Mobile |
+|---|--------|-----------------|--------|---------|------|--------|
+| 1 | Click "Explore" or "View all" from the Home page | Destinations page loads with the "Destinations" heading |Pass |Pass |Pass |Pass |
+| 2 | Check the browser tab title | Shows "Plot My Path\|Destinations" |Pass |Pass |Pass |Pass |
+| 3 | View the page with no filter chosen | Cards display with image, name and average cost per day |Pass |Pass |Pass |Pass |
+| 4 | Type a destination name into the search box | Matching suggestions appear |Pass |Pass |Pass |Pass |
+| 5 | Select a search result | Correct detail page opens |Pass |Pass |Pass |Pass |
+| 6 | Search for a destination that doesn't exist | Clear "no results" |Pass |Pass |Pass |Pass |
+| 7 | Click a continent filter with the mouse or touch | Page filters immediately to that continent only |Pass |Pass |Pass |Pass |
+| 8 | Check the selected continent after filtering | Chosen button is highlighted and matches the results |Pass |Pass |Pass |Pass |
+| 9 | Click "All" | All destinations shown again |Pass |Pass |Pass |Pass |
+| 10 | Filter by each continent in turn | Every continent returns the correct destinations, none are missing or mixed in |Pass |Pass |Pass |Pass |
+| 11 | Click the browser back button after filtering | Returns to the previous filter state with no error |Pass |Pass |Pass |Pass |
+| 12 | Click "View Details" on a card | Correct detail page opens |Pass |Pass |Pass |Pass |
+| 13 | View page at 320px width | Cards stack in one column |Pass |Pass |Pass |Pass |
+| 14 | View page at 768px width | Cards display in two columns |Pass |Pass |Pass |Pass |
+| 15 | View page at 1024px+ | Cards display in three columns, images not distorted |Pass |Pass |Pass |Pass |
+| 16 | Check in dark theme | Cards, filter buttons and search all have enough contrast |Pass |Pass |Pass |Pass |
+| 17 | Visit the page while signed out | Redirected to sign in. |Pass |Pass |Pass |Pass |
+
+</details>
+
+<details>
+<summary><strong>Destination Detail</strong></summary>
+
+<br>
+
+| # | Action | Expected Result | Chrome | Firefox | Edge | Mobile |
+|---|--------|-----------------|--------|---------|------|--------|
+| 1 | Click "View Details" on a Destinations or Home card | Detail page opens for the correct destination |Pass |Pass |Pass |Pass |
+| 2 | Select a destination from the search box | Correct detail page opens |Pass |Pass |Pass |Pass |
+| 3 | Check the browser tab title | Shows "Plot My Path\|Destination detail" |Pass |Pass |Pass |Pass |
+| 4 | View the page heading and main card | "A closer look at [name]", image, name and description all display correctly |Pass |Pass |Pass |Pass |
+| 5 | Visit the URL of a destination ID that doesn't exist | 404 page shown, no 500 error |Pass |Pass |Pass |Pass |
+| 6 | Visit the page while signed out | Redirected to sign in page |Pass |Pass |Pass |Pass |
+| 7 | Click "← Go Back" | Returns to the previous page (Home, Destinations or search) |Pass |Pass |Pass |Pass |
+| 8 | Open the detail page directly in a new tab and click "Go Back" | Sensible fallback, no dead button |Pass |Pass |Pass |Pass |
+| 9 | Click the heart on an unsaved destination | Heart fills red, state changes without a page reload |Pass |Pass |Pass |Pass |
+| 10 | Click the heart on a saved destination | Heart returns to outline, destination unsaved |Pass |Pass |Pass |Pass |
+| 11 | Save a destination, then open Saved Destinations | Destination appears in the list |Pass |Pass |Pass |Pass |
+| 12 | Unsave a destination, then open Saved Destinations | Destination no longer appears |Pass |Pass |Pass |Pass |
+| 13 | Refresh the page after saving | Heart is still filled |Pass |Pass |Pass |Pass |
+| 14 | Save a destination, then view it on a different device or browser as the same user | Heart is filled there too |Pass |Pass |Pass |Pass |
+| 15 | Double-click the heart quickly | Ends in a consistent state, no duplicate saves or errors |Pass |Pass |Pass |Pass |
+| 16 | View the Attractions section | Each card shows image, name and description |Pass |Pass |Pass |Pass |
+| 17 | View a destination with no attractions | "Our apologies" card shown with image, layout intact |Pass Pass|Pass |Pass|
+| 18 | View an attraction card where the image fails to load | Alt text shown, layout does not break |Pass |Pass |Pass |Pass|
+| 19 | Click "Plan a Trip" | Trip builder opens on Step 1 |Pass |Pass |Pass |Pass |
+| 20 | Check the trip builder after clicking "Plan a Trip" |The user can choose a destination |Pass |Pass |Pass |Pass |
+| 21 | View page at 320px width | Buttons over the image don't overlap, no horizontal scrolling |Pass|Pass |Pass |Pass |
+| 22 | View page at 768px width | Attractions display in two columns |Pass |Pass |Pass |Pass |
+| 23 | View page at 1024px+ | Layout stays centred, images not distorted |Pass |Pass |Pass |Pass |
+| 24 | Check in dark theme | Heart, buttons and text over the image have enough contrast |Pass |Pass |Pass |Pass |
+
+</details>
+
+<details>
+<summary><strong>Trip Builder</strong></summary>
+
+<br>
+
+| # | Action | Expected Result | Chrome | Firefox | Edge | Mobile |
+|---|--------|-----------------|--------|---------|------|--------|
+| 1 | Click "Start Planning" on a Saved Destinations card | Trip builder opens on Step 1 |Pass |Pass |Pass |Pass |
+| 2 | Visit the trip builder URL while signed out | Redirected to sign in |Pass |Pass |Pass |Pass |
+| 3 | Check the browser tab title | Shows "Plot My Path\|Trip builder" |Pass |Pass |Pass |Pass|
+| 4 | On the first step | "Go Back" button is not shown |Pass |Pass |Pass |Pass |
+| 5 | On the last step | Button reads "Finish Setup" instead of "Next" |Pass |Pass |Pass |Pass |
+| 6 | Select a different trip type | Previous selection is cleared, new one highlighted |Pass |Pass |Pass |Pass |
+| 7 | Click "Next" without choosing a trip type | Error message shown, user stays on the step |Pass |Pass |Pass|Pass |
+| 8 | Leave each required field empty in turn and click "Next" | Error shown next to that field only, other entries kept |Pass |Pass|Pass |Pass |
+| 9 | Enter invalid data (end date before start date) | Clear error message shown |Pass |Pass |Pass |Pass |
+| 10 | Complete a step correctly and click "Next" | Next step shown with no errors |Pass |Pass |Pass |Pass |
+| 11 | Click "Go Back" from step 2 | Step 1 shown with the previous choices still selected |Pass |Pass |Pass |Pass |
+| 12 | Go back, change an answer, then move forward again | New answer is kept and used in the final trip |Pass |Pass |Pass |Pass |
+| 13 | Complete the final step with valid data | Trip created and user redirected to itinerary builder  |Pass |Pass |Pass |Pass |
+| 14 | Check the new trip afterwards | Appears in Upcoming Trips with the correct name and destination |Pass |Pass |Pass |Pass |
+| 15 | Check the itinerary suggestions after finishing | Attractions reflect the chosen travel style and preferences |Pass |Pass |Pass |Pass |
+| 16 | Refresh the page part-way through | Wizard keeps its place |Pass |Pass |Pass |Pass |
+| 17 | Use the browser back button part-way through | No error page and no lost data |Pass |Pass |Pass |Pass |
+| 18 | Double-click "Finish Setup" | Only one trip is created |Pass |Pass |Pass |Pass |
+| 19 | View page at 320px width | Card and progress bar fit and trip type cards readable |Pass |Pass |Pass |Pass |
+| 20 | View page at 768px and 1024px+ | Layout scales sensibly |Pass |Pass |Pass |Pass |
+| 21 | Check in dark theme | Text, cards, selected states and errors all have enough contrast |Pass |Pass |Pass |Pass |
+
+</details>
+
+<details>
+<summary><strong>Itinerary Builder</strong></summary>
+
+<br>
+
+##### Page and tabs
+
+| # | Action | Expected Result | Chrome | Firefox | Edge | Mobile |
+|---|--------|-----------------|--------|---------|------|--------|
+| 1 | Click "View Trip" on an Upcoming Trips card | Correct trip opens with its name, dates and total budget shown |Pass |Pass |Pass |Pass |
+| 2 | Visit the page while signed out | Redirected to sign in |Pass |Pass |Pass |Pass |
+| 3 | Change the trip ID in the URL to another user's trip | Access denied or 404, no trip data shown |Pass |Pass |Pass |Pass |
+| 4 | Load the page and check the console | Tabs render, Maps is the default tab, no console errors |Pass |Pass |Pass |Pass |
+| 5 | Click the Itinerary, Maps and Weather tabs | Each shows its own content, one at a time |Pass |Pass |Pass |Pass |
+| 6 | Click "← Back" | Returns to the previous page |Pass |Pass |Pass |Pass |
+
+##### Days and budget
+
+| # | Action | Expected Result | Chrome | Firefox | Edge | Mobile |
+|---|--------|-----------------|--------|---------|------|--------|
+| 7 | View the Itinerary tab | Day number, formatted date, daily budget (total ÷ days) and remaining budget shown |Pass |Pass |Pass |Pass |
+| 8 | Use "Next day" and "Previous day" through the whole trip | Correct day each time, "Previous" disabled on Day 1, "Next" disabled on the last day, counter reads "Day X of Y" |Pass |Pass |Pass |Pass |
+| 9 | View a day with no activities | "No activities planned for this day yet." shown, remaining budget equals the daily budget |Pass |Pass |Pass |Pass |
+| 10 | Add and remove paid attractions, including enough to go over the daily budget | Remaining budget updates each time, overspend is handled with no layout break |Pass |Pass |Pass |Pass |
+
+##### Add Activity
+
+| # | Action | Expected Result | Chrome | Firefox | Edge | Mobile |
+|---|--------|-----------------|--------|---------|------|--------|
+| 11 | Click "+ Add Activity" twice | Panel expands, then collapses |Pass |Pass |Pass |Pass |
+| 12 | Click "Add activity" with no attraction chosen | "Please choose an attraction." shown, nothing sent |Pass |Pass |Pass |Pass |
+| 13 | Set the end time before, then equal to, the start time | "End time must be after start time." shown, nothing sent |Pass |Pass |Pass |Pass |
+| 14 | Add a valid activity, then refresh | Appears without a reload and is still there after refresh |Pass |Pass |Pass |Pass |
+| 15 | Add an activity that overlaps an existing one (e.g. 09:30-10:30 after 09:00-10:00) | Overlap error shown, nothing added |Pass |Pass |Pass |Pass |
+| 16 | Add an activity that starts exactly when another ends | Accepted |Pass |Pass |Pass |Pass |
+| 17 | Turn "For you" on | Only attractions marked "(Matches your interests)" are listed if any exist |Pass |Pass |Pass |Pass |
+| 18 | Double-click "Add activity" quickly | Button shows "Adding..." and only one activity is created |Pass |Pass |Pass |Pass |
+| 19 | Add an activity on Day 2, then view Day 1 | Activity appears on Day 2 only |Pass |Pass |Pass |Pass |
+
+##### Activity List
+
+| # | Action | Expected Result | Chrome | Firefox | Edge | Mobile |
+|---|--------|-----------------|--------|---------|------|--------|
+| 20 | Add a matching and a non-matching attraction | Each row shows image, name, time range, cost and description, with the "Matches your interests" badge on the matching one only |Pass |Pass |Pass |Pass |
+| 21 | Click "Remove", then refresh | Row removed without a reload, budget updates, stays removed after refresh |Pass |Pass |Pass |Pass |
+| 22 | Remove an activity with the network disconnected | Red error shown, activity stays in the list |Pass |Pass |Pass |Pass |
+
+##### Maps
+
+| # | Action | Expected Result | Chrome | Firefox | Edge | Mobile |
+|---|--------|-----------------|--------|---------|------|--------|
+| 23 | Open the Maps tab | Map loads centred on the destination with tiles, zoom controls and legend, no console errors |Pass |Pass |Pass |Pass |
+| 24 | Add then remove an activity, then open the Maps tab | Blue marker appears on add, and its red marker returns on removal |Pass |Pass |Pass |Pass |
+| 25 | Click or tap a marker | Popup shows the attraction name |Pass |Pass |Pass |Pass |
+| 26 | Pan and zoom with mouse, then with touch (drag and pinch) | Map moves smoothly, page doesn't scroll with it |Pass |Pass |Pass |Pass |
+| 27 | Block tiles.openfreemap.org in dev tools and reload | Page doesn't crash, other tabs still work |Pass |Pass |Pass |Pass |
+
+##### Weather
+
+| # | Action | Expected Result | Chrome | Firefox | Edge | Mobile |
+|---|--------|-----------------|--------|---------|------|--------|
+| 28 | Open Weather for a trip within the forecast range, then change day | Conditions, high, low and rain chance shown in °C and %, matching the provider's site, and update with the day |Pass |Pass |Pass |Pass |
+| 29 | Make the weather service fail (test locally) | Red error message shown, other tabs still work |Pass |Pass |Pass |Pass |
+
+
+</details>
+
+<details>
+<summary><strong>Upcoming Trips</strong></summary>
+
+<br>
+
+| # | Action | Expected Result | Chrome | Firefox | Edge | Mobile |
+|---|--------|-----------------|--------|---------|------|--------|
+| 1 | Open Upcoming Trips from the Profile menu | Page loads with the "Upcoming Trips" heading |Pass |Pass |Pass |Pass |
+| 2 | Visit the page while signed out | Redirected to sign in |Pass |Pass |Pass |Pass |
+| 3 | View page with no planned trips | "You haven't planned any trips yet." message shown, no cards displayed |Pass |Pass |Pass |Pass |
+| 4 | Create a trip in the Trip Planner, then return | New trip appears as a card |Pass |Pass |Pass |Pass |
+| 5 | View a card | Image, trip name and "To: destination" all display correctly |Pass |Pass |Pass |Pass |
+| 6 | Create several trips | Cards display in a grid with consistent spacing and image sizes |Pass |Pass |Pass |Pass |
+| 7 | Click "View Trip" | Itinerary builder opens for that specific trip |Pass |Pass |Pass |Pass |
+| 8 | Click "Delete" on a trip | Confirmation shown before anything is removed |Pass |Pass |Pass |Pass |
+| 9 | Cancel the delete confirmation | Trip is kept |Pass |Pass |Pass |Pass |
+| 10 | Confirm the delete | Trip removed from the list and from the database |Pass |Pass |Pass |Pass |
+| 11 | Delete the last remaining trip | Empty state message shown |Pass |Pass |Pass |Pass |
+| 12 | Log in as a different user | Only that user's trips are shown |Pass |Pass |Pass |Pass |
+| 13 | Visit another user's itinerary_builder or delete_trip URL directly (change the ID) | Access denied or 404, trip not shown or deleted |Pass |Pass |Pass |Pass |
+| 14 | Open the delete_trip URL directly in the address bar (GET request) | Trip is not deleted, request rejected (405) |Pass |Pass |Pass |Pass  |
+| 15 | View page at 320px width | Cards stack in one column with no horizontal scrolling |Pass |Pass |Pass |Pass |
+| 16 | View page at 768px width | Cards display in two columns |Pass |Pass |Pass |Pass |
+| 17 | View page at 1024px width and above | Cards display in three, then four columns |Pass |Pass |Pass |Pass |
+
+</details>
+
+<details>
+<summary><strong>Profile</strong></summary>
+
+<br>
+
+| # | Action | Expected Result | Chrome | Firefox | Edge | Mobile |
+|---|--------|-----------------|--------|---------|------|--------|
+| 1 | Load profile page while signed in | Avatar initial, full name (or username) and email display correctly |Pass |Pass |Pass |Pass |
+| 2 | Visit profile page while signed out | Redirected to sign in |Pass |Pass |Pass |Pass |
+| 3 | View profile as a user with no full name set | Username and its first letter (uppercase) shown instead |Pass |Pass |Pass |Pass |
+| 4 | View profile with an active membership | "Premium" badge with crown icon shown |Pass |Pass |Pass |Pass |
+| 5 | View profile without an active membership | No Premium badge shown |Pass |Pass |Pass |Pass |
+| 6 | Click "Upcoming Trips" | Upcoming trips page opens |Pass |Pass |Pass |Pass |
+| 7 | Click "Saved Destinations" | Saved destinations page opens |Pass |Pass |Pass |Pass |
+| 8 | Click "Update Email Address" | Email management page opens |Pass |Pass |Pass |Pass |
+| 9 | Click "Change password" (user with a password) | Change password page opens |Pass |Pass |Pass |Pass |
+| 10 | View profile as a social-login user with no password | "Set a password" shown instead of "Change password", and opens the set password page |Pass |Pass |Pass |Pass |
+| 11 | Click "Connected accounts" | Social account connections page opens |Pass |Pass |Pass |Pass |
+| 12 | Click "Activate membership" (non-member) | Checkout page opens |Pass |Pass |Pass |Pass |
+| 13 | Click "Cancel and refund" (active member) | Refund requested, membership deactivated, user shown a confirmation message |Pass |Pass |Pass |Pass |
+| 14 | View profile as a non-member | "Cancel and refund" button not shown |Pass |Pass |Pass |Pass |
+| 15 | View profile as a member | "Activate membership" link not shown |Pass |Pass |Pass |Pass |
+| 16 | View profile as a superuser | "Admin" link shown and opens the admin dashboard |Pass |Pass |Pass |Pass |
+| 17 | View profile as a regular user | "Admin" link not shown |Pass |Pass |Pass |Pass |
+| 18 | Click "Help and Support" | Contact page opens |Pass |Pass |Pass |Pass |
+| 19 | Toggle theme switch | Site switches between light and dark theme, icon swaps |Pass |Pass |Pass |Pass |
+| 20 | Refresh after changing theme | Chosen theme is remembered |Pass |Pass |Pass |Pass |
+| 21 | Click "Log Out" | User signed out and redirected, protected pages no longer accessible |Pass |Pass |Pass |Pass |
+
+| 23 | View page at 320px, 768 and 1024px width | Menus fit the screen. |Pass |Pass |Pass |Pass |
+
+</details>
+
+<details>
+<summary><strong>Contact Us</strong></summary>
+
+<br>
+
+| # | Action | Expected Result | Chrome | Firefox | Edge | Mobile |
+|---|--------|-----------------|--------|---------|------|--------|
+| 1 | Open Contact from "Help and Support" on the Profile page | Contact form loads with the "Contact us" heading |Pass |Pass |Pass |Pass|
+| 2 | Submit the form with all fields filled in correctly | Message sent, success feedback shown, form handled as intended |Pass |Pass |Pass| Pass|
+| 3 | Submit with all fields empty | Validation errors shown on required fields, nothing sent |Pass |Pass |Pass |Pass |
+| 4 | Submit with only one required field empty (repeat for each field) | Error shown on that field only, other entries kept |Pass |Pass |Pass |Pass|
+| 5 | Click each field label | Cursor moves into the matching field |Pass |Pass |Pass |Pass|
+| 6 | View page at 320px, 768 and 1024px width  | Card fits the screen |Pass |Pass |Pass |Pass|
+
+</details>
+
+<details>
+<summary><strong>Saved Destinations</strong></summary>
+
+<br>
+
+| # | Action | Expected Result | Chrome | Firefox | Edge | Mobile |
+|---|--------|-----------------|--------|---------|------|--------|
+| 1 | Open Saved Destinations from the Profile menu | Page loads with the "My Saved Destinations" heading |Pass |Pass |Pass |Pass |
+| 2 | Visit the page while signed out | Redirected to sign in |Pass |Pass |Pass |Pass |
+| 3 | View page with no saved destinations | "You haven't saved any destinations yet." message shown, no cards displayed |Pass |Pass |Pass |Pass |
+| 4 | Click "Browse Destinations" from the empty state | Destinations page opens |Pass |Pass |Pass |Pass |
+| 5 | Save a destination from the Destinations or Detail page, then return | New destination appears as a card |Pass |Pass |Pass |Pass |
+| 6 | View a card | Image, name and description all display correctly |Pass |Pass |Pass |Pass |
+| 7 | View a card where the image fails to load | Alt text (destination name) shown, layout does not break |Pass |Pass |Pass |Pass |
+| 8 | Save several destinations | All cards display in a grid with consistent spacing and image sizes |Pass |Pass |Pass |Pass |
+| 9 | Click "Start Planning" on a card | Trip builder page opens |Pass |Pass |Pass |Pass |
+| 10 | Log in as a different user | Only that user's saved destinations are shown |Pass |Pass |Pass |Pass |
+| 11 | View page at 320px width | Cards stack in one column with no horizontal scrolling |Pass |Pass |Pass |Pass |
+| 12 | View page at 768px width | Cards display in two columns |Pass |Pass |Pass |Pass |
+| 13 | View page at 1024px width and above | Cards display in three, then four columns |Pass |Pass |Pass |Pass |
+
+</details>
+
+<details>
+<summary><strong>Checkout</strong></summary>
+
+<br>
+
+| # | Action | Expected Result | Chrome | Firefox | Edge | Mobile |
+|---|--------|-----------------|--------|---------|------|--------|
+| 1 | Click "Activate membership" on the Profile page | Checkout page loads with the "Confirm your membership" heading |Pass |Pass |Pass |Pass |
+| 2 | Visit the checkout URL while signed out | Redirected to sign in |Pass |Pass |Pass |Pass |
+| 3 | View the page | Crown icon, £5 price and all three benefits display correctly |Pass |Pass |Pass |Pass |
+| 4 | Visit the checkout URL as a user who already has an active membership | Redirected so no second payment possible |Pass |Pass |Pass |Pass |
+| 5 | Click "Proceed to payment" | User is taken to the secure payment page with the correct amount |Pass |Pass |Pass |Pass |
+| 6 | Complete payment with a test card (e.g. `4242 4242 4242 4242`) | Payment succeeds and user returns to the site |Pass |Pass |Pass |Pass |
+| 7 | Check the Profile page after a successful payment | "Premium" badge shown and "Cancel and refund" replaces "Activate membership" |Pass |Pass |Pass |Pass |
+| 8 | Pay with a declined test card (e.g. `4000 0000 0000 0002`) | Clear decline message shown, membership not activated |Pass |Pass |Pass |Pass |
+| 9 | Close or go back from the payment page without paying | User returns to the site, membership not activated |Pass |Pass |Pass |Pass |
+| 10 | Click "Cancel" | Returns to the Profile page, no charge made |Pass |Pass |Pass |Pass |
+| 11 | Double-click "Proceed to payment" quickly | Only one checkout session is created |Pass |Pass |Pass |Pass |
+| 13 | Refresh the page after returning from payment | No duplicate charge or duplicate membership |Pass |Pass |Pass |Pass |
+| 14 | Request a refund from the Profile page after paying | Membership deactivated and refund appears in the payment dashboard |Pass |Pass |Pass |Pass |
+
+| 16 | View page at 320px, 768 and 1024px width | Card fits the screen and layout adjusts nicely |Pass |Pass |Pass |Pass+ |
+
+</details>
+#### Responsiveness
+
+Layout was checked at each breakpoint on real devices and in Chrome DevTools emulation.
+
+| Screen Size | Layout Result |
+|-------------|---------------|
+| Mobile (320-480px) |Pass |
+| Tablet (768px) |Pass |
+| Desktop (1024px+) |Pass |
+
+#### Usability Testing
+
+### User Testing Results
+
+Testing was carried out with **5 users** outside the development process. They were asked to complete the following tasks without guidance:
+
+| Task | Completed without help? | Feedback |
+|------|------------------------|----------|
+| Create an account | Yes – 5/5 users | Users found the registration process straightforward and easy to follow. |
+| Find a destination in a chosen continent | Yes – 4/5 users | Most users found the destination search easy to use. One user initially struggled to locate the continent selection. |
+| Build a trip and save it | Yes – 4/5 users | Users liked being able to build an itinerary. One user was unsure how to save their completed trip. |
+
+**Key findings:**
+
+- Most users were able to navigate the website and complete the main tasks without assistance.
+- A few UX issues were raised such as the button on the ladnign page being too low on the page.
+- The account creation process was considered straightforward.
+- The destination search function was generally easy to understand, although felt more information on the destinations could be provided .
+- The trip-building feature was well received, but the adding activity in the itinerary builder could be easier to understand. 
+- Overall, the testing suggested that the website was easy to use, with some small improvements needed to make navigation and saving attractions in itinerary builder clearer.
+
+#### Bugs Found and Fixed
+
+| Bug                                                                                                                                    | Page               | Browser | Fix                                                                                                                 |
+|----------------------------------------------------------------------------------------------------------------------------------------|--------------------|---------|---------------------------------------------------------------------------------------------------------------------|
+| Continent filter reloaded the page on every arrow key press, breaking keyboard navigation                                              | Destinations       | All     | Replaced the change listener with a click listener plus an Enter keydown handle                                     |
+| original email backend with smtp blocked by render(hosting site)                                                                       | contact/signup     | All     | Replaced with django anymail and Brevo                                                                              |
+| original css tag {% vite_asset_url 'assets/styles/style.css %} only worked locally as <br>was being loaded as a js file when deployed  | All                | All     | replaced with <link rel="stylesheet" href="{% vite_asset_url 'assets/styles/style.css'%} which <br>fixed the issue. |
+| form and if else statement wrong way round causing logout to issue refund                                                              | profile            | All     | move form element inside the conditional statement so it acts as intended                                           |
+| Map console warnings from missing numeric data in road shield layers                                                                   | Itinerarybuilder   | All     | Switched to the Positron style and removed the shield layers with `transformStyle                                   |
+| Raw dates and budget                                                                                                                   | ItineraryBuilder   | All     | Used the date filter and added £                                                                                |
+| Card images not filling their 4:3 frame                                                                                                | Destination detail | All     | Added w-full h-full object-cover to the saved destinations and detail images                                        |
+| Trip builder wizard form invalid HTML because of empty action=""                                                                       | Trip builder       | All     | Removed the empty attribute so the form posts to the current URL                                                    |
+| Destination detail card missing its shadow and max width because of a missing space between the class names                            | destination detail | All     | Added space to the class names                                                                                      |
+
+#### Known Issues and Future Improvements
+
+##### Admin Theme Styling
+
+When accessing the Django admin area as a superuser, the custom theme colours do not always apply immediately. In some instances, toggling the theme is required before the correct colours are displayed.
+
+This issue is currently limited to the superuser experience within the admin area and does not affect the normal user-facing sections of the website. As a result, it is a relatively minor visual issue and does not interfere with the core functionality of the application.
+
+I intend to investigate and resolve this in a future update, but prioritised the functionality and user experience of the main application during the initial development and deployment.
+
+##### Destination and Attraction Data
+
+The database currently contains more information and records for destinations and attractions than are displayed within the application. For the initial deployment, I deliberately limited the amount of available content rather than making all of the stored information immediately accessible.
+
+This was a considered decision to help manage the amount of information presented to users. Displaying too many destinations and attractions from the outset could make browsing more overwhelming, particularly for users who are still exploring their options or deciding where they would like to travel.
+
+By introducing the content progressively, I can maintain a more manageable selection while allowing the database to expand over time. This also provides an opportunity to review and improve the quality, consistency and relevance of the information before making additional records available.
+
+The intention is to gradually introduce more destinations and attractions in future updates, increasing the variety of available travel options without compromising the usability of the application. This approach also allows the content to grow alongside the project, rather than overwhelming users with a large amount of information during their first experience of the site.
+
+[Back to top](#plot-my-path)
+
 ### Deployment
----
-[back to top](#plot-my-path)
-#### How to run this project 
----
 
-##### Running the project locally
+This project is a Django application with React components built using Vite. Rather than using React for the entire frontend, React is used to provide interactive features within selected Django templates. This approach is sometimes referred to as a **React islands architecture**.
 
-##### Prerequisites
-| Prerequisities             	|                                                                                                                                                                                                                                                                                                                                                                                                                                                           	|
-|----------------------------	|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
-| Python 3.13+               	|                                                                                                                                                                                                                                                                                                                                                                                                                                                           	|
-| Node.js and npm            	|                                                                                                                                                                                                                                                                                                                                                                                                                                                           	|
-| Accounts and API keys for: 	| [Google Oauth](https://console.cloud.google.com/)                                                                                                                                                                                                                                                                                                                                                                                                         	|
-|                            	| [Cloudinary](https://cloudinary.com/)                                                                                                                                                                                                                                                                                                                                                                                                                     	|
-|                            	| [Visual Crossing-weather](https://www.visualcrossing.com/weather-api/?gad_source=1&gad_campaignid=24350121815&gbraid=0AAAAAD5PI1guCiiB5CO6i6Gr6iyF0mTAk&gclid=Cj0KCQiA2frXBhC_ARIsAPTFcdOHmhO251Vdqm46Gflnlb2foYK_axHaT7EdnsF_oblQBBoz6kJSa94aAsQkEALw_wcB)                                                                                                                                                                                               	|
-|                            	| [Stripe](https://stripe.com/gb)                                                                                                                                                                                                                                                                                                                                                                                                                           	|
-|                            	| [Brevo](https://www.brevo.com/?utm_source=adwords_brand&utm_medium=lastclick&utm_content=SendinBlue&utm_extension=&utm_term=brevo&utm_matchtype=e&utm_campaign=20034978946&utm_network=g&km_adid=656209990479&km_adposition=&km_device=c&utm_adgroupid=154059591968&gad_source=1&gad_campaignid=20034978946&gbraid=0AAAAADjx0RZ0m1tDrAySz3JS956PLKRkX&gclid=Cj0KCQiA2frXBhC_ARIsAPTFcdMoQX2Y0-tUNGsEwPEgtr7g9DBSuTeHYQXxyMebxE64B90z0RfJ_cYaAuGBEALw_wcB) 	|
+The project was deployed using [Render](https://render.com/). The included Dockerfile handles the production build and application startup. It builds the frontend assets, installs the Python dependencies and, when the application starts, runs database migrations, collects static files and starts the Django application using Gunicorn.
 
+The following instructions describe the deployment setup used for this project. The exact configuration may vary depending on your hosting provider.
 
-##### 1. Clone and install
+#### 1. Connect the GitHub repository
 
+Create a new web service on your chosen hosting platform and connect it to your GitHub repository.
+
+The repository can be cloned locally using:
 
 git clone https://github.com/devildex91/plot_my_path.git
 cd plot_my_path
 
-python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
 
-pip install -r requirements.txt
+Configure the hosting service to use the included Dockerfile to build and run the application.
+
+#### 2. Configure the deployment environment
+
+Add the required environment variables through your hosting platform's environment settings.
+
+For local development, these are stored in a .env file in the project root. For production, add them directly through your hosting provider rather than uploading your .env file or committing credentials to GitHub.
+
+| Environment variable | Description |
+|---|---|
+| `DEBUG` | Set to False in production. |
+| `DJANGO_SECRET_KEY` | A secure, randomly generated Django secret key. |
+| `ALLOWED_HOSTS` | Your deployed domain name or hostname. |
+| `CSRF_TRUSTED_ORIGINS` | The full HTTPS origin of your deployed website. |
+| `DATABASE_URL` | The connection URL for your production database. |
+| `GOOGLE_KEY` | Google OAuth client secret. |
+| `CLOUDINARY_URL` | Cloudinary credentials used for media storage. |
+| `WEATHER_API_KEY` | Visual Crossing API key. |
+| `STRIPE_SECRET_KEY` | Your live Stripe secret key. |
+| `STRIPE_PUBLISHABLE_KEY` | Your live Stripe publishable key. |
+| `STRIPE_PREMIUM_PRICE_ID` | The Stripe price ID used for the premium subscription. |
+| `STRIPE_WEBHOOK_SECRET` | The signing secret for your production Stripe webhook. |
+| `BREVO_API_KEY` | Brevo API key for sending emails. |
+| `DEFAULT_FROM_EMAIL` | The email address used as the default sender. |
+| `CONTACT_EMAIL` | The email address used for contact enquiries. |
+
+A Django secret key can be generated using:
+
+
+python -c "from django.core.management.utils import get_random_secret_key as g; print(g())"
+
+
+Use the correct variable names expected by the Django settings. Keep all secret values private and use production credentials for live services.
+
+#### 3. Configure the production database
+
+Set DATABASE_URL to the connection string for your production database. This project used Neon for its PostgreSQL database.
+
+Django migrations need to be applied to create or update the database tables. The command used to apply migrations is:
+
+
+python manage.py migrate
+
+
+The included Dockerfile runs migrations when the application starts, so this is handled automatically during deployment.
+
+If you need to create a superuser for the Django admin area, run:
+
+
+python manage.py createsuperuser
+
+
+Follow the terminal instructions to create the administrator account. This command should be run against the production database if you want the account to be available on your deployed application.
+
+#### 4. Build and serve the frontend
+
+Vite is used to bundle the React components and their associated frontend assets for production.
+
+The production frontend build can be generated using:
+
+
 npm install
+npm run build
 
 
-##### 2. Configure environment variables
+The included Dockerfile performs the frontend build as part of the deployment process, so these commands do not normally need to be run manually on the hosting server.
 
-Create a .env file in the project root and add the following variables:
+Unlike local development, the production application does not rely on running the Vite development server with `npm run dev`. Instead, Vite builds the React islands into static assets which are served as part of the Django application.
 
+#### 5. Collect static files and start the application
 
-| Env variable            	| Value                                             	| NOTES                                                                                       	|
-|-------------------------	|---------------------------------------------------	|---------------------------------------------------------------------------------------------	|
-| DEBUG                   	| True                                              	| Set to False on your deployment                                                             	|
-| ALLOWED HOSTS           	| 127.0.0.1,localhost                               	| Set to your URL from deployment when creating Env variables on your deployment of choice    	|
-| SECURE_SSL_REDIRECT     	| False                                             	|                                                                                             	|
-| GOOGLE_KEY              	| your-google-oauth-client-secret                   	|                                                                                             	|
-| CLOUDINARY_URL          	| cloudinary://api_key:api_secret@cloud_name        	|                                                                                             	|
-| WEATHER_API_KEY         	| your-visual-crossing-key                          	|                                                                                             	|
-| STRIPE_SECRET_KEY       	| sk_test_...                                       	|                                                                                             	|
-| STRIPE_PUBLISHABLE_KEY  	| pk_test_...                                       	|                                                                                             	|
-| STRIPE_PREMIUM_PRICE_ID 	| price_...                                         	|                                                                                             	|
-| STRIPE_WEBHOOK_SECRET   	| whsec_...                                         	|                                                                                             	|
-| BREVO_API_KEY           	| your-brevo-key                                    	|                                                                                             	|
-| DEFAULT_FROM_EMAIL      	| you@example.com                                   	|                                                                                             	|
-| CONTACT_EMAIL           	| you@example.com                                   	|                                                                                             	|
-| DATABASE_URL            	| Optional but highly reccommended for deployment   	| Neon was used for this deployment                                                           	|
-| DJANGO_SECRET_KEY       	| your django secret key                            	| python -c "from django.core.management.utils import get_random_secret_key as g; print(g())" 	|
-|                         	|                                                   	|                                                                                             	|
+Django's static files need to be collected for production. This is done using:
 
 
-##### 3. Set up the database
-
-1. python manage.py makemigrations(To check whats being migrated)
-2. python manage.py migrate
-3. python manage.py createsuperuser and follow the terminal instructions to create a superuser.
+python manage.py collectstatic --noinput
 
 
-- Add destinations and attractions through the admin at /admin/. or create a json of data in the format of the example shown below and run:
--python manage.py loaddata path to your file.json
+The application is then served using Gunicorn, rather than Django's development server.
 
-Examples of data:
-countries example:   
-{  
-    "model": "destinations.country",  
-    "fields": {  
-      "name": "Japan",  
-      "code": "JPN",  
-      "continent": "Asia"  
-    }  
-  },
+The included Dockerfile handles collecting static files and starting Gunicorn when the container starts. These steps are therefore part of the automated deployment process.
 
-  destinations example:  
-    {    
-    "model": "destinations.destination",  
-    "fields": {  
-      "country": ["Japan"],  
-      "name": "Tokyo",  
-      "slug": "tokyo",  
-      "description": "A hyper-modern metropolis blending neon skyscrapers   with historic Shinto shrines.",  
-      "latitude": "35.676200",  
-      "longitude": "139.650300",  
-      "average_cost_per_day": "150.00"  
-    }  
-  },  
+#### 6. Configure third-party services
 
-attractions example:  
-  {  
-    "model": "destinations.attraction",  
-    "fields": {  
-      "destination": ["tokyo"],  
-      "name": "Senso-ji Temple",  
-      "slug": "senso-ji-temple",  
-      "description": "Tokyo's oldest and most iconic Buddhist temple located in the heart of Asakusa.",  
-      "category": "Historic",  
-      "latitude": "35.714800",  
-      "longitude": "139.796700",  
-      "average_visit_minutes": 90,  
-      "entry_cost": "0.00",  
-      "rating": "4.70",  
-      "opening_time": "06:00:00",  
-      "closing_time": "17:00:00"  
-    }  
-  
-  
+Some application features depend on external services, so their production settings need to be updated before testing the deployed website.
 
+- **Google OAuth:** Add the production domain and callback URL to the Google OAuth configuration. The callback URL follows the format `/accounts/google/login/callback/`.
+- **Stripe:** Configure the production webhook endpoint in Stripe and add its signing secret to the environment variables. Use live API keys for the production application.
+- **Cloudinary:** Ensure the production Cloudinary credentials are configured so uploaded media can be stored correctly.
+- **Visual Crossing:** Add the production API key to enable weather information.
+- **Brevo:** Configure the production API key and sender email address to enable email functionality.
 
+#### 7. Check the deployed application
 
-##### 4. Start the app
+Once deployment has completed, visit the production URL and check that the main application features are working correctly.
 
-Run both servers, each in its own terminal:
+I recommend checking the following:
 
+- The homepage and Django templates load correctly.
+- The React components mount correctly within their respective Django template elements.
+- Vite-built JavaScript and CSS assets load without errors.
+- User registration, login and Google OAuth authentication work.
+- Database content and itinerary functionality are available.
+- Uploaded images load correctly through Cloudinary.
+- Weather information displays correctly.
+- Email functionality works.
+- Stripe checkout and webhook functionality work as expected.
+- The Django admin area is accessible.
 
-##### Terminal 1: frontend (Vite)
-npm run dev
+Check the deployment logs if any errors occur during the build or application startup.
 
-##### Terminal 2: backend (Django)
-python manage.py runserver
-
-
-Open http://localhost:8000.
-
-##### Running the tests
-
-
-python manage.py test
-
-##### Code formatting
-
-black --check .
-
-
-### Deployment 
-- The following steps were used to deploy on render. Please follow the instruction whichever deployment site you choose to use 
-
-The included  Dockerfile builds the frontend, installs the Python dependencies, then on startup runs migrations, collects static files and starts Gunicorn on $PORT. Set these environment variables on your host of choice:
-
-DEBUG=False, DJANGO_SECRET_KEY, ALLOWED_HOSTS, CSRF_TRUSTED_ORIGINS, DATABASE_URL, plus all the keys listed in the .env example above (using live Stripe keys).
-
-Then register your production URLs for Google OAuth (/accounts/google/login/callback/) and the Stripe webhook.
-[back to top](#plot-my-path)
+[Back to top](#plot-my-path)
 ### Credits
 ---
 
 [back to top](#plot-my-path)
-#### Content/Media/Code/Acknowledgements 
----
-[back to top](#plot-my-path)
-#### dependencies 
----
-[back to top](#plot-my-path)
 
+#### Content, Media, Code and Acknowledgements
 
+---
+
+##### AI and Learning Resources
+
+I used AI tools as a learning aid throughout the development of this project. AI helped me understand and apply coding best practices, as well as explore different approaches to implementing features.
+
+Rather than relying on AI to complete the work for me, I used it to explain concepts, provide examples and help me understand unfamiliar areas of development. I used these examples as an opportunity to develop my own understanding of the technologies involved and apply that knowledge when building my project.
+
+AI was therefore used as a supportive learning tool, helping me build my confidence, improve my problem-solving skills and make more informed development decisions.
+
+##### Documentation and Tutorials
+
+When learning about the different features of **django-allauth** and **allauth UI**, I used the official documentation alongside practical examples to understand how the available features worked and how best to implement them within my project.
+
+The tutorials and explanations provided by **BugBytes on YouTube** were also particularly helpful in developing my understanding of django-allauth and allauth UI, allowing me to make better use of the technologies I had chosen.
+
+Throughout development, I referred to the official documentation for the different technologies and libraries used in the project. This helped me understand their functionality, explore available features and implement them appropriately.
+
+[back to top](#plot-my-path)
