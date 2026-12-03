@@ -1,59 +1,59 @@
 # Plot My Path
+
+Plot My Path is a full-stack travel-planning application built with Django (Python) and a React frontend. It helps users discover destinations, save places they are interested in, create trips and organise attractions into day-by-day itineraries.
+
+Users can tailor trips to their travel preferences and view practical information, including estimated costs and weather forecasts. The application also includes account management, a free first trip, a one-off premium upgrade and Stripe payment processing.
+
+The application is designed to make trip planning easier by bringing destination discovery and itinerary organisation together in one place.
+
 ---
 
-[To view site](https://plot-my-path.onrender.com/)
-[To view backend](https://plot-my-path.onrender.com/admin/login/?next=/admin/)
- 
+- [View the live site](https://plot-my-path.onrender.com/)
+- [View the Django admin](https://plot-my-path.onrender.com/admin/login/?next=/admin/)
+
 ## Table of Contents
 
-## [UX](#ux-1)
+- [UX](#ux)
+  - [Primary Goals](#primary-goals)
+  - [Business Goals](#business-goals)
+  - [User Goals](#user-goals)
+  - [User Stories](#user-stories)
+  - [Design Choices](#design-choices)
+  - [ERD Diagram](#erd-diagram)
+  - [Database Architecture](#database-architecture)
+  - [Wireframes](#wireframes)
+- [Features](#features)
+  - [Existing Features](#existing-features)
+  - [User Goals Mapping](#user-goals-mapping)
+- [Technologies Used](#technologies-used)
+- [Testing](#testing)
+  - [Lighthouse Tests](#lighthouse-tests)
+  - [HTML Tests](#html-tests)
+  - [CSS Testing](#css-testing)
+  - [Python Code Validation](#python-code-validation)
+  - [JSX Testing](#jsx-testing)
+  - [API Testing](#api-testing)
+  - [Security](#security)
+  - [Automated Testing](#automated-testing)
+  - [Contrast Tests](#contrast-tests)
+  - [Keyboard Accessibility Testing](#keyboard-accessibility-testing)
+  - [Manual Features and Usability Testing](#manual-features-and-usability-testing)
+  - [User Testing Results](#user-testing-results)
+  - [Bugs Found and Fixed](#bugs-found-and-fixed)
+  - [Known Issues and Future Improvements](#known-issues-and-future-improvements)
+- [Local Development and Deployment](#local-development-and-deployment)
+  - [Local Development](#local-development)
+  - [Production Deployment](#production-deployment)
+- [Credits](#credits)
+  - [Content, Media, Code and Acknowledgements](#content-media-code-and-acknowledgements)
 
-- [Primary Goals](#primary-goals) 
-- [Business Goals](#business-goals)
-- [User Goals](#user-goals) 
-- [User Stories](#user-stories)
-- [Design Choices](#design-choices) 
-- [ERD Diagram](#erd-diagram) 
-- [Database Architecture](#database-architecture)
-- [Wireframes](#wireframes) 
-
-## [Features](#features-1)
-
-- [Existing features](#existing-features) 
-- [User Goals mapping](#user-goals-mapping) 
-- [User Goals still to implement](#user-goals-still-to-implement) 
-
-## [Technologies used](#technologies-used-1)
-
-## [Testing](#testing-1)
-
-- [Lighthouse tests](#lighthouse-tests) 
-- [HTML tests](#html-tests) 
-- [CSS tests](#css-tests) 
-- [Python code validation](#python-code-validation)
-- [JSX Testing](#jsx-testing)
-- [API Testing](#api-testing) 
-- [Security](#security) 
-- [Automated Testing](#automated-testing) 
-- [Contrast tests](#contrast-tests) 
-- [Keyboard Accessibility tests](#keyboard-accessibility-tests) 
-- [Manual Features and Usability Testing Log](#manual-features-and-usability-testing-log) 
-
-## [Deployment](#deployment-1) 
-
-- [How to run this project](#how-to-run-this-project) 
-
-## [Credits](#credits-1) 
-
-- [Content/Media/Code/Acknowledgements](#contentmediacodeacknowledgements) 
-- [dependencies](#dependencies) 
-
-### UX
----
-#### Primary Goals
+## UX
 ---
 
-The primary goals of Plot My Path are:
+### Primary Goals
+---
+
+The primary goals for Plot My Path are:
 
 - To simplify planning a trip by taking users from a destination idea to a day-by-day itinerary in one guided flow.
 - To provide a wide selection of destinations and attractions that users can browse and search.
@@ -61,11 +61,12 @@ The primary goals of Plot My Path are:
 - To bring practical information such as costs, opening times and weather together in one place.
 - To get users trying destinations and attractions they may not have considered before.
 
-[Back to top](#plot-my-path) 
-#### Business Goals
+[Back to top](#plot-my-path)
+
+### Business Goals
 ---
 
-The business goals of Plot My Path are:
+The business goals for Plot My Path are:
 
 - To let users experience the app with a free first trip before they are asked to pay.
 - To convert free users into premium members through a one-off £5 payment that unlocks unlimited trips.
@@ -75,11 +76,12 @@ The business goals of Plot My Path are:
 - To give users an easy way to get help through a contact form.
 - Long term business goals include recommending attractions to users based on their saved travel preferences.
 
-[back to top](#plot-my-path)
-#### User Goals
+[Back to top](#plot-my-path)
+
+### User Goals
 ---
 
-The goals for users would be:
+The user goals are:
 
 - Save time researching and organising a trip by having everything in one place.
 - Plan realistic days using attraction opening times, visit lengths and the weather forecast.
@@ -88,8 +90,9 @@ The goals for users would be:
 - Pay once rather than commit to a subscription, with the option of a refund if premium isn't right for them.
 - Know that their trips and personal details are private.
 
-[back to top](#plot-my-path)
-#### User Stories
+[Back to top](#plot-my-path)
+
+### User Stories
 ---
 
 Acceptance criteria are listed beneath each user story.
@@ -97,197 +100,198 @@ Acceptance criteria are listed beneath each user story.
 **Accounts and onboarding**
 
 1. As a new visitor, I can create an account with my name, email and password so that I can save and manage my own trips.
-  - First name and last name are required.
-  - After signing up I am told to check my inbox to verify my email.
-  - I cannot sign in until my email address has been verified.
+    - First name and last name are required.
+    - After signing up I am told to check my inbox to verify my email.
+    - I cannot sign in until my email address has been verified.
 
-2. As a visitor, I can view a landing page and information so that I understand what the app does before I sign up.
-  - Both pages can be viewed without signing in.
+2. As a visitor, I can view the landing and onboarding pages so that I understand what the app does before I sign up.
+    - Both pages can be viewed without signing in.
 
 3. As a signed-in user, I can see a personalised homepage so that I feel welcomed and get ideas straight away.
-  - The greeting changes between morning, afternoon and evening.
-  - A selection of featured destinations is shown.
+    - The greeting changes between morning, afternoon and evening.
+    - A selection of featured destinations is shown.
 
 4. As a signed-in user, I can view my profile page so that I can see my account and membership in one place.
-  - Messages about my membership and refunds appear here.
+    - Messages about my membership and refunds appear here.
 
 **Discovering destinations**
 
 5. As a signed-in user, I can browse destinations by continent so that I can narrow down where I want to go.
-  - All destinations are shown by default.
-  - Choosing a continent filters the list.
+    - All destinations are shown by default.
+    - Choosing a continent filters the list.
 
 6. As a signed-in user, I can search destinations by name so that I can find a place quickly.
-  - Partial matches are returned, up to a maximum of 10.
-  - An empty search returns no results.
+    - Partial matches are returned, up to a maximum of 10.
+    - An empty search returns no results.
 
 7. As a signed-in user, I can view a destination's details so that I can decide whether it suits me.
-  - The page shows the description, average cost per day, image and attractions.
-  - It shows whether I have already saved the destination.
+    - The page shows the description, average cost per day, image and attractions.
+    - It shows whether I have already saved the destination.
 
 8. As a signed-in user, I can see an attraction's category, visit length, entry cost, rating and opening times so that I can plan realistic days.
 
-9.  As a signed-in user, I can save and unsave destinations so that I can build a shortlist for later.
-  - The same destination cannot be saved twice.
-  - The heart/favourite state updates without reloading the page.
+9. As a signed-in user, I can save and unsave destinations so that I can build a shortlist for later.
+    - The same destination cannot be saved twice.
+    - The heart/favourite state updates without reloading the page.
 
 10. As a signed-in user, I can view my saved destinations so that I can quickly return to the places I liked.
-  - Only my own saved destinations are shown.
+    - Only my own saved destinations are shown.
 
 **Creating a trip**
 
 11. As a signed-in user, I can create a trip through a step-by-step form so that setting up a trip feels simple.
-  - The steps are preferences, destination and name, dates and budget, and a final review.
-  - When I finish I am taken straight to my itinerary page
+    - The steps are preferences, destination and name, dates and budget, and a final review.
+    - When I finish I am taken straight to my itinerary page.
 
 12. As a signed-in user, I can set my travel style and interests so that my trips reflect what I enjoy.
-  - My preferences are saved to my profile and loaded into the itinerary builder.
+    - My preferences are saved to my profile and loaded into the itinerary builder.
 
 13. As a signed-in user, I can only enter sensible dates so that I don't create an impossible trip.
-  - The start date cannot be in the past.
-  - The end date cannot be before the start date.
-  - A trip must be at least one day long.
+    - The start date cannot be in the past.
+    - The end date cannot be before the start date.
+    - A trip must be at least one day long.
 
 14. As a free user, I am told when I have used my free trip so that I understand how to create more.
-  - After one trip I am redirected to my profile with a message about upgrading.
-  - The limit is checked again when the form is submitted.
-  - Premium members and staff are not limited.
+    - After one trip I am redirected to my profile with a message about upgrading.
+    - The limit is checked again when the form is submitted.
+    - Premium members and staff are not limited.
 
 15. As a signed-in user, I can view all of my trips so that I can pick up where I left off.
-  - Trips are listed with the most recent start date first.
-  - Only my own trips are shown.
+    - Trips are listed with the most recent start date first.
+    - Only my own trips are shown.
 
 16. As a signed-in user, I can delete a trip so that I can remove plans I no longer need.
-  - Only my own trips can be deleted.
-  - A confirmation message is shown.
+    - Only my own trips can be deleted.
+    - A confirmation message is shown.
 
 **Building an itinerary**
 
 17. As a signed-in user, I can see a day for every date of my trip so that I can plan one day at a time.
-  - Days are numbered from 1 and created automatically.
-  - Reopening the itinerary never creates duplicate days.
+    - Days are numbered from 1 and created automatically.
+    - Reopening the itinerary never creates duplicate days.
 
 18. As a signed-in user, I can add an attraction to a day with a start and end time so that I can build a realistic plan.
-  - The attraction must belong to the trip's destination.
-  - The start time must be before the end time.
-  - Invalid or missing information returns a clear error.
+    - The attraction must belong to the trip's destination.
+    - The start time must be before the end time.
+    - Invalid or missing information returns a clear error.
 
 19. As a signed-in user, I can alter or remove an activity from a day so that I can change my plans.
-  - The remaining activities are renumbered with no gaps.
+    - The remaining activities are renumbered with no gaps.
 
 20. As a signed-in user, I can see the weather forecast for my trip dates so that I can plan around it.
-  - Daily temperatures, conditions and chance of rain are shown.
-  - If the weather service is unavailable, a message is shown and the itinerary still loads.
+    - Daily temperatures, conditions and chance of rain are shown.
+    - If the weather service is unavailable, a message is shown and the itinerary still loads.
 
 21. As a signed-in user, I can be confident that other people cannot see or change my trips so that my plans stay private.
-  - Requesting another user's trip returns "not found".
+    - Requesting another user's trip returns "not found".
 
 **Premium membership and payments**
 
-22.  As a free user, I can pay a one-off fee to become a premium member so that I can create unlimited trips.
-  - Payment is taken through Stripe Checkout.
-  - If I am already a premium member I am redirected and cannot pay twice.
+22. As a free user, I can pay a one-off fee to become a premium member so that I can create unlimited trips.
+    - Payment is taken through Stripe Checkout.
+    - If I am already a premium member I am redirected and cannot pay twice.
 
 23. As a user who has paid, I can have my membership activated reliably so that I get what I paid for.
-  - The success page checks that the payment belongs to me and has been completed.
-  - A Stripe webhook also activates the membership as a backup.
-  - Duplicate callbacks do not create duplicate payments.
+    - The success page checks that the payment belongs to me and has been completed.
+    - A Stripe webhook also activates the membership as a backup.
+    - Duplicate callbacks do not create duplicate payments.
 
 24. As a user whose payment fails, I can see a clear message so that I know what happened and can try again.
 
 25. As a premium member, I can request a refund so that I am protected if premium isn't right for me.
-  - Refunds are available within 14 days of purchase and when no more than 3 trips have been created since.
-  - Premium access is removed and the payment is marked as refunded.
- 
+    - Refunds are available within 14 days of purchase and when no more than 3 trips have been created since.
+    - Premium access is removed and the payment is marked as refunded.
 
 **Recommendations and support**
 
 26. As a signed-in user, I can receive recommended attractions for my trip based on my preferences so that I can discover things I'd enjoy.
-  - Each recommendation has a score and a short reason.
-  - The highest scoring recommendations are shown first.
+    - Each recommendation has a score and a short reason.
+    - The highest scoring recommendations are shown first.
 
 27. As a visitor or signed-in user, I can contact the team through a form so that I can get help.
-  - Name, email, subject and message are required.
-  - If I am signed in, my name and email are filled in for me.
-  - The team receives my message by email and can reply directly to me.
+    - Name, email, subject and message are required.
+    - If I am signed in, my name and email are filled in for me.
+    - The team receives my message by email and can reply directly to me.
 
-[back to top](#plot-my-path)
-#### Design Choices
+[Back to top](#plot-my-path)
+
+### Design Choices
 ---
 
 Plot My Path is a mobile-first travel planning app. Its interface helps users discover destinations, create trips, organise activities and make decisions while travelling.
 
-The design uses a clean, modern style with rounded cards, generous spacing, clear typography, imagery and a purple and blue colour scheme. These choices make the app feel approachable and easy to navigate, while keeping travel information the main focus.
+The design uses a clean, modern style with rounded cards, generous spacing, clear typography, imagery and a purple and blue colours for the light theme and black and orange for the dark theme scheme. These choices make the app feel approachable and easy to navigate while providing customisable options, while keeping travel information the main focus.
 
 The layout adapts progressively to larger screens rather than creating separate mobile, tablet and desktop experiences. On small screens, information is prioritised and shown one step at a time. On larger screens, related information can appear side by side, making better use of the space.
 
 This suits a travel app because people use it in different contexts: planning at home on a desktop, researching destinations on a tablet, or checking an itinerary on a phone while travelling.
 
-[back to top](#plot-my-path)
-#### ERD Diagram
+[Back to top](#plot-my-path)
+
+### ERD Diagram
 ---
 
 <details>
-<summary> ERD Data flow  </summary>
-
+<summary>ERD Data flow</summary>
 
  | Model       	| Relationship      	| Model               	|
 |-------------	|-------------------	|---------------------	|
-| User        	| has               	| Travel_Preference   	|
-| User        	| Saves             	| Saved_Destination   	|
+| User        	| has               	| TravelPreference   	|
+| User        	| saves             	| SavedDestination   	|
 | User        	| creates           	| Trip                	|
 | User        	| makes             	| Payment             	|
-| User        	| holds             	| Prermium_Membership 	|
-| User        	| recieves          	| Recommendation      	|
-| Payment     	| activates         	| Premium_Membership  	|
+| User        	| holds             	| PremiumMembership 	|
+| User        	| receives          	| Recommendation      	|
+| Payment     	| activates         	| PremiumMembership  	|
 |             	|                   	|                     	|
 | Country     	| contains          	| Destination         	|
 | Destination 	| has               	| Attraction          	|
-| Destination 	| saved as          	| Saved_Destination   	|
+| Destination 	| saved as          	| SavedDestination   	|
 | Destination 	| is visited in     	| Trip                	|
 |             	|                   	|                     	|
-| Trip        	| is split into     	| Trip_Day            	|
+| Trip        	| is split into     	| TripDay            	|
 | Trip        	| generates         	| Recommendation      	|
-| Trip Day    	| schedules         	| Planned_activity    	|
-| Attraction  	| is scheduled as   	| Planned_Activity    	|
+| TripDay    	| schedules         	| PlannedActivity    	|
+| Attraction  	| is scheduled as   	| PlannedActivity    	|
 | Attraction  	| is recommended in 	| Recommendation      	|
 </details>
 
 <details>
-<summary> ERD Diagram  </summary>
+<summary>ERD Diagram</summary>
 
 ![ERD diagram](/static/images/readme-img/pmp-erd.png)
 </details>
 
-[back to top](#plot-my-path)
-#### Database Architecture
+[Back to top](#plot-my-path)
+
+### Database Architecture
 ---
 
 <details>
-<summary> Database Architecture </summary>
+<summary>Database Architecture</summary>
 
-The backend application uses a relational database structure built with Django. Below is a description of the database entities shown in the ERD diagram above. The User model is provided by Django and django-allauth, so it is not described here.
+The backend uses a relational database structure managed by Django. Below is a description of the database entities shown in the ERD diagram above. The User model is provided by Django (with django-allauth handling authentication), so it is not described here.
 
-###### TravelPreference Model
+##### TravelPreference Model
 
 - user: A ForeignKey linking the preferences to the user's account, using models.CASCADE so they are removed if the user is deleted.
 - travel_style: A CharField with a 50-character limit, restricted to a set of choices (adventure, relaxation, city break, culture, food & drink and nature).
 - walking_preference, culture, food, nature, history, nightlife, family_friendly, solo_travel: BooleanFields that record the user's interests, each defaulting to False.
 
-###### SavedDestination Model
+##### SavedDestination Model
 
 - user: A ForeignKey linking the saved item to a user, with the related name saved_destinations and cascading deletes.
 - destination: A ForeignKey linking the saved item to a Destination, with the related name saved_by_users and cascading deletes.
 - created_at: A DateTimeField that records when the destination was saved, set automatically.
 - Meta: A unique_together constraint on user and destination to stop the same destination being saved twice.
 
-###### Country Model
+##### Country Model
 
 - name: A CharField with a 100-character limit that stores the country name and is used as the natural key when loading fixtures.
 - code: A CharField with a 3-character limit that stores the ISO country code.
 - continent: A CharField with a 50-character limit that is used to filter destinations.
 
-###### Destination Model
+##### Destination Model
 
 - country: A ForeignKey to the Country model with the related name destinations and cascading deletes.
 - name: A CharField with a 100-character limit.
@@ -297,7 +301,7 @@ The backend application uses a relational database structure built with Django. 
 - average_cost_per_day: A DecimalField (10 digits, 2 decimal places) storing the estimated daily cost.
 - get_image_url: A property that builds the Cloudinary image address from the slug so images do not need to be stored in the database.
 
-###### Attraction Model
+##### Attraction Model
 
 - destination: A ForeignKey to the Destination model with the related name attractions and cascading deletes.
 - name, slug, description: Fields storing the attraction name, its slug and a full description.
@@ -310,7 +314,7 @@ The backend application uses a relational database structure built with Django. 
 - Meta: A unique_together constraint on destination and slug.
 - get_image_url: A property that builds the Cloudinary image address from the slug.
 
-###### Trip Model
+##### Trip Model
 
 - user: A ForeignKey to the user who owns the trip, with the related name trips and cascading deletes.
 - destination: A ForeignKey to the Destination model with the related name trips and cascading deletes.
@@ -319,14 +323,14 @@ The backend application uses a relational database structure built with Django. 
 - budget: A DecimalField (10 digits, 2 decimal places) storing the user's budget.
 - created_at and updated_at: DateTimeFields set automatically when the trip is created and updated.
 
-###### TripDay Model
+##### TripDay Model
 
 - trip: A ForeignKey to the Trip model with the related name trip_days and cascading deletes.
 - date: A DateField storing the calendar date of the day.
 - day_number: An IntegerField storing the day's position within the trip.
 - notes: An optional TextField for the user's notes.
 
-###### PlannedActivity Model
+##### PlannedActivity Model
 
 - trip_day: A ForeignKey to the TripDay model with the related name planned_activities and cascading deletes.
 - attraction: A ForeignKey to the Attraction model with the related name planned_activities and cascading deletes.
@@ -336,7 +340,7 @@ The backend application uses a relational database structure built with Django. 
 - status: A CharField with a 50-character limit, defaulting to "scheduled".
 - Meta: Orders activities by the order field.
 
-###### Recommendation Model
+##### Recommendation Model
 
 - user: A ForeignKey to the user receiving the recommendation, with the related name recommendations and cascading deletes.
 - trip: A ForeignKey to the Trip model with the related name recommendations and cascading deletes.
@@ -346,7 +350,7 @@ The backend application uses a relational database structure built with Django. 
 - created_at: A DateTimeField set automatically when the recommendation is created.
 - Meta: Orders recommendations from the highest score to the lowest.
 
-###### Payment Model
+##### Payment Model
 
 - user: A ForeignKey to the user who paid, with the related name payments and cascading deletes.
 - stripe_payment_id: An optional, unique CharField (255 characters) storing the Stripe payment ID, which also stops the same payment being recorded twice.
@@ -356,7 +360,7 @@ The backend application uses a relational database structure built with Django. 
 - created_at: A DateTimeField set automatically when the payment is recorded.
 - amount_pounds: A property that converts the stored pence amount into pounds.
 
-###### PremiumMembership Model
+##### PremiumMembership Model
 
 - user: A OneToOneField to the user with the related name membership, so each user can only have one membership.
 - payment: An optional OneToOneField to the Payment model that uses models.SET_NULL so the membership remains if the payment record is removed.
@@ -368,133 +372,253 @@ The backend application uses a relational database structure built with Django. 
 
 </details>
 
-[back to top](#plot-my-path)
-#### Wireframes 
----
-Mobile Wireframes 
----
-- Landing page
-- ![landing page](/static/images/readme-img/mobile-landing-page.png) 
-- Login page
-- ![login page](/static/images/readme-img/mobile-login-page.png)
-- Register page
-- ![register page](/static/images/readme-img/mobile-register-page.png)
-- onboarding pages
-- ![onboarding page](/static/images/readme-img/mobile-onboarding-pages.png)
-- Home page
-- ![home page](/static/images/readme-img/mobile-homepage.png)
-- Explore destination page
-- ![explore destination page](/static/images/readme-img/mobile-explore-destination.png)
-- Destination detail page
-- ![destination detail page](/static/images/readme-img/mobile-destination-detail.png)
-- Create plan page
-- ![create page](/static/images/readme-img/mobile-create-plan.png)
-- Profile page
-- ![profile page](/static/images/readme-img/mobile-profile.png)
+[Back to top](#plot-my-path)
 
-Tablet Wireframes
---- 
-- Note: For landing page, login/register and onboarding pages please see mobile wireframes as the view on tablet will be identical but on a larger scale. 
-- Homepage
-- ![]
-Desktop Wireframes
---- 
-- Note:For landing page, login/register and onboarding pages please see mobile wireframes as the view on desktop will be identical but on a larger scale.  
-[back to top](#plot-my-path)
- 
-[back to top](#plot-my-path)
-### Features
----      
-#### Existing features
+### Wireframes
+
+<details>
+<summary><strong>Landing Page</strong></summary>
+
+![Landing page mobile wireframe](/static/images/readme-img/landing-page-mobile-wireframe.png)
+
+Only a mobile wireframe has been provided, as the layout is the same across all screen sizes. The page uses a background image that expands as the screen gets larger, while the title, logo, text and button remain centred regardless of screen size. The only difference is the navigation: on mobile the navbar sits at the bottom of the screen, while on tablet and larger screens it moves to the top and a footer is displayed, as shown in the `base.html` wireframes below.
+
+</details>
+
+<details>
+<summary><strong>Onboarding Pages</strong></summary>
+
+![Onboarding mobile wireframe](/static/images/readme-img/onboarding-mobile-wireframe.png)
+
+Like the landing page, the layout of these pages is identical across screen sizes, expanding to make the most of the space available. For this reason, the mobile wireframe applies to all screen sizes. The only difference is the navigation: on mobile the navbar sits at the bottom of the screen, while on tablet and larger screens it moves to the top and a footer is displayed, as shown in the `base.html` wireframes below.
+
+</details>
+
+<details>
+<summary><strong>Login, Register and All Allauth Pages</strong></summary>
+
+![Login/register mobile wireframe](/static/images/readme-img/sign-in-wireframe-mobile.png)
+
+All django-allauth pages, including sign-in and registration, inherit from the same allauth `base.html` template and sit within the same daisyUI card, so the layout is identical across screen sizes. Once the card reaches a certain width, the screen and background expand around it. For this reason, the mobile wireframe applies to all screen sizes. The only differences are the content of the card, which displays a different allauth form depending on the URL, and the navigation: on mobile the navbar sits at the bottom of the screen, while on tablet and larger screens it moves to the top and a footer is displayed, as shown in the `base.html` wireframes below.
+
+</details>
+
+<details>
+<summary><strong>Home Page</strong></summary>
+
+![Home mobile wireframe](/static/images/readme-img/home-mobile-wireframe.png)
+![Home tablet wireframe](/static/images/readme-img/home-tablet-wireframe.png)
+
+On mobile screens, cards are stacked vertically to make the best use of the available space. As the screen gets larger, the hero image with the instructions overlaid expands to fill the top half of the screen, and the popular destination cards sit side by side instead of stacking. The tablet layout expands to fill the available space, which is why no desktop wireframe is provided.
+
+</details>
+
+<details>
+<summary><strong>Destinations Page</strong></summary>
+
+![Destinations mobile wireframe](/static/images/readme-img/destinations-mobile-wireframe.png)
+![Destinations tablet wireframe](/static/images/readme-img/destinations-tablet-wireframe.png)
+![Destinations desktop wireframe](/static/images/readme-img/destinations-desktop-wireframe.png)
+
+The title and search bar remain consistent across screen sizes, while the filter-by-continent tabs gradually unwrap and expand to fill the space as the screen gets larger. Beneath the tabs, destinations are stacked vertically on mobile, then move to a two-column grid on tablet and a three then four-column grid on desktop to make the best use of the available space.
+
+</details>
+
+<details>
+<summary><strong>Destination Detail Page</strong></summary>
+
+![Destination detail mobile wireframe](/static/images/readme-img/destination-detail-mobile-wireframe.png)
+![Destination detail tablet wireframe](/static/images/readme-img/destination-detail-tablet-wireframe.png)
+
+Like the rest of the site, cards stack vertically on mobile screens before expanding to fill the space on larger screens. On tablet and larger screens, four attractions are displayed in a two-column grid so that everything is evenly spaced. The cards maintain their ratios while expanding to fill the available space as the screen grows.
+
+</details>
+
+<details>
+<summary><strong>Trip Builder Page</strong></summary>
+
+![Trip builder mobile wireframe](/static/images/readme-img/trip-builder-mobile-wireframe.png)
+
+Like the sign-in pages, the trip builder card stays near identical on all screen sizes, with the page expanding around it. The only difference is the navigation: on mobile the navbar sits at the bottom of the screen, while on tablet and larger screens it moves to the top and a footer is displayed, as shown in the `base.html` wireframes below.
+
+</details>
+
+<details>
+<summary><strong>Itinerary Builder</strong></summary>
+
+![Itinerary builder mobile wireframe](/static/images/readme-img/itinerary-builder-mobile-wireframe.png)
+
+Like the other pages on this site, the itinerary builder follows the layout of the mobile wireframe, with each tab expanding to fill the relevant space while keeping its ratios. The map and weather data are provided by external APIs. The itinerary builder builds on the trip builder wizard by splitting the trip into individual days, with the ability to add and remove activities while keeping track of your budget. Available activities are also shown on a map of the destination, so you can plan each day around the distance between attractions while keeping an eye on the forecast.
+
+</details>
+
+<details>
+<summary><strong>Upcoming Trips</strong></summary>
+
+![Upcoming trips mobile wireframe](/static/images/readme-img/upcoming-trips-mobile-wireframe.png)
+![Upcoming trips tablet wireframe](/static/images/readme-img/upcoming-trips-tablet-wireframe.png)
+![Upcoming trips desktop wireframe](/static/images/readme-img/upcoming-trips-desktop-wireframe.png)
+
+The layout of the upcoming trips page expands with the screen size, starting as a single column and growing to two and then three columns as the screen gets larger.
+
+</details>
+
+<details>
+<summary><strong>Saved Destinations</strong></summary>
+
+![Saved destinations mobile wireframe](/static/images/readme-img/saved-destinations-mobile-wireframe.png)
+![Saved destinations tablet wireframe](/static/images/readme-img/saved-destinations-tablet-wireframe.png)
+![Saved destinations desktop wireframe](/static/images/readme-img/saved-destinations-desktop-wireframe.png)
+
+Similar to the upcoming trips page, this page starts with all cards in a single column, moves to a two-column grid at tablet width, then to a three-column grid at desktop size to make the best use of space, with all cards expanding within their ratios.
+
+</details>
+
+<details>
+<summary><strong>Profile Page</strong></summary>
+
+![Profile mobile wireframe](/static/images/readme-img/profile-mobile-wireframe.png)
+
+The profile page layout is designed to be simple, allowing easy navigation to wherever the user needs to go. It includes a conditional admin button for superusers, as well as activate membership or cancel and refund buttons depending on the user's membership status. The layout does not change with screen size, so the mobile wireframe covers all screen sizes apart from the navigation: on mobile the navbar sits at the bottom of the screen, while on tablet and larger screens it moves to the top and a footer is displayed, as shown in the `base.html` wireframes below.
+
+</details>
+
+<details>
+<summary><strong>Contact Form</strong></summary>
+
+![Contact form wireframe](/static/images/readme-img/contact-form-wireframe.png)
+
+Although the contact form card expands slightly to make the best use of space, it stays near identical on all screen sizes, so the mobile wireframe covers all screen sizes.
+
+</details>
+
+<details>
+<summary><strong>base.html</strong></summary>
+
+![Base mobile wireframe](/static/images/readme-img/base-mobile-wireframe.png)
+![Base tablet and desktop wireframe](/static/images/readme-img/base-tablet-desktop-wireframe.png)
+
+These wireframes show how the navigation changes across screen sizes. On mobile, the navbar sits at the bottom of the screen. On tablet and larger screens, the navbar moves to the top and a footer is displayed at the bottom of the page.
+
+</details>
+
+[Back to top](#plot-my-path)
+
+## Features
 ---
 
-##### Trip planning
+### Existing Features
+---
+
+#### Trip planning
 - **Guided trip creation:** a four-step wizard collects your travel preferences, destination and trip name, dates and budget, then a review step before the trip is created.
 - **Travel preferences:** choose a travel style and interests such as culture, food, nature, history, nightlife, family-friendly and solo travel. Your preferences are saved to your profile.
 - **Itinerary builder:** every trip gets a day-by-day itinerary generated automatically from its start and end dates.
 - **Plan activities:** add attractions from your destination to any day with start and end times, and remove them again. Activities are numbered in order, and the numbering closes up when one is deleted.
 - **Weather forecast:** daily forecasts (temperatures, conditions and chance of rain) are shown for your trip dates, powered by Visual Crossing. If the forecast is unavailable, the itinerary still loads.
-- **My trips:** view and delete your own trips.
+- **Upcoming trips:** view and delete your own trips.
 
-##### Destinations
+#### Destinations
 - **Browse destinations and attractions:** explore destinations, each with its own set of attractions (category, entry cost, typical visit length and opening times).
 - **Favourites:** save destinations with a one-click favourite button, without reloading the page.
 - **Search:** a live search bar for finding destinations.
 
-##### Accounts and membership
+#### Accounts and membership
 - **Sign up and log in:** email-based accounts, plus sign in with Google.
 - **Onboarding:** a short onboarding flow for new users.
 - **Free and premium plans:** free accounts can create one trip, and premium members can create as many as they like. Premium upgrades are handled through Stripe Checkout.
-- **Profile page** for managing your account and membership.
+- **Profile page:** manage your account and membership.
 
-##### Design and experience
+#### Design and experience
 - **Responsive layout:** a bottom navigation bar on mobile that moves to the top on larger screens.
 - **Light and dark themes:** a theme toggle (Fantasy and Sunset) that remembers your choice and falls back to your system preference.
-- **Flash messages** that fade out automatically.
-- **Custom 404 page.**
+- **Flash messages:** notifications fade out automatically.
+- **Custom 404 page:** shown when a page cannot be found.
+-**help and contact form** so you can get in touch with any problems or queries. 
 
-##### Built with
+#### Built with
 Django, django-allauth, React, Vite (via django-vite), Tailwind CSS with daisyUI, Cloudinary for images, Stripe for payments, Brevo for email, and WhiteNoise for static files.
 
-[back to top](#plot-my-path)
-#### User Goals mapping
+[Back to top](#plot-my-path)
+
+### User Goals Mapping
 ---
 | User Story No | Implemented | Evidence or still to implement                                                                                                                                                                                                                                                                                                            |
 |---------------|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | 1             | Yes         |  [sign up evidence](/static/images/readme-img/Account-onboarding-evidence-1.png),  [sign up fields](/static/images/readme-img/Account-signup-evidence-2.png),  [account verification email](/static/images/readme-img/account-verification-email.png)                                        |
-| 2             | Yes         | [landing page](/static/images/readme-img/landing-page-us2.png), [onboarding page1](/static/images/readme-img/onboarding1-us2.png), [onboarding page 2](/static/images/readme-img/onboarding2-us2.png), [onboarding page 3](/static/images/readme-img/onboarding3-us2.png)     |
-| 3             | Yes         | [hoempage greeting ](/static/images/readme-img/homepage-greeting.png), [popular destinations on homepage](/static/images/readme-img/homepage-popdestinations.png)                                                                                                                                           |
+| 2             | Yes         | [landing page](/static/images/readme-img/landing-page-us2.png), [onboarding page 1](/static/images/readme-img/onboarding1-us2.png), [onboarding page 2](/static/images/readme-img/onboarding2-us2.png), [onboarding page 3](/static/images/readme-img/onboarding3-us2.png)     |
+| 3             | Yes         | [homepage greeting ](/static/images/readme-img/homepage-greeting.png), [popular destinations on homepage](/static/images/readme-img/homepage-popdestinations.png)                                                                                                                                           |
 | 4             | Yes         | [profile page](/static/images/readme-img/profile-page.png)                                                                                                                                                                                                                                                                 |
-| 5             | yes         | [all destinations](/static/images/readme-img/destinations-all.png), [continent filtered results ](/static/images/readme-img/filtered-destinations.png)                                                                                                                                                      |
-| 6             | yes         | [empty search with no results ](/static/images/readme-img/destination-empty-search.png), [search results after typing](/static/images/readme-img/destination-search-results.png)                                                                                                                            |
-| 7             | yes         | [destination detail page](/static/images/readme-img/destination-detail.png)                                                                                                                                                                                                                                                |
+| 5             | Yes         | [all destinations](/static/images/readme-img/destinations-all.png), [continent filtered results ](/static/images/readme-img/filtered-destinations.png)                                                                                                                                                      |
+| 6             | Yes         | [empty search with no results ](/static/images/readme-img/destination-empty-search.png), [search results after typing](/static/images/readme-img/destination-search-results.png)                                                                                                                            |
+| 7             | Yes         | [Destination detail page](/static/images/readme-img/destination-detail.png)                                                                                                                                                                                                                                                |
 | 8             | No          | Currently only shows brief description of attraction but backend data is in place for later development.                                                                                                                                                                                                                                  |
-| 9             | yes         | [favourite button ](/static/images/readme-img/favourite-button.png), [saved destination page with no duplicates](/static/images/readme-img/saved-destinations.png)                                                                                                                                          |
-| 10            | yes         | [saved destinations page ](/static/images/readme-img/saved-destinations.png)                                                                                                                                                                                                                                               |
-| 11            | yes         | [wizard form page 1 ](/static/images/readme-img/wizard-form-1.png), [wizard form page 2](/static/images/readme-img/wizard-form-2.png), [wizard form page 3 ](/static/images/readme-img/wizard-form-3.png), [waizard form page 4](/static/images/readme-img/wizard-form-4.png) |
-| 12            | yes         | [if preferences are saved it will match interest in itinerary builder on both drop down and flag up once selected](/static/images/readme-img/preferences-saved.png)                                                                                                                                                        |
-| 13            | yes         | [start date in past error ](/static/images/readme-img/same-day-error.png), [end date before start date error ](/static/images/readme-img/past-date-error.png), [no longer than one day error message](/static/images/readme-img/end-date-error.png)                                          |
-| 14            | yes         | [profile redirect with message after free useage](/static/images/readme-img/profile-page-warning.png)                                                                                                                                                                                                                      |
-| 15            | yes         | [trip page](/static/images/readme-img/trips-page.png)                                                                                                                                                                                                                                                                      |
-| 16            | yes         | [deleting a trip warning ](/static/images/readme-img/trip-deletion-1.png), [deleting a trip confirmation ](/static/images/readme-img/trip-deletion-2.png)                                                                                                                                                         |
-| 17            | yes         | [days display on itinerary page](/static/images/readme-img/itinerary-page-days.png)                                                                                                                                                                                                                                           |
-| 18            | yes         | [adding attraction](/static/images/readme-img/adding-attraction.png), [no attraction selected error ](/static/images/readme-img/no-attraction-error.png), [start time error message](/static/images/readme-img/attraction-start-time-error.png)                                                       |
-| 19            | no          | Currently can only remove activity, cannot update it. Feature to be added in later update                                                                                                                                                                                                                                                 |
-| 20            | yes         | [normal weather page](/static/images/readme-img/weather.png), [no weather to display page](/static/images/readme-img/no-weather.png)                                                                                                                                                                        |
-| 21            | yes         | Each trip is assigned to that users id so unless signed in as that user you do not even know if they have any trips planned let alone view them.                                                                                                                                                                                          |
-| 22            | yes         | [stripe payment page](/static/images/readme-img/stripe-payment-page.png), [Cancel and refund button appears so that being charged twice is not an option as you cannot be redirected](/static/images/readme-img/cancel-refund-button.png)                                                                         |
-| 23            | Yes         | [payment success page](/static/images/readme-img/payment-success.png), [premium memnership badge](/static/images/readme-img/premium-membership-profile.png)                                                                                                                                                       |
+| 9             | Yes         | [favourite button ](/static/images/readme-img/favourite-button.png), [saved destination page with no duplicates](/static/images/readme-img/saved-destinations.png)                                                                                                                                          |
+| 10            | Yes         | [saved destinations page ](/static/images/readme-img/saved-destinations.png)                                                                                                                                                                                                                                               |
+| 11            | Yes         | [wizard form page 1 ](/static/images/readme-img/wizard-form-1.png), [wizard form page 2](/static/images/readme-img/wizard-form-2.png), [wizard form page 3 ](/static/images/readme-img/wizard-form-3.png), [wizard form page 4](/static/images/readme-img/wizard-form-4.png) |
+| 12            | Yes         | [if preferences are saved it will match interest in itinerary builder on both drop down and flag up once selected](/static/images/readme-img/preferences-saved.png)                                                                                                                                                        |
+| 13            | Yes         | [start date in past error ](/static/images/readme-img/same-day-error.png), [end date before start date error ](/static/images/readme-img/past-date-error.png), [at least one day error message](/static/images/readme-img/end-date-error.png)                                          |
+| 14            | Yes         | [profile redirect with message after free usage](/static/images/readme-img/profile-page-warning.png)                                                                                                                                                                                                                      |
+| 15            | Yes         | [trip page](/static/images/readme-img/trips-page.png)                                                                                                                                                                                                                                                                      |
+| 16            | Yes         | [deleting a trip warning ](/static/images/readme-img/trip-deletion-1.png), [deleting a trip confirmation ](/static/images/readme-img/trip-deletion-2.png)                                                                                                                                                         |
+| 17            | Yes         | [days display on itinerary page](/static/images/readme-img/itinerary-page-days.png)                                                                                                                                                                                                                                           |
+| 18            | Yes         | [adding attraction](/static/images/readme-img/adding-attraction.png), [no attraction selected error ](/static/images/readme-img/no-attraction-error.png), [start time error message](/static/images/readme-img/attraction-start-time-error.png)                                                       |
+| 19            | No          | Currently can only remove activity, cannot update it. Feature to be added in later update                                                                                                                                                                                                                                                 |
+| 20            | Yes         | [normal weather page](/static/images/readme-img/weather.png), [no weather to display page](/static/images/readme-img/no-weather.png)                                                                                                                                                                        |
+| 21            | Yes         | Each trip is assigned to that user's ID, so unless signed in as that user you do not even know if they have any trips planned let alone view them.                                                                                                                                                                                          |
+| 22            | Yes         | [stripe payment page](/static/images/readme-img/stripe-payment-page.png), [Cancel and refund button appears so that being charged twice is not an option as you cannot be redirected](/static/images/readme-img/cancel-refund-button.png)                                                                         |
+| 23            | Yes         | [payment success page](/static/images/readme-img/payment-success.png), [premium membership badge](/static/images/readme-img/premium-membership-profile.png)                                                                                                                                                       |
 | 24            | Yes         | [payment failed page](/static/images/readme-img/payment-failed.png)                                                                                                                                                                                                                                                        |
-| 25            | Yes         | [cancel button](/static/images/readme-img/cancel-refund-button.png), [cancel message](/static/images/readme-img/cancel-message.png), [cancel message 2](/static/images/readme-img/cancel-message2.png)-                                                                                      |
+| 25            | Yes         | [cancel button](/static/images/readme-img/cancel-refund-button.png), [cancel message](/static/images/readme-img/cancel-message.png), [cancel message 2](/static/images/readme-img/cancel-message2.png)                                                                                      |
 | 26            | No          | Comes up with matches your criteria but does not give any reasons. Will be added in a later update                                                                                                                                                                                                                                        |
 | 27            | Yes         | [contact form](/static/images/readme-img/contact-form.png), [email confirmation](/static/images/readme-img/email-confirmation.png)                                                                                                                                                                          |
+
+Three of the user stories have not yet been fully implemented and have therefore been identified as areas for future development. User Story 8 currently provides users with a brief description of each attraction, although the supporting backend data is already in place to allow this feature to be expanded. User Story 19 currently allows users to remove activities from their itineraries, but the ability to edit existing activities has not yet been developed. User Story 26 provides destination and itinerary matches based on the user's preferences, but does not yet explain why those recommendations have been made. These features have been deferred for future updates and provide clear opportunities to improve the level of detail, flexibility and personalisation offered by the application. The remaining user stories have been implemented, with evidence provided in the table above.
+
 ---
-[back to top](#plot-my-path)
-### Technologies used
+
+[Back to top](#plot-my-path)
+
+## Technologies Used
 ---
 
 | Technology          | Use                                     |
 |---------------------|-----------------------------------------|
-| Visual Studio Code  | Integrated Development Environment(IDE) |
+| Visual Studio Code  | Integrated development environment (IDE) |
 | React               | Interactive frontend components         |
-| DaisyUI             | Component Library                       |
-| Tailwind CSS        | CSS Styling                             |
-| Django              | Full Stack Framework                    |
-| Node.js             | Javascript runtime                      |
-| Vite                | frontend react build tool               |
-| Python              | Coding language                         |
-| Javascript          | Coding language                         |
+| daisyUI             | Component library                       |
+| Tailwind CSS        | CSS styling                             |
+| Django              | Full-stack framework                    |
+| Node.js             | JavaScript runtime                      |
+| Vite                | Frontend build tool for React               |
+| Python              | Programming language                    |
+| JavaScript          | Programming language                    |
 | HTML                | Webpages                                |
 | CSS                 | Styling                                 |
-| Neon                | postgresql database                     |
-| https://developer.mozilla.org/en-US/observatory/               | Security Testing                        |
+| Neon                | PostgreSQL database                     |
+| Mozilla Observatory | Security testing                        |
+|django-allauth       | Authentication library for Django       |
+| django-vite         |  build vite-js into django              |
+| cloudinary          | image hosting                           |
+| Stripe              | Payments                                | 
+| Brevo               | email managment                         |
+| WhiteNoise          | static files                            | 
+| Visual crossing     | weather api                             |
+| MapLibre            | Map API                                 |
+| Vitest              | JS/JSX testing                          |
+| Docker              | Hosting infastructure                   | 
+| Gunicorn            |  replaces development server            |
+| render              | hosting site                            | 
 
-[back to top](#plot-my-path)
-### Testing
+[Back to top](#plot-my-path)
+
+## Testing
 ---
-#### Lighthouse tests 
+
+### Lighthouse Tests
 ---
-##### Landing Page
+
+#### Landing Page
 ---
 **Mobile Tests**
 
@@ -506,7 +630,7 @@ Django, django-allauth, React, Vite (via django-vite), Tailwind CSS with daisyUI
 ![Lighthouse mobile test 1](/static/images/readme-img/landing-lighthouse-1.png)
 ![Lighthouse mobile test 2](/static/images/readme-img/landing-lighthouse-2.png)
 
-- The first round of mobile testing showed that the Best Practices score was being affected by a console error caused by a missing favicon.ico. I resolved this by creating the favicon, which removed the error.
+- The first round of mobile testing showed that the Best Practices score was affected by a console error caused by a missing `favicon.ico` file. I resolved this by creating the favicon, which removed the error.
 - I then compressed the landing page image and added meta descriptions to the page. Together, these changes raised the Performance score from 78 to 100 and the SEO score from 91 to 100.
 - The Best Practices score remained at 96. The remaining deduction relates to the compressed logo image, which is now displayed at a lower quality than its original. As it is only a logo, the difference is barely noticeable to the average user. Since the compression also improved the Performance score by 22 points, I considered this an acceptable trade-off.
 
@@ -520,8 +644,7 @@ Django, django-allauth, React, Vite (via django-vite), Tailwind CSS with daisyUI
 
 - Following the mobile testing, all necessary changes had already been applied, so the desktop test achieved 100 in every category except Performance. This was due to layout shifts caused by the page adapting between mobile and desktop views. As the score of 91 was already high, I decided no further changes to the page were necessary.
 
-
-##### Onboarding Page
+#### Onboarding Page
 ---
 **Mobile Tests**
 
@@ -547,7 +670,7 @@ Django, django-allauth, React, Vite (via django-vite), Tailwind CSS with daisyUI
 
 - As the mobile fixes had already been applied, the desktop test scored highly in every category. No further changes were needed.
 
-##### Login Page
+#### Login Page
 ---
 **Mobile Tests**
 
@@ -565,7 +688,7 @@ Django, django-allauth, React, Vite (via django-vite), Tailwind CSS with daisyUI
 - The second test showed two remaining issues: the page had no main landmark for screen readers, and some further text with 70% opacity was failing the contrast ratio check. This text was being styled by allauth UI, so I added a custom CSS rule targeting all form label text to override it.
 - I also changed the card containing the allauth forms to a main element, which provided the page with a main landmark. Together, these changes raised the Accessibility score from 93 to 100.
 
-**Having made all nescesary changes on the login page and updating the backgrounds with a new css style all allauth pages are scoring identically to the third mobile test above and ther desktop test below so the results have not been recorded**
+**Having made all necessary changes on the login page and updated the backgrounds with a new CSS style, all django-allauth pages now score the same as the third mobile test above and the desktop test below, so their results have not been recorded.**
 
 **Desktop Tests**
 
@@ -577,7 +700,7 @@ Django, django-allauth, React, Vite (via django-vite), Tailwind CSS with daisyUI
 
 - As the mobile fixes had already been applied, the desktop test scored 100 in every category. No further changes were needed.
 
-##### Home Page
+#### Home Page
 ---
 **Mobile Tests**
 
@@ -591,26 +714,28 @@ Django, django-allauth, React, Vite (via django-vite), Tailwind CSS with daisyUI
 ![Lighthouse mobile test 2](/static/images/readme-img/home-lighthouse-2.png)
 ![Lighthouse mobile test 3](/static/images/readme-img/home-lighthouse-3.png)
 
-- The first round of mobile testing showed that the main issues were image optimisation and a warning on the search bar input.
-- To address this, I added a preload for home_img in the head of the page and added a name to the search bar input to remove the warning. This cleared the search bar warning, but on retest the preload did not improve the scores enough and introduced a new warning of its own.
-- To fix the image issues, I added the following Cloudinary optimisations to get_image_url
+- The first round of mobile testing identified image optimisation and a warning on the search-bar input as the main issues.
+- To address this, I added a preload for `home_img` in the head of the page and added a name to the search bar input to remove the warning. This cleared the search bar warning, but on retest the preload did not improve the scores enough and introduced a new warning of its own.
+- To fix the image issues, I added the following Cloudinary optimisations to `get_image_url`:
   - c_limit: resizes the image only if it exceeds the specified width, without forcing a crop.
   - w_1080: limits the default image to a maximum width of 1080px.
   - q_auto: automatically adjusts image quality to reduce file size.
   - f_auto: automatically serves an efficient image format supported by the browser.
-- I also added get_image_url_srcset, which generates multiple image sizes so the browser can choose the most suitable one for the screen and display size. The same changes were applied to the attractions get_image_url to prevent similar issues from arising there.
-- The HTML was then updated to use the new methods, which raised the Performance score from 77 to 93:
-- crossorigin anonymous added to img as well to solve cookie issue affecting best practices
+- I also added `get_image_url_srcset`, which generates multiple image sizes so the browser can choose the most suitable one for the screen and display size. The same changes were applied to the attraction `get_image_url` to prevent similar issues from arising there.
+- The HTML was then updated to use the new methods, which raised the Performance score from 77 to 93.
+- I also added `crossorigin="anonymous"` to the image element to resolve the issue affecting the Best Practices score. The updated image element is shown below.
 
-img
+```html
+<img
   src="{{ destination.get_image_url }}"
   srcset="{{ destination.get_image_url_srcset }}"
   alt="{{ destination.name }}"
-  crossorigin = "anonymous"
+  crossorigin="anonymous"
   loading="lazy"
   decoding="async"
   class="w-full h-full object-cover"
-
+>
+```
 
 **Desktop Tests**
 
@@ -622,7 +747,7 @@ img
 
 - As the mobile fixes had already been applied, the desktop test scored highly in every category. No further changes were needed.
 
-##### Upcoming Trips
+#### Upcoming Trips
 ---
 **Mobile Tests**
 
@@ -635,7 +760,7 @@ img
 ![Lighthouse mobile test 2](/static/images/readme-img/my-trips-lighthouse-2.png)
 
 - The first round of mobile testing showed that the images were lowering the Performance score because they were being downloaded at the wrong size.
-- To resolve this, I added sizes="(max-width: 767px) 100vw, 378px" to the img on the My Trips page, which raised the Performance score from 88 to 94.
+- To resolve this, I added `sizes="(max-width: 767px) 100vw, 378px"` to the `img` on the Upcoming Trips page, which raised the Performance score from 88 to 94.
 - The Accessibility score was being affected by the contrast ratio of the delete button. I changed it from an outline button to a solid error button, which raised the Accessibility score from 95 to 100.
 - The favicon also appeared blurry on larger screens, so I replaced it with a larger image, which resolved the issue.
 
@@ -647,7 +772,7 @@ img
 
 - As the mobile fixes had already been applied, no further changes were needed for the desktop view.
 
-##### Destinations
+#### Destinations
 ---
 **Mobile Tests**
 
@@ -660,7 +785,7 @@ img
 ![Lighthouse mobile test 2](/static/images/readme-img/destinations-lighthouse-2.png)
 
 - Although the scores were already high, the first round of mobile testing showed the same image sizing issue that had occurred throughout testing.
-- To resolve this, I added the same sizes attribute used on the My Trips page to the img, which raised the Performance score from 93 to 97.
+- To resolve this, I added the same `sizes` attribute used on the Upcoming Trips page to the `img`, which raised the Performance score from 93 to 97.
 
 **Desktop Tests**
 
@@ -672,7 +797,7 @@ img
 
 - As the mobile fixes had already been applied, no further changes were needed for the desktop view.
 
-##### Destination Detail
+#### Destination Detail
 ---
 **Mobile Tests**
 
@@ -698,8 +823,7 @@ img
 
 - As the mobile fixes had already been applied, the desktop test passed first time and no further changes were needed.
 
-
-##### Trip Builder(originally trips.html)
+#### Trip Builder (originally trips.html)
 
 ---
 **Mobile Tests**
@@ -710,7 +834,7 @@ img
 
 ![Lighthouse mobile test 1](/static/images/readme-img/trip_builder-lighthouse-1.png)
 
-- As all of my pages inherit from base.html, the changes made while testing earlier pages were applied sitewide where possible. This is reflected in the scores, which were high on the first test for this page.
+- As all of my pages inherit from `base.html`, the changes made while testing earlier pages were applied sitewide where possible. This is reflected in the scores, which were high on the first test for this page.
 - I also renamed the file to trip_builder and updated all links to the old filename, so that the name describes what the page does before anyone looks at the code.
 
 **Desktop Tests**
@@ -723,7 +847,7 @@ img
 
 - As with the mobile tests, no further changes were required after testing.
 
-##### Itinerary Builder
+#### Itinerary Builder
 ---
 **Mobile Tests**
 
@@ -748,7 +872,7 @@ img
 
 - The desktop test scored 99, which supports the point that the mobile score was held back by document request latency and the throttled mobile conditions rather than the page itself. No further action was needed on this page.
 
-##### Profile Page
+#### Profile Page
 ---
 **Mobile Tests**
 
@@ -774,7 +898,7 @@ img
 
 - As the mobile fixes had already been applied, no further changes were needed for the desktop view.
 
-##### Saved Destinations(previously favourite_destinations)
+#### Saved Destinations (previously favourite_destinations)
 ---
 **Mobile Tests**
 
@@ -788,8 +912,8 @@ img
 ![Lighthouse mobile test 2](/static/images/readme-img/saved-destination-lighthouse-2.png)
 ![Lighthouse mobile test 3](/static/images/readme-img/saved-destination-lighthouse-3.png)
 
-- The first round of mobile testing showed that when I updated get_image_url and get_image_url_srcset, I had not updated the images on this page. This caused both the Performance and Best Practices scores to drop, due to oversized images and third-party cookies.
-- I then updated the img and added the srcset, but did not update the sizes attribute, so the Performance score dropped to 78. The Best Practices score rose to 100 at this point, as the third-party cookie issue was resolved.
+- The first round of mobile testing showed that, after updating `get_image_url` and `get_image_url_srcset`, I had not updated the images on this page. This caused both the Performance and Best Practices scores to drop, due to oversized images and third-party cookies.
+- I then updated the image element and added `srcset`, but did not update the `sizes` attribute, so the Performance score dropped to 78. The Best Practices score rose to 100 at this point, as the third-party cookie issue was resolved.
 - I also discovered that I had previously deleted an h2 without updating the h3, so the page had an h1 followed by an h3. This skipped heading level was affecting the Accessibility score.
 - I updated the sizes attribute and changed the h3 to an h2. The final test scored 98 for Performance and 100 for Accessibility, which I considered acceptable.
 
@@ -803,7 +927,7 @@ img
 
 - As the mobile fixes had already been applied, no further changes were needed for the desktop view.
 
-##### Email
+#### Email
 ---
 **Mobile Tests**
 
@@ -831,8 +955,7 @@ img
 
 - As the mobile fixes had already been applied, no further action was needed for the desktop view.
 
-
-##### Password Change
+#### Password Change
 ---
 **Mobile Tests**
 
@@ -842,7 +965,7 @@ img
 
 ![Lighthouse mobile test](/static/images/readme-img/password-change-lighthouse-1.png)
 
-- No actions were required.
+- No changes were required.
 
 **Desktop Tests**
 
@@ -852,13 +975,16 @@ img
 
 ![Lighthouse desktop test](/static/images/readme-img/password-change-desktop-lighthouse.png)
 
-- No actions were required.
+- No changes were required.
 
-##### sunset Tests(dark theme)
-**All tests were 90 or above throughout so no work was needed to improve the scores. With tasht being the case a table of the results is provided rahter than screenshots as all work was carried out in the fantasy theme testing  seen above**
+#### Sunset theme tests (dark theme)
+
+**All tests scored 90 or above except the itinerary builder's mobile Performance score (83), which is explained in the Itinerary Builder section above. No work was needed to improve the other scores, so a table of results is provided rather than screenshots, as all work was carried out in the Fantasy theme testing seen above.**
+
 **Mobile Tests**
+
 ---
-| Mobile Tests       | Performance | Accesibility | Best Practice | SEO |
+| Mobile Tests       | Performance | Accessibility | Best Practices | SEO |
 |--------------------|-------------|--------------|---------------|-----|
 | login              |  99         |    100       |   100         | 100 |
 | Homepage           | 91          | 100          | 100           | 100 |
@@ -876,8 +1002,9 @@ img
 | contact us         | 90          | 100          | 100           | 100 |
 
 **Desktop Tests**
+
 ---
-| Desktop Tests      | Performance | Accesibility | Best Practice | SEO |
+| Desktop Tests      | Performance | Accessibility | Best Practices | SEO |
 |--------------------|-------------|--------------|---------------|-----|
 | login              | 100         | 100          | 100           | 100 |
 | Homepage           | 100         | 100          | 100           | 100 |
@@ -894,46 +1021,43 @@ img
 | checkout           | 100         | 100          | 100           | 100 |
 | contact us         | 100         | 100          | 100           | 100 |
 
-[back to top](#plot-my-path)
+[Back to top](#plot-my-path)
 
-
-
-#### HTML tests 
+### HTML Tests
 ---
-**All HTML code has been tested at https://validator.w3.org/ All tests have passed with no errors unless stated in the below explanation**
+**All HTML code was tested using the [W3C Markup Validator](https://validator.w3.org/). All tests passed with no errors unless stated in the notes below.**
 
 | Page                | Pass        | Evidence                                             | Notes                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 |---------------------|-------------|------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Landing Page        | Yes         | static/images/readme-img/landing-html.png            | All passed with no warnings                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| Onboarding Page     | Yes         | static/images/readme-img/onboarding-html.png         | All passed with no warnings                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| SignIn              | Yes         | static/images/readme-img/sign-in-html.png            | All passed with no warnings                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| Sign Up             | Yes         | static/images/readme-img/sign-up-html.png            | All passed with no warnings                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| Homepage            | Yes         | static/images/readme-img/home-html.png               | Trailing slashes removed and sizes added to all img with srcset as was required.                                                                                                                                                                                                                                                                                                                                                                                 |
-| Upcoming Trips      | Yes         | static/images/readme-img/trips-html.png              | Trailing slashes removed and sizes added to all img with srcset as was required.                                                                                                                                                                                                                                                                                                                                                                                 |
-| Destination         | Yes         | static/images/readme-img/destinations-html.png       | Trailing slashes removed and sizes added to all img with srcset as was required.                                                                                                                                                                                                                                                                                                                                                                                 |
-| Destination Detail  | Yes         | static/images/readme-img/destination-detail-html.png | Trailing slashes removed and sizes added to all img with srcset as was required.                                                                                                                                                                                                                                                                                                                                                                                 |
-| Trip Builder        | Yes         | static/images/readme-img/trip-builder-html.png       | All passed with no warnings                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| Itinerary Builder   | Yes         | static/images/readme-img/trip-builder-html.png       | All passed with no warnings                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| Profile Page        | Yes         | static/images/readme-img/profile-page-html.png       | All passed with no warnings                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| Saved Destinations  | Yes         | static/images/readme-img/saved-destination-html.png  | Trailing slashes removed and sizes added to all img with srcset as was required.                                                                                                                                                                                                                                                                                                                                                                                 |
-| Contact Us          | Yes         | static/images/readme-img/contact-us-html.png         | All passed with no warnings                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| Password Change     | Yes         | static/images/readme-img/password-change-html.png    | All passed with no warnings                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| Email Confirmation  | Yes         | static/images/readme-img/email-confirm-html.png      | All passed with no warnings                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| Connected Accounts  | Yes         | static/images/readme-img/account-connection-html.png | All passed with no warnings                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| Checkout            | Yes         | static/images/readme-img/checkout-html.png           | All passed with no warnings                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| google sign in      | with errors | static/images/readme-img/google-signin-html.png      | The W3C validator reports an error because the Django Allauth form component generates a form element with an empty action="" attribute. This issue originates from the inherited Allauth UI template component and is not explicitly defined in my custom login template. The HTML specification recommends omitting the action attribute when the form should submit to the current page. This has been documented as a third-party template validation issue. |
+| Landing Page        | Yes         | [landing page test](static/images/readme-img/landing-html.png)            | All passed with no warnings                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| Onboarding Page     | Yes         | [onboarding test](static/images/readme-img/onboarding-html.png)         | All passed with no warnings                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| Sign In            | Yes         | [sign in test](static/images/readme-img/sign-in-html.png)            | All passed with no warnings                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| Sign Up             | Yes         | [sign up test](static/images/readme-img/sign-up-html.png)            | All passed with no warnings                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| Homepage            | Yes         | [homepage test](static/images/readme-img/home-html.png)               | All trailing slashes were removed and a `sizes` attribute was added to every `img` with a `srcset`, as required.                                                                                                                                                                                                                                                                                                                                                                                 |
+| Upcoming Trips      | Yes         | [upcoming trips](static/images/readme-img/trips-html.png)              | All trailing slashes were removed and a `sizes` attribute was added to every `img` with a `srcset`, as required.                                                                                                                                                                                                                                                                                                                                                                                 |
+| Destination         | Yes         | [destination tests](static/images/readme-img/destinations-html.png)       | All trailing slashes were removed and a `sizes` attribute was added to every `img` with a `srcset`, as required.                                                                                                                                                                                                                                                                                                                                                                                 |
+| Destination Detail  | Yes         | [destination detail](static/images/readme-img/destination-detail-html.png) | All trailing slashes were removed and a `sizes` attribute was added to every `img` with a `srcset`, as required.                                                                                                                                                                                                                                                                                                                                                                                 |
+| Trip Builder        | Yes         |[trip builder test](static/images/readme-img/trip-builder-html.png)       | All passed with no warnings                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| Itinerary Builder   | Yes         | [itinerary builder ](static/images/readme-img/trip-builder-html.png)       | All passed with no warnings                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| Profile Page        | Yes         | [profile page test](static/images/readme-img/profile-page-html.png)       | All passed with no warnings                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| Saved Destinations  | Yes         | [saved destination test](static/images/readme-img/saved-destination-html.png)  | All trailing slashes were removed and a `sizes` attribute was added to every `img` with a `srcset`, as required.                                                                                                                                                                                                                                                                                                                                                                                 |
+| Contact Us          | Yes         | [contact us test](static/images/readme-img/contact-us-html.png)         | All passed with no warnings                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| Password Change     | Yes         | [password change](static/images/readme-img/password-change-html.png)    | All passed with no warnings                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| Email Confirmation  | Yes         | [email confirmation](static/images/readme-img/email-confirm-html.png)      | All passed with no warnings                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| Connected Accounts  | Yes         | [connected accounts](static/images/readme-img/account-connection-html.png) | All passed with no warnings                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| Checkout            | Yes         | [checkout](static/images/readme-img/checkout-html.png)           | All passed with no warnings                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| Google Sign In     | with errors | [google sign in](static/images/readme-img/google-signin-html.png)      | The W3C validator reports an error because the django-allauth form component generates a form element with an empty action="" attribute. This issue originates from the inherited Allauth UI template component and is not explicitly defined in my custom login template. The HTML specification recommends omitting the action attribute when the form should submit to the current page. This has been documented as a third-party template validation issue. |
 
+[Back to top](#plot-my-path)
 
-[back to top](#plot-my-path)
-
-#### CSS Testing
+### CSS Testing
 ---
 
-##### Non-Tailwind CSS
+#### Non-Tailwind CSS
 
 The W3C CSS Validator was used to test the custom CSS written for this project. All of it passed with no errors.
 
-![W3C CSS validation result for non-Tailwind CSS](static/images/readme-img/css-without-tailwind.png)
+![W3C CSS validation result for non-Tailwind CSS](/static/images/readme-img/css-without-tailwind.png)
 
 <p>
     <a href="https://jigsaw.w3.org/css-validator/check/referer">
@@ -943,34 +1067,44 @@ The W3C CSS Validator was used to test the custom CSS written for this project. 
     </a>
 </p>
 
-##### Tailwind CSS
+#### Tailwind CSS
 
 The W3C CSS Validator does not recognise Tailwind CSS syntax (such as @apply and @theme) and reports errors for it, as shown in the screenshot below. As a result, the Tailwind file could not be validated directly. To work around this, I tested all of the non-Tailwind CSS separately, as shown above, and it passed with no errors.
 
-![W3C CSS validation errors caused by Tailwind syntax](static/images/readme-img/tailwind-css.png)
+![W3C CSS validation errors caused by Tailwind syntax](/static/images/readme-img/tailwind-css.png)
 
-[back to top](#plot-my-path)
-#### Python code validation
+[Back to top](#plot-my-path)
+
+### Python Code Validation
 ---
 
-All code has been formatted to PEP8 style standards using black and the command 
-black . and then checked to confirm as is shown below
+All Python code was formatted with Black (which follows PEP 8 style conventions) and then checked with the following command:
 
+```bash
 black --check .
+```
+
+Result:
+
+```text
 All done! ✨ 🍰 ✨
 54 files would be left unchanged.
-(.venv) 
+```
 
-[back to top](#plot-my-path)
+[Back to top](#plot-my-path)
 
-#### JSX Testing
+### JSX Testing
 ---
 
-- Testing was carried out use vitest using the following command 
-npx vitest run assets/js/tests/filename.test.js
+- Testing was carried out using Vitest with the following command:
 
-##### Utils.js testing 
+```bash
+npx vitest run assets/js/tests/filename.test.js
+```
+
+#### Utils.js Testing
 **The Tests**
+
 ---
 
 The utility function tests verify the behaviour of the application's reusable helper functions.
@@ -990,28 +1124,32 @@ The utility function tests verify the behaviour of the application's reusable he
 These tests help ensure that cookie handling and activity time formatting work reliably throughout the application.
 
 **The Results**
+
 ---
+
+```text
 npx vitest run assets/js/tests/utils.test.js
 
  RUN  v5.1.1 C:/Users/devil/Documents/milestone-four/plot_my_path
 
- ✓ assets/js/tests/utils.test.js (9 tests) 15ms  
-   ✓ getCookie (4)  
-     ✓ returns the value of an existing cookie 11ms  
-     ✓ returns null when the cookie does not exist 1ms  
-     ✓ preserves equals signs in cookie values 0ms  
-     ✓ decodes URL-encoded cookie values 0ms  
-   ✓ formatActivityTime (5)  
-     ✓ returns 00:00 when given an empty value 0ms  
-     ✓ returns 00:00 when given null 0ms  
-     ✓ extracts the time from an ISO datetime string 0ms  
-     ✓ returns an existing time in HH:MM format 0ms  
-     ✓ returns 00:00 when an ISO datetime has no time after T 0ms  
+ ✓ assets/js/tests/utils.test.js (9 tests) 15ms
+   ✓ getCookie (4)
+     ✓ returns the value of an existing cookie 11ms
+     ✓ returns null when the cookie does not exist 1ms
+     ✓ preserves equals signs in cookie values 0ms
+     ✓ decodes URL-encoded cookie values 0ms
+   ✓ formatActivityTime (5)
+     ✓ returns 00:00 when given an empty value 0ms
+     ✓ returns 00:00 when given null 0ms
+     ✓ extracts the time from an ISO datetime string 0ms
+     ✓ returns an existing time in HH:MM format 0ms
+     ✓ returns 00:00 when an ISO datetime has no time after T 0ms
 
- Test Files  1 passed (1)  
-      Tests  9 passed (9)  
+ Test Files  1 passed (1)
+      Tests  9 passed (9)
+```
 
-##### ActivityList.jsx Testing
+#### ActivityList.jsx Testing
 ---
 **The Tests**
 
@@ -1032,28 +1170,32 @@ The tests cover:
 These tests help ensure that itinerary information is presented accurately and that the activity removal interface behaves as expected.
 
 **The Results**
+
 ---
+
+```text
 npx vitest run assets/js/tests/ActivityList.test.jsx
 
  RUN  v5.1.1 C:/Users/devil/Documents/milestone-four/plot_my_path
 
- ✓ assets/js/tests/ActivityList.test.jsx (9 tests) 265ms  
-   ✓ ActivityList (9)  
-     ✓ displays the activities and their attraction names 45ms  
-     ✓ displays activity start and end times 8ms  
-     ✓ displays the attraction entry costs 7ms  
-     ✓ displays a preference match indicator when applicable 4ms  
-     ✓ displays a fallback when an attraction cannot be found 3ms  
-     ✓ calls onRemove with the activity ID when Remove is clicked 175ms  
-     ✓ disables all Remove buttons while an activity is being deleted 11ms  
-     ✓ displays an error message when an error is provided 7ms  
-     ✓ displays an empty message when there are no activities 2ms  
+ ✓ assets/js/tests/ActivityList.test.jsx (9 tests) 265ms
+   ✓ ActivityList (9)
+     ✓ displays the activities and their attraction names 45ms
+     ✓ displays activity start and end times 8ms
+     ✓ displays the attraction entry costs 7ms
+     ✓ displays a preference match indicator when applicable 4ms
+     ✓ displays a fallback when an attraction cannot be found 3ms
+     ✓ calls onRemove with the activity ID when Remove is clicked 175ms
+     ✓ disables all Remove buttons while an activity is being deleted 11ms
+     ✓ displays an error message when an error is provided 7ms
+     ✓ displays an empty message when there are no activities 2ms
 
- Test Files  1 passed (1)  
+ Test Files  1 passed (1)
       Tests  9 passed (9)
+```
 
-##### AddActivityForm.jsx-Testing
---- 
+#### AddActivityForm.jsx Testing
+---
 **The Tests**
 
 The AddActivityForm component tests verify that users can select attractions, enter activity times and add activities to their itinerary.
@@ -1072,8 +1214,10 @@ The tests cover:
 These tests help ensure that the activity form validates user input correctly and communicates reliably with the Django backend.
 
 **The Results**
+
 ---
 
+```text
 npx vitest run assets/js/tests/AddActivityForm.test.jsx
 
  RUN  v5.1.1 C:/Users/devil/Documents/milestone-four/plot_my_path
@@ -1091,9 +1235,11 @@ npx vitest run assets/js/tests/AddActivityForm.test.jsx
 
  Test Files  1 passed (1)
       Tests  8 passed (8)
+```
 
-##### itinerary_builder.jsx Testing 
-**The Tests** 
+#### itinerary_builder.jsx Testing
+**The Tests**
+
 ---
 The ItineraryBuilder component tests verify that users can manage their daily itinerary, navigate between trip days and monitor their remaining budget.
 
@@ -1113,13 +1259,16 @@ Child components are mocked to allow the tests to focus on the functionality and
 These tests help ensure that itinerary management, day navigation, budget calculations and communication with the backend work correctly.
 
 **The Results**
+
 ---
+
+```text
 npx vitest run assets/js/tests/ItineraryBuilder.test.jsx
 
  RUN  v5.1.1 C:/Users/devil/Documents/milestone-four/plot_my_path
 
  ✓ assets/js/tests/ItineraryBuilder.test.jsx (8 tests) 455ms
- 
+
    ✓ ItineraryBuilder (8)
      ✓ renders the first itinerary day in day-number order 178ms
      ✓ displays a message when no itinerary days are available 4ms
@@ -1132,10 +1281,12 @@ npx vitest run assets/js/tests/ItineraryBuilder.test.jsx
 
  Test Files  1 passed (1)
       Tests  8 passed (8)
+```
 
-##### ItineraryMap.jsx testing 
+#### ItineraryMap.jsx Testing
 ---
 **The Tests**
+
 ---
 
 The ItineraryMap component tests verify that the interactive map correctly displays available attractions and scheduled itinerary stops using MapLibre.
@@ -1156,8 +1307,11 @@ MapLibre is mocked to allow the component's map interactions, data updates and l
 These tests help ensure that map data remains synchronised with the itinerary and that map resources are properly managed.
 
 **The Results**
+
 ---
- npx vitest run assets/js/tests/ItineraryMap.test.jsx
+
+```text
+npx vitest run assets/js/tests/ItineraryMap.test.jsx
 
  RUN  v5.1.1 C:/Users/devil/Documents/milestone-four/plot_my_path
 
@@ -1175,10 +1329,12 @@ These tests help ensure that map data remains synchronised with the itinerary an
 
  Test Files  1 passed (1)
       Tests  9 passed (9)
+```
 
-##### WeatherPanel.jsx Testing
---- 
+#### WeatherPanel.jsx Testing
+---
 **The tests**
+
 ---
 
 The WeatherPanel component tests verify that the correct weather forecast is displayed for the currently selected itinerary day.
@@ -1196,8 +1352,11 @@ The tests cover:
 These tests help ensure that users see accurate weather information for the day they are planning.
 
 **The Results**
+
 ---
- npx vitest run assets/js/tests/WeatherPanel.test.jsx
+
+```text
+npx vitest run assets/js/tests/WeatherPanel.test.jsx
 
  RUN  v5.1.1 C:/Users/devil/Documents/milestone-four/plot_my_path
 
@@ -1212,13 +1371,15 @@ These tests help ensure that users see accurate weather information for the day 
 
  Test Files  1 passed (1)
       Tests  6 passed (6)
+```
 
-##### SearchBar.jsx Testing
---- 
+#### SearchBar.jsx Testing
+---
 **The tests**
+
 ---
 
-#### Search Bar Tests (`SearchBar.test.jsx`)
+##### Search Bar Tests (`SearchBar.test.jsx`)
 
 The SearchBar component tests verify that users can search for destinations and view matching results returned by the Django API.
 
@@ -1240,7 +1401,10 @@ The Fetch API is mocked to test the component without making actual requests to 
 These tests help ensure that destination searches are responsive, efficient and display the correct results.
 
 **The Results**
+
 ---
+
+```text
 npx vitest run assets/js/tests/SearchBar.test.jsx
 
  RUN  v5.1.1 C:/Users/devil/Documents/milestone-four/plot_my_path
@@ -1261,13 +1425,15 @@ npx vitest run assets/js/tests/SearchBar.test.jsx
 
  Test Files  1 passed (1)
       Tests  11 passed (11)
+```
 
-##### Onboarding.jsx testing
+#### Onboarding.jsx Testing
 ---
-** The Tests**
+**The Tests**
+
 ---
 
-#### Onboarding Tests (`Onboarding.test.jsx`)
+##### Onboarding Tests (`Onboarding.test.jsx`)
 
 The Onboarding component tests verify that new users are presented with an introductory carousel explaining the main features of the application.
 
@@ -1285,7 +1451,10 @@ The tests cover:
 These tests help ensure that users can navigate the onboarding experience and understand the main features of the application.
 
 **The Results**
+
 ---
+
+```text
 npx vitest run assets/js/tests/Onboarding.test.jsx
 
  RUN  v5.1.1 C:/Users/devil/Documents/milestone-four/plot_my_path
@@ -1304,12 +1473,13 @@ npx vitest run assets/js/tests/Onboarding.test.jsx
 
  Test Files  1 passed (1)
       Tests  9 passed (9)
+```
 
-##### main.jsx Testing 
---- 
+#### main.jsx Testing
+---
 **The Tests**
 
-#### Main JavaScript Tests (`main.test.jsx`)
+##### Main JavaScript Tests (`main.test.jsx`)
 
 The main JavaScript tests verify the functionality that connects the Django templates with the React components and handles interactive elements across the application.
 
@@ -1329,9 +1499,11 @@ The tests cover:
 The tests mock React mounting and API requests so that the application's JavaScript functionality can be tested independently of the Django backend.
 
 **The Results**
---- 
 
- npx vitest run assets/js/tests/main.test.jsx
+---
+
+```text
+npx vitest run assets/js/tests/main.test.jsx
 
  RUN  v5.1.1 C:/Users/devil/Documents/milestone-four/plot_my_path
 
@@ -1355,31 +1527,33 @@ The tests mock React mounting and API requests so that the application's JavaScr
 
  Test Files  1 passed (1)
       Tests  15 passed (15)
-[back to top](#plot-my-path)
+```
 
-#### API Testing
+[Back to top](#plot-my-path)
+
+### API Testing
 ---
 
 Most of the data in this project is handled by React and Django, so the use of external APIs was limited. However, the weather forecast and the map in the itinerary builder both rely on external APIs, which were tested as described below.
 
-##### Maps
+#### Maps
 
-The map API (OpenFreeMap) was tested on the live site using browser DevTools:
+The map API (OpenFreeMap) was tested on the live site using the browser developer tools:
 
 1. I opened DevTools on an itinerary page and went to the **Network** tab.
 2. I checked that the request to the map API returned a `200 OK` response, as shown below.
 
-   ![Map API check](static/images/readme-img/map-api-check.png)
+   ![Map API check](/static/images/readme-img/map-api-check.png)
 
 3. As a secondary check, I visited `https://tiles.openfreemap.org/styles/positron` directly in the browser and confirmed that it returned a JSON style document, as shown below.
 
-   ![Map API JSON response](static/images/readme-img/map-api-json.png)
+   ![Map API JSON response](/static/images/readme-img/map-api-json.png)
 
-##### Weather
+#### Weather
 
-Weather data is passed to the page in the app-data script element, so I tested it by opening DevTools and checking that this element contained the forecast data. It returned the following (truncated) response:
+Weather data is passed to the page in the `app-data` script element. I tested this by opening the browser developer tools and checking that the element contained the forecast data. It returned the following (truncated) response:
 
-
+```json
 {
   "weather": [
     {
@@ -1401,25 +1575,27 @@ Weather data is passed to the page in the app-data script element, so I tested i
   ],
   "weather_error": null
 }
+```
 
+The forecast covered six days, and `weather_error` was `null`, confirming that the data loaded successfully.
 
-The forecast covered six days, and weather_error was null, confirming that the data loaded successfully.
+I then checked the Visual Crossing API directly using its public URL to confirm that the service was working. This was done without exposing my API key. The response is shown below.
 
-I then checked the Visual Crossing API directly, using its free URL, to confirm that the service was working. This was done without exposing my API key. The response is shown below.
+![Weather API response](/static/images/readme-img/weather-json.png)
 
-![Weather API response](static/images/readme-img/weather-json.png)
+[Back to top](#plot-my-path)
 
-[back to top](#plot-my-path)
-
-#### Security 
+### Security
 ---
-Content Security Policy
+
+All testing was carried out using Mozilla Observatory 
+#### Content Security Policy
 ---
 
 To make my project as secure as possible, I decided to add a Content Security Policy (CSP). An enforced CSP reduces the risk of Cross-Site Scripting (XSS), clickjacking and the unauthorised loading of external resources. I initially set the policy up in report-only mode so I could test it and identify any violations without breaking the site. Once I had reviewed the reports, I switched to enforcement using Django's SECURE_CSP setting. The following changes were needed to make it work effectively:
 
 - **Removed inline styles:** The landing page background image was triggering CSP violations because it was set using an inline HTML style attribute. I moved it into a class in my CSS stylesheet instead. This removed the need to permit inline styles in my CSP, and the image still loads as before.
-- **Updated the policy for Google OAuth sign-in:** When I first enforced the CSP, Google sign-in stopped working. After investigating, I discovered that the OAuth flow redirects to Google's authentication endpoint, which the CSP was blocking. Adding form-action with Google's domain fixed this, and on retesting the sign-in worked perfectly.
+- **Updated the policy for Google OAuth sign-in:** When I first enforced the CSP, Google sign-in stopped working. After investigating, I discovered that the OAuth flow redirects to Google's authentication endpoint, which the CSP was blocking. Adding form-action with Google's domain fixed this, and on retesting the sign-in worked as expected.
 
 The CSP configuration is as follows:
 
@@ -1435,22 +1611,21 @@ The CSP configuration is as follows:
 | `connect-src 'self' https://tiles.openfreemap.org` | Restricts network connections to the application and the OpenFreeMap tile service.                                   |
 
 ![security test 1](/static/images/readme-img/security-test-1.png)
- 
- Having already carried out quite an extensive CSP policy the only error that flagged up following the first security test was the Strict Transport Security (HSTS) which had been set to one hour previously. THe recommended was one year which has since been adjusted and the second test below confirms that all tests passed. 
 
- ![security test 2](/static/images/readme-img/security-test-2.png)
+After implementing the CSP, the only issue identified in the first security test concerned HTTP Strict Transport Security (HSTS), which had initially been set to one hour. I increased this to the recommended one-year period. The second test below confirms that the issue was resolved.
 
-Results 
+![security test 2](/static/images/readme-img/security-test-2.png)
 
-#### Automated Testing
+### Automated Testing
 ---
 
-#### Django Testing – Using Django's Testing Suite
+### Django Testing – Using Django's Testing Suite
 
 ---
-- All django testing was carried out using the command python manage.py test "appname" --keepdb
-- All sections have their corrosponding commit number for when they were originaly carried out underneath each section header 
-##### Core Testing – The Tests
+- All Django testing was carried out using the command `python manage.py test "appname" --keepdb`.
+- Each section lists, beneath its header, the commit at which the tests were originally run.
+
+#### Core Testing – The Tests
 
 - Core tests ran at commit **173448e**.
 
@@ -1478,8 +1653,9 @@ Results
 - The form is invalid when any required field is missing.
 - A malformed email address is rejected.
 
-##### Core Testing – Results
+#### Core Testing – Results
 
+```text
 System check identified no issues (0 silenced).
 .........................................
 ----------------------------------------------------------------------
@@ -1487,10 +1663,11 @@ Ran 41 tests in 33.193s
 
 OK
 Preserving test database for alias 'default'...
+```
 
 ---
 
-##### Accounts Model Testing – The Tests
+#### Accounts Model Testing – The Tests
 
 - Accounts model tests ran at commit **df124fc**.
 
@@ -1508,8 +1685,7 @@ Preserving test database for alias 'default'...
 - Deleting a destination removes saved records pointing to it.
 - Deleting a user removes all their saved destination records.
 
-
-##### Accounts View Testing – The Tests
+#### Accounts View Testing – The Tests
 - Account view tests carried out at **commit 7e57d3c**
 
 Accounts view tests cover authentication, profile information, saved destinations and favourite functionality.
@@ -1526,14 +1702,15 @@ All views are tested to confirm they require login and redirect logged-out users
 
 **Toggle favourite**
 
-- The first POST request saves the destination and returns is_favourite": true.
-- A second POST request removes the saved destination and returns is_favourite": false.
+- The first POST request saves the destination and returns `"is_favourite": true`.
+- A second POST request removes the saved destination and returns `"is_favourite": false`.
 - GET requests are rejected.
 - An unknown destination returns a 404 response.
 - Toggling one user's favourite does not affect another user's saved destinations.
 
-##### Accounts Testing – Results
+#### Accounts Testing – Results
 
+```text
 System check identified no issues (0 silenced).
 ................
 ----------------------------------------------------------------------
@@ -1541,13 +1718,14 @@ Ran 16 tests in 16.829s
 
 OK
 Preserving test database for alias 'default'...
+```
 
 ---
 
-##### Destinations Model Testing – The Tests
+#### Destinations Model Testing – The Tests
 
 - Destinations model tests ran at commit **72fe012**.
-**destinations model retested following updates to cloudinary get_image_url** 
+**Destinations model retested following updates to Cloudinary `get_image_url`.**
 
 **Country**
 
@@ -1572,7 +1750,7 @@ Preserving test database for alias 'default'...
 - The get_image_url_srcset property generates multiple optimised image URLs at widths of 384, 576, 768 and 1080 pixels. It uses the same q_auto and f_auto transformations, with the width varying for each entry, so the browser can select an appropriate image size.
 - Attractions are accessible through their destination, and deleting a destination deletes its attractions.
 
-##### Destinations View Testing – The Tests
+#### Destinations View Testing – The Tests
 
 - Destination view tests ran at commit **3482b9a15**.
 
@@ -1610,18 +1788,21 @@ All four views require login: logged-out visitors are redirected to the login pa
 - The selection is random, so the tests check the number of results rather than which destinations are returned.
 - This view does not currently have a URL, so the tests call it directly using Django's RequestFactory.
 
-##### Destinations Testing – Results
+#### Destinations Testing – Results
 
-System check identified no issues (0 silenced).  
+```text
+System check identified no issues (0 silenced).
 ..........................................
 ----------------------------------------------------------------------
 Ran 42 tests in 15.698s
 
 OK
 Preserving test database for alias 'default'...
+```
 
-##### Destinations Retest-result
+#### Destinations Retest-result
 
+```text
 System check identified no issues (0 silenced).
 ............................................
 ----------------------------------------------------------------------
@@ -1629,10 +1810,12 @@ Ran 44 tests in 15.627s
 
 OK
 Preserving test database for alias 'default'...
+```
+
 ---
 
-##### Payments Model Testing – The Tests
-**Retesting done after cloudinary image fetching was updated for better lighthouse scores.**
+#### Payments Model Testing – The Tests
+**Retesting done after Cloudinary image fetching was updated for better Lighthouse scores.**
 - Payments model tests ran at commit **72fe012**.
 
 **Payment model**
@@ -1653,7 +1836,7 @@ Preserving test database for alias 'default'...
 - The created_at timestamp is set automatically.
 - A membership is accessible through both its associated user and payment.
 
-##### Payment Views Testing – The Tests
+#### Payment Views Testing – The Tests
 
 - Payment view testing carried out from **commit 2a9e879 to commit 9708d8c**
 
@@ -1696,8 +1879,9 @@ Preserving test database for alias 'default'...
 - A successful refund calls Stripe once, marks the payment as refunded and sets the membership to inactive.
 - No refund is processed for a membership older than 14 days or for a membership that is not active. In both cases, the user is redirected.
 
-##### Payments Testing – Results
+#### Payments Testing – Results
 
+```text
 Found 39 test(s).
 Using existing test database for alias 'default'...
 System check identified no issues (0 silenced).
@@ -1707,10 +1891,11 @@ Ran 39 tests in 66.204s
 
 OK
 Preserving test database for alias 'default'...
+```
 
 ---
 
-##### Trips Model Testing – The Tests
+#### Trips Model Testing – The Tests
 
 ---
 
@@ -1734,10 +1919,9 @@ Trips model testing covers the Trip, TripDay, PlannedActivity and Recommendation
 - Deleting a trip deletes its recommendations.
 - Deleting an attraction deletes its recommendations.
 
-##### Trips View Testing – The Tests
+#### Trips View Testing – The Tests
 
--- All trip views and forms testing carried out from **commit efca79f to commit 994e04**
- 
+- All trip views and forms testing was carried out from **commit efca79f to commit 994e04**
 
 **My trips**
 
@@ -1783,9 +1967,9 @@ Trips model testing covers the Trip, TripDay, PlannedActivity and Recommendation
 - A start date in the past is rejected with an error message.
 - The review form is valid when empty.
 
-##### Trips Permissions Testing – The Tests
-- Permission tests carried out at **commit 94e3ae2
-as well as some missing view tests** 
+#### Trips Permissions Testing – The Tests
+- Permission tests were carried out at **commit 94e3ae2**, as well as some missing view tests.
+
 **Premium membership**
 
 - A user without a membership is not considered premium.
@@ -1796,7 +1980,7 @@ as well as some missing view tests**
 - A free user can create only one trip. Once a trip exists, they cannot create another.
 - A premium user can create multiple trips.
 
-##### Trip Creation Wizard Testing – The Tests
+#### Trip Creation Wizard Testing – The Tests
 
 **Create trip**
 
@@ -1805,8 +1989,9 @@ as well as some missing view tests**
 - The wizard steps advance in order: preferences, destination, details, then review.
 - Completing the wizard creates the trip with the correct name, destination and budget, saves the user's travel preferences, and redirects to the itinerary builder for the new trip.
 
-##### Trips Testing – Results
+#### Trips Testing – Results
 
+```text
 System check identified no issues (0 silenced).
 .........................................
 ----------------------------------------------------------------------
@@ -1814,22 +1999,24 @@ Ran 41 tests in 33.193s
 
 OK
 Preserving test database for alias 'default'...
+```
 
 ---
 
-[back to top](#plot-my-path)
+[Back to top](#plot-my-path)
 
-#### Contrast tests 
+### Contrast Tests
 ---
-| Theme   | Primary colour          | background colour     | Contrast Result | Evidence                                                                           |
+| Theme   | Primary colour          | Background colour     | Contrast Result | Evidence                                                                           |
 |---------|-------------------------|-----------------------|-----------------|------------------------------------------------------------------------------------|
-| Sunset  | primary(#FF865B)        | bg-base-100(#121C22)  | Pass            | [sunset-base-100](/static/images/readme-img/text-colour-bg-base-100-sunset.png)   |
-| Sunset  | primary(#FF865B)        | bg-baser-200(#0E171E) | Pass            | [sunset-base-200](/static/images/readme-img/text-colour-bg-base-200-sunset.png)   |
-| Fantasy | custom primary(#322EB5) | bg-base-100(#ffffff)  | Pass            | [fantasy-base-100](/static/images/readme-img/text-colour-bg-base-100-fantasy.png) |
-| Fantasy | custom-primary(#322EB5) | bg-base-200(#E8E8E8)  | Pass            | [fantasy-base-200](/static/images/readme-img/text-colour-bg-base-200-fantasy.png) |
-[back to top](#plot-my-path)
+| Sunset  | primary (#FF865B)        | bg-base-100 (#121C22)  | Pass            | [sunset-base-100](/static/images/readme-img/text-colour-bg-base-100-sunset.png)   |
+| Sunset  | primary (#FF865B)        | bg-base-200 (#0E171E) | Pass            | [sunset-base-200](/static/images/readme-img/text-colour-bg-base-200-sunset.png)   |
+| Fantasy | custom-primary (#322EB5) | bg-base-100 (#ffffff)  | Pass            | [fantasy-base-100](/static/images/readme-img/text-colour-bg-base-100-fantasy.png) |
+| Fantasy | custom-primary (#322EB5) | bg-base-200 (#E8E8E8)  | Pass            | [fantasy-base-200](/static/images/readme-img/text-colour-bg-base-200-fantasy.png) |
 
-#### Keyboard Accessibility Testing
+[Back to top](#plot-my-path)
+
+### Keyboard Accessibility Testing
 
 Every page was tested using keyboard navigation only, with no mouse input. The keys used were:
 
@@ -1840,18 +2027,18 @@ Every page was tested using keyboard navigation only, with no mouse input. The k
 | Space | Toggle checkboxes and activate buttons |
 | Arrow keys | Move between options in radio groups, dropdowns and menus |
 
-### Results
+#### Results
 
-All pages and forms were easy to navigate by keyboard. Focus order follows the visual layout, and the focus indicator is clearly visible at every step, so the user always knows where they are on the page. No keyboard traps or unreachable elements were found.
+All pages and forms were easy to navigate using a keyboard. The focus order follows the visual layout, and the focus indicator remains clearly visible, so users can identify which element is currently selected. No keyboard traps or unreachable elements were found.
 
-The screenshots below show the visible focus state on key features of select pages to show key functionality. Click a page to expand it.
+The screenshots below show the visible focus state on key features of selected pages. Click a page to expand it.
 
 <details>
 <summary><strong>Landing Page</strong></summary>
 
 <br>
 
-![Keyboard focus visible on the landing page](static/images/readme-img/keyboard-accessibility-landing.png)
+![Keyboard focus visible on the landing page](/static/images/readme-img/keyboard-accessibility-landing.png)
 
 </details>
 
@@ -1860,8 +2047,8 @@ The screenshots below show the visible focus state on key features of select pag
 
 <br>
 
-![Keyboard focus visible on the onboarding page, step 1](static/images/readme-img/keyboard-accessibility-onboarding-1.png)
-![Keyboard focus visible on the onboarding page, step 2](static/images/readme-img/keyboard-accessibility-onboarding-2.png)
+![Keyboard focus visible on the onboarding page, step 1](/static/images/readme-img/keyboard-accessibility-onboarding-1.png)
+![Keyboard focus visible on the onboarding page, step 2](/static/images/readme-img/keyboard-accessibility-onboarding-2.png)
 
 </details>
 
@@ -1870,10 +2057,10 @@ The screenshots below show the visible focus state on key features of select pag
 
 <br>
 
-![Keyboard focus visible on the sign in page, view 1](static/images/readme-img/keyboard-accessibility-signin-1.png)
-![Keyboard focus visible on the sign in page, view 2](static/images/readme-img/keyboard-accessibility-signin-2.png)
-![Keyboard focus visible on the sign in page, view 3](static/images/readme-img/keyboard-accessibility-signin-3.png)
-![Keyboard focus visible on the sign in page, view 4](static/images/readme-img/keyboard-accessibility-signin-4.png)
+![Keyboard focus visible on the sign in page, view 1](/static/images/readme-img/keyboard-accessibility-signin-1.png)
+![Keyboard focus visible on the sign in page, view 2](/static/images/readme-img/keyboard-accessibility-signin-2.png)
+![Keyboard focus visible on the sign in page, view 3](/static/images/readme-img/keyboard-accessibility-signin-3.png)
+![Keyboard focus visible on the sign in page, view 4](/static/images/readme-img/keyboard-accessibility-signin-4.png)
 
 </details>
 
@@ -1882,8 +2069,8 @@ The screenshots below show the visible focus state on key features of select pag
 
 <br>
 
-![Keyboard focus visible on the home page, view 1](static/images/readme-img/keyboard-accessibility-home-2.png)
-![Keyboard focus visible on the home page, view 2](static/images/readme-img/keyboard-accessibility-home-3.png)
+![Keyboard focus visible on the home page, view 1](/static/images/readme-img/keyboard-accessibility-home-2.png)
+![Keyboard focus visible on the home page, view 2](/static/images/readme-img/keyboard-accessibility-home-3.png)
 
 </details>
 
@@ -1899,8 +2086,8 @@ The screenshots below show the visible focus state on key features of select pag
 
 The filter can now be fully operated by keyboard.
 
-![Keyboard focus visible on the continent filter](static/images/readme-img/keyboard-accessibility-destinations-1.png)
-![Keyboard focus visible on a destination card](static/images/readme-img/keyboard-accessibility-destinations-2.png)
+![Keyboard focus visible on the continent filter](/static/images/readme-img/keyboard-accessibility-destinations-1.png)
+![Keyboard focus visible on a destination card](/static/images/readme-img/keyboard-accessibility-destinations-2.png)
 
 </details>
 
@@ -1909,7 +2096,7 @@ The filter can now be fully operated by keyboard.
 
 <br>
 
-![Keyboard focus visible on the detail page](static/images/readme-img/keyboard-accessibility-detail-1.png)
+![Keyboard focus visible on the detail page](/static/images/readme-img/keyboard-accessibility-detail-1.png)
 
 </details>
 
@@ -1918,19 +2105,19 @@ The filter can now be fully operated by keyboard.
 
 <br>
 
-![Keyboard focus visible on the itinerary builder](static/images/readme-img/keyboard-accessibility-itinerary-builder-1.png)
+![Keyboard focus visible on the itinerary builder](/static/images/readme-img/keyboard-accessibility-itinerary-builder-1.png)
 
 </details>
 
 <details>
-<summary><strong>Trip Planner</strong></summary>
+<summary><strong>Trip Builder</strong></summary>
 
 <br>
 
-![Keyboard focus visible on the trip planner, view 1](static/images/readme-img/keyboard-accessibility-trip-planner-1.png)
-![Keyboard focus visible on the trip planner, view 2](static/images/readme-img/keyboard-accessibility-trip-planner-2.png)
-![Keyboard focus visible on the trip planner, view 3](static/images/readme-img/keyboard-accessibility-trip-planner-3.png)
-![Keyboard focus visible on the trip planner, view 4](static/images/readme-img/keyboard-accessibility-trip-planner-4.png)
+![Keyboard focus visible on the trip builder, view 1](/static/images/readme-img/keyboard-accessibility-trip-planner-1.png)
+![Keyboard focus visible on the trip builder, view 2](/static/images/readme-img/keyboard-accessibility-trip-planner-2.png)
+![Keyboard focus visible on the trip builder, view 3](/static/images/readme-img/keyboard-accessibility-trip-planner-3.png)
+![Keyboard focus visible on the trip builder, view 4](/static/images/readme-img/keyboard-accessibility-trip-planner-4.png)
 
 </details>
 
@@ -1939,27 +2126,28 @@ The filter can now be fully operated by keyboard.
 
 <br>
 
-![keyboard focus on profile page, view 1](static/images/readme-img/keyboard-accessibility-profile-1.png)
-![keyboard focus on profile page, view 2](static/images/readme-img/keyboard-accessibility-profile-2.png)
-![keyboard focus on profile page, view 3](static/images/readme-img/keyboard-accessibility-profile-3.png)
+![keyboard focus on profile page, view 1](/static/images/readme-img/keyboard-accessibility-profile-1.png)
+![keyboard focus on profile page, view 2](/static/images/readme-img/keyboard-accessibility-profile-2.png)
+![keyboard focus on profile page, view 3](/static/images/readme-img/keyboard-accessibility-profile-3.png)
 
 </details>
+
 [Back to top](#plot-my-path)
 
 ### Manual Features and Usability Testing
 
 All features were tested manually on the deployed site. Each test case lists the action, the expected result and the outcome in each browser tested.
 
-#### Browsers and devices tested
+### Browsers and devices tested
 
 | Label | Browser | Device |
 |-------|---------|--------|
-| Chrome | Chrome [158.0.8127.89 ] | Desktop |
-| Firefox | Firefox [161.0 (20261118180411)] | Desktop |
-| Edge | Edge [158.0.4370.45] | Desktop |
-| Mobile | Chrome mobile | [Pixel 9 pro] |
+| Chrome | Chrome 158.0.8127.89 | Desktop |
+| Firefox | Firefox 161.0 (20261118180411) | Desktop |
+| Edge | Edge 158.0.4370.45 | Desktop |
+| Mobile | Chrome mobile | Pixel 9 Pro |
 
-#### Feature Testing
+### Feature Testing
 
 <details>
 <summary><strong>Authentication (Sign Up / Sign In / Sign Out)</strong></summary>
@@ -2008,7 +2196,7 @@ All features were tested manually on the deployed site. Each test case lists the
 | 5 | View the greeting for a user with no first name set | Page still displays cleanly with no stray comma or broken layout |Pass |Pass |Pass |Pass |
 | 6 | Check the greeting at different times of day (or by changing the system clock) | Greeting and icon change (morning, afternoon, evening) |Pass |Pass |Pass |Pass |
 | 7 | Type a destination name into the search box | Matching suggestions appear |Pass |Pass |Pass |Pass |
-| 8 | Select a search result | Correct destination detail page opens |Pass |Pass |Pass |Pass |
+| 8 | Select a search result | Correct Destination detail page opens |Pass |Pass |Pass |Pass |
 | 9 | Clear the search box | Suggestions disappear |Pass |Pass |Pass |Pass |
 | 10 | Press Enter in the search box | No unexpected page reload or broken URL |Pass |Pass |Pass |Pass |
 | 11 | Click the "Explore" link in the hero text | Destinations page opens |Pass |Pass |Pass |Pass |
@@ -2076,10 +2264,10 @@ All features were tested manually on the deployed site. Each test case lists the
 | 14 | Save a destination, then view it on a different device or browser as the same user | Heart is filled there too |Pass |Pass |Pass |Pass |
 | 15 | Double-click the heart quickly | Ends in a consistent state, no duplicate saves or errors |Pass |Pass |Pass |Pass |
 | 16 | View the Attractions section | Each card shows image, name and description |Pass |Pass |Pass |Pass |
-| 17 | View a destination with no attractions | "Our apologies" card shown with image, layout intact |Pass Pass|Pass |Pass|
+| 17 | View a destination with no attractions | "Our apologies" card shown with image, layout intact |Pass |Pass |Pass |Pass |
 | 18 | View an attraction card where the image fails to load | Alt text shown, layout does not break |Pass |Pass |Pass |Pass|
 | 19 | Click "Plan a Trip" | Trip builder opens on Step 1 |Pass |Pass |Pass |Pass |
-| 20 | Check the trip builder after clicking "Plan a Trip" |The user can choose a destination |Pass |Pass |Pass |Pass |
+| 20 | Check the trip builder after clicking "Plan a Trip" | The user can choose a destination |Pass |Pass |Pass |Pass |
 | 21 | View page at 320px width | Buttons over the image don't overlap, no horizontal scrolling |Pass|Pass |Pass |Pass |
 | 22 | View page at 768px width | Attractions display in two columns |Pass |Pass |Pass |Pass |
 | 23 | View page at 1024px+ | Layout stays centred, images not distorted |Pass |Pass |Pass |Pass |
@@ -2123,7 +2311,7 @@ All features were tested manually on the deployed site. Each test case lists the
 
 <br>
 
-##### Page and tabs
+#### Page and tabs
 
 | # | Action | Expected Result | Chrome | Firefox | Edge | Mobile |
 |---|--------|-----------------|--------|---------|------|--------|
@@ -2134,7 +2322,7 @@ All features were tested manually on the deployed site. Each test case lists the
 | 5 | Click the Itinerary, Maps and Weather tabs | Each shows its own content, one at a time |Pass |Pass |Pass |Pass |
 | 6 | Click "← Back" | Returns to the previous page |Pass |Pass |Pass |Pass |
 
-##### Days and budget
+#### Days and budget
 
 | # | Action | Expected Result | Chrome | Firefox | Edge | Mobile |
 |---|--------|-----------------|--------|---------|------|--------|
@@ -2143,7 +2331,7 @@ All features were tested manually on the deployed site. Each test case lists the
 | 9 | View a day with no activities | "No activities planned for this day yet." shown, remaining budget equals the daily budget |Pass |Pass |Pass |Pass |
 | 10 | Add and remove paid attractions, including enough to go over the daily budget | Remaining budget updates each time, overspend is handled with no layout break |Pass |Pass |Pass |Pass |
 
-##### Add Activity
+#### Add Activity
 
 | # | Action | Expected Result | Chrome | Firefox | Edge | Mobile |
 |---|--------|-----------------|--------|---------|------|--------|
@@ -2157,7 +2345,7 @@ All features were tested manually on the deployed site. Each test case lists the
 | 18 | Double-click "Add activity" quickly | Button shows "Adding..." and only one activity is created |Pass |Pass |Pass |Pass |
 | 19 | Add an activity on Day 2, then view Day 1 | Activity appears on Day 2 only |Pass |Pass |Pass |Pass |
 
-##### Activity List
+#### Activity List
 
 | # | Action | Expected Result | Chrome | Firefox | Edge | Mobile |
 |---|--------|-----------------|--------|---------|------|--------|
@@ -2165,23 +2353,22 @@ All features were tested manually on the deployed site. Each test case lists the
 | 21 | Click "Remove", then refresh | Row removed without a reload, budget updates, stays removed after refresh |Pass |Pass |Pass |Pass |
 | 22 | Remove an activity with the network disconnected | Red error shown, activity stays in the list |Pass |Pass |Pass |Pass |
 
-##### Maps
+#### Maps
 
 | # | Action | Expected Result | Chrome | Firefox | Edge | Mobile |
 |---|--------|-----------------|--------|---------|------|--------|
 | 23 | Open the Maps tab | Map loads centred on the destination with tiles, zoom controls and legend, no console errors |Pass |Pass |Pass |Pass |
-| 24 | Add then remove an activity, then open the Maps tab | Blue marker appears on add, and its red marker returns on removal |Pass |Pass |Pass |Pass |
+| 24 | Add then remove an activity, then open the Maps tab | Blue marker appears on add, and the red marker returns on removal |Pass |Pass |Pass |Pass |
 | 25 | Click or tap a marker | Popup shows the attraction name |Pass |Pass |Pass |Pass |
 | 26 | Pan and zoom with mouse, then with touch (drag and pinch) | Map moves smoothly, page doesn't scroll with it |Pass |Pass |Pass |Pass |
 | 27 | Block tiles.openfreemap.org in dev tools and reload | Page doesn't crash, other tabs still work |Pass |Pass |Pass |Pass |
 
-##### Weather
+#### Weather
 
 | # | Action | Expected Result | Chrome | Firefox | Edge | Mobile |
 |---|--------|-----------------|--------|---------|------|--------|
 | 28 | Open Weather for a trip within the forecast range, then change day | Conditions, high, low and rain chance shown in °C and %, matching the provider's site, and update with the day |Pass |Pass |Pass |Pass |
 | 29 | Make the weather service fail (test locally) | Red error message shown, other tabs still work |Pass |Pass |Pass |Pass |
-
 
 </details>
 
@@ -2195,7 +2382,7 @@ All features were tested manually on the deployed site. Each test case lists the
 | 1 | Open Upcoming Trips from the Profile menu | Page loads with the "Upcoming Trips" heading |Pass |Pass |Pass |Pass |
 | 2 | Visit the page while signed out | Redirected to sign in |Pass |Pass |Pass |Pass |
 | 3 | View page with no planned trips | "You haven't planned any trips yet." message shown, no cards displayed |Pass |Pass |Pass |Pass |
-| 4 | Create a trip in the Trip Planner, then return | New trip appears as a card |Pass |Pass |Pass |Pass |
+| 4 | Create a trip in the Trip Builder, then return | New trip appears as a card |Pass |Pass |Pass |Pass |
 | 5 | View a card | Image, trip name and "To: destination" all display correctly |Pass |Pass |Pass |Pass |
 | 6 | Create several trips | Cards display in a grid with consistent spacing and image sizes |Pass |Pass |Pass |Pass |
 | 7 | Click "View Trip" | Itinerary builder opens for that specific trip |Pass |Pass |Pass |Pass |
@@ -2240,8 +2427,7 @@ All features were tested manually on the deployed site. Each test case lists the
 | 19 | Toggle theme switch | Site switches between light and dark theme, icon swaps |Pass |Pass |Pass |Pass |
 | 20 | Refresh after changing theme | Chosen theme is remembered |Pass |Pass |Pass |Pass |
 | 21 | Click "Log Out" | User signed out and redirected, protected pages no longer accessible |Pass |Pass |Pass |Pass |
-
-| 23 | View page at 320px, 768 and 1024px width | Menus fit the screen. |Pass |Pass |Pass |Pass |
+| 22 | View page at 320px, 768 and 1024px width | Menus fit the screen. |Pass |Pass |Pass |Pass |
 
 </details>
 
@@ -2302,13 +2488,13 @@ All features were tested manually on the deployed site. Each test case lists the
 | 9 | Close or go back from the payment page without paying | User returns to the site, membership not activated |Pass |Pass |Pass |Pass |
 | 10 | Click "Cancel" | Returns to the Profile page, no charge made |Pass |Pass |Pass |Pass |
 | 11 | Double-click "Proceed to payment" quickly | Only one checkout session is created |Pass |Pass |Pass |Pass |
-| 13 | Refresh the page after returning from payment | No duplicate charge or duplicate membership |Pass |Pass |Pass |Pass |
-| 14 | Request a refund from the Profile page after paying | Membership deactivated and refund appears in the payment dashboard |Pass |Pass |Pass |Pass |
-
-| 16 | View page at 320px, 768 and 1024px width | Card fits the screen and layout adjusts nicely |Pass |Pass |Pass |Pass+ |
+| 12 | Refresh the page after returning from payment | No duplicate charge or duplicate membership |Pass |Pass |Pass |Pass |
+| 13 | Request a refund from the Profile page after paying | Membership deactivated and refund appears in the payment dashboard |Pass |Pass |Pass |Pass |
+| 14 | View page at 320px, 768 and 1024px width | The card fits the screen and the layout adjusts appropriately. |Pass |Pass |Pass |Pass |
 
 </details>
-#### Responsiveness
+
+### Responsiveness
 
 Layout was checked at each breakpoint on real devices and in Chrome DevTools emulation.
 
@@ -2318,11 +2504,9 @@ Layout was checked at each breakpoint on real devices and in Chrome DevTools emu
 | Tablet (768px) |Pass |
 | Desktop (1024px+) |Pass |
 
-#### Usability Testing
-
 ### User Testing Results
 
-Testing was carried out with **5 users** outside the development process. They were asked to complete the following tasks without guidance:
+Testing was carried out with **five users** who were not involved in the development process. They were asked to complete the following tasks without guidance:
 
 | Task | Completed without help? | Feedback |
 |------|------------------------|----------|
@@ -2333,29 +2517,29 @@ Testing was carried out with **5 users** outside the development process. They w
 **Key findings:**
 
 - Most users were able to navigate the website and complete the main tasks without assistance.
-- A few UX issues were raised such as the button on the ladnign page being too low on the page.
+- A few UX issues were raised, such as the button on the landing page being positioned too low.
 - The account creation process was considered straightforward.
-- The destination search function was generally easy to understand, although felt more information on the destinations could be provided .
-- The trip-building feature was well received, but the adding activity in the itinerary builder could be easier to understand. 
-- Overall, the testing suggested that the website was easy to use, with some small improvements needed to make navigation and saving attractions in itinerary builder clearer.
+- The destination search function was generally easy to understand, although some users felt that more information about destinations could be provided.
+- The trip-building feature was well received, but adding activities in the itinerary builder could be made easier to understand.
+- Overall, the testing suggested that the website was easy to use, with some small improvements needed to make navigation and saving attractions in the itinerary builder clearer.
 
-#### Bugs Found and Fixed
+### Bugs Found and Fixed
 
 | Bug                                                                                                                                    | Page               | Browser | Fix                                                                                                                 |
 |----------------------------------------------------------------------------------------------------------------------------------------|--------------------|---------|---------------------------------------------------------------------------------------------------------------------|
-| Continent filter reloaded the page on every arrow key press, breaking keyboard navigation                                              | Destinations       | All     | Replaced the change listener with a click listener plus an Enter keydown handle                                     |
-| original email backend with smtp blocked by render(hosting site)                                                                       | contact/signup     | All     | Replaced with django anymail and Brevo                                                                              |
-| original css tag {% vite_asset_url 'assets/styles/style.css %} only worked locally as <br>was being loaded as a js file when deployed  | All                | All     | replaced with <link rel="stylesheet" href="{% vite_asset_url 'assets/styles/style.css'%} which <br>fixed the issue. |
-| form and if else statement wrong way round causing logout to issue refund                                                              | profile            | All     | move form element inside the conditional statement so it acts as intended                                           |
-| Map console warnings from missing numeric data in road shield layers                                                                   | Itinerarybuilder   | All     | Switched to the Positron style and removed the shield layers with `transformStyle                                   |
-| Raw dates and budget                                                                                                                   | ItineraryBuilder   | All     | Used the date filter and added £                                                                                |
-| Card images not filling their 4:3 frame                                                                                                | Destination detail | All     | Added w-full h-full object-cover to the saved destinations and detail images                                        |
-| Trip builder wizard form invalid HTML because of empty action=""                                                                       | Trip builder       | All     | Removed the empty attribute so the form posts to the current URL                                                    |
-| Destination detail card missing its shadow and max width because of a missing space between the class names                            | destination detail | All     | Added space to the class names                                                                                      |
+| Continent filter reloaded the page whenever an arrow key was pressed, breaking keyboard navigation                                              | Destinations       | All     | Replaced the change listener with a click listener plus an Enter keydown handler                                     |
+| Original email setup using SMTP was blocked by Render, the hosting provider.                                                                       | Contact/Sign up    | All     | Replaced it with django-anymail and Brevo.                                                                              |
+| The original CSS tag `{% vite_asset_url 'assets/styles/style.css' %}` only worked locally, as the file was loaded as JavaScript when deployed | All | All | Replaced it with `<link rel="stylesheet" href="{% vite_asset_url 'assets/styles/style.css' %}">`, which fixed the issue. |
+| The form and conditional statement were in the wrong order, causing the logout action to trigger a refund.                                                              | Profile            | All     | Moved the form element inside the conditional statement so that it behaves as intended.                                           |
+| Map console warnings from missing numeric data in road shield layers                                                                   | Itinerary Builder   | All     | Switched to the Positron style and removed the shield layers with `transformStyle`.                                   |
+| Dates and budget were displayed in their raw formats.                                                                                                                   | Itinerary Builder  | All     | Used Django's date filter and added the pound symbol.                                                                                |
+| Card images not filling their 4:3 frame                                                                                                | Destination detail | All     | Added `w-full h-full object-cover` to the saved destinations and detail images.                                        |
+| The trip-builder form contained an empty `action` attribute, resulting in invalid HTML.                                                                       | Trip builder       | All     | Removed the empty attribute so that the form submits to the current URL.                                                    |
+| Destination detail card missing its shadow and max width because of a missing space between the class names                            | Destination detail | All     | Added space to the class names                                                                                      |
 
-#### Known Issues and Future Improvements
+### Known Issues and Future Improvements
 
-##### Admin Theme Styling
+#### Admin Theme Styling
 
 When accessing the Django admin area as a superuser, the custom theme colours do not always apply immediately. In some instances, toggling the theme is required before the correct colours are displayed.
 
@@ -2363,7 +2547,7 @@ This issue is currently limited to the superuser experience within the admin are
 
 I intend to investigate and resolve this in a future update, but prioritised the functionality and user experience of the main application during the initial development and deployment.
 
-##### Destination and Attraction Data
+#### Destination and Attraction Data
 
 The database currently contains more information and records for destinations and attractions than are displayed within the application. For the initial deployment, I deliberately limited the amount of available content rather than making all of the stored information immediately accessible.
 
@@ -2373,147 +2557,292 @@ By introducing the content progressively, I can maintain a more manageable selec
 
 The intention is to gradually introduce more destinations and attractions in future updates, increasing the variety of available travel options without compromising the usability of the application. This approach also allows the content to grow alongside the project, rather than overwhelming users with a large amount of information during their first experience of the site.
 
+As the application develops, the existing database provides a foundation for this expansion, allowing additional destinations and attractions to be made available without requiring the underlying data structure to be redesigned.
+
 [Back to top](#plot-my-path)
 
-### Deployment
+## Local Development and Deployment
 
-This project is a Django application with React components built using Vite. Rather than using React for the entire frontend, React is used to provide interactive features within selected Django templates. This approach is sometimes referred to as a **React islands architecture**.
+### Local Development
 
-The project was deployed using [Render](https://render.com/). The included Dockerfile handles the production build and application startup. It builds the frontend assets, installs the Python dependencies and, when the application starts, runs database migrations, collects static files and starts the Django application using Gunicorn.
+This section explains how to set up and run Plot My Path in a local development environment. The application uses Django as its backend framework, with React components integrated into selected Django templates. Vite is used to manage and build the frontend assets, while PostgreSQL is used as the relational database.
 
-The following instructions describe the deployment setup used for this project. The exact configuration may vary depending on your hosting provider.
+#### Prerequisites
 
-#### 1. Connect the GitHub repository
+Before setting up the project, the following software and tools are required:
 
-Create a new web service on your chosen hosting platform and connect it to your GitHub repository.
+- **Python:** version 3.13.
+- **Node.js and npm:** version 24. Required to install dependencies and run the Vite development server.
+- **Git:** Required to clone the project repository.
+- **PostgreSQL:** Required for the application's database. The project uses Neon PostgreSQL, although a separate local PostgreSQL database can also be configured.
 
-The repository can be cloned locally using:
+#### Cloning the Repository
 
+The project source code is hosted on GitHub. To download a local copy, open a terminal and run:
+
+```bash
 git clone https://github.com/devildex91/plot_my_path.git
+```
+
+Move into the project directory:
+
+```bash
 cd plot_my_path
+```
 
+#### Setting Up the Python Environment
 
-Configure the hosting service to use the included Dockerfile to build and run the application.
+Create a virtual environment to keep the project's Python dependencies separate from other Python installations:
 
-#### 2. Configure the deployment environment
+```bash
+python -m venv .venv
+```
 
-Add the required environment variables through your hosting platform's environment settings.
+Activate the virtual environment.
 
-For local development, these are stored in a .env file in the project root. For production, add them directly through your hosting provider rather than uploading your .env file or committing credentials to GitHub.
+**Windows:**
 
-| Environment variable | Description |
+```bash
+.venv\Scripts\activate
+```
+
+**macOS and Linux:**
+
+```bash
+source .venv/bin/activate
+```
+
+Install the Python dependencies listed in `requirements.txt`:
+
+```bash
+pip install -r requirements.txt
+```
+
+#### Installing Frontend Dependencies
+
+Plot My Path uses React and Vite for selected frontend components. Install the required Node.js dependencies from the project directory:
+
+```bash
+npm install
+```
+
+This installs the packages specified in `package.json`.
+
+#### Environment Variables
+
+The application uses environment variables to manage configuration and sensitive credentials. For local development, create a file named `.env` in the project's root directory.
+
+The following variables are used by the application:
+
+| Variable | Purpose |
 |---|---|
-| `DEBUG` | Set to False in production. |
-| `DJANGO_SECRET_KEY` | A secure, randomly generated Django secret key. |
-| `ALLOWED_HOSTS` | Your deployed domain name or hostname. |
-| `CSRF_TRUSTED_ORIGINS` | The full HTTPS origin of your deployed website. |
-| `DATABASE_URL` | The connection URL for your production database. |
-| `GOOGLE_KEY` | Google OAuth client secret. |
-| `CLOUDINARY_URL` | Cloudinary credentials used for media storage. |
-| `WEATHER_API_KEY` | Visual Crossing API key. |
-| `STRIPE_SECRET_KEY` | Your live Stripe secret key. |
-| `STRIPE_PUBLISHABLE_KEY` | Your live Stripe publishable key. |
-| `STRIPE_PREMIUM_PRICE_ID` | The Stripe price ID used for the premium subscription. |
-| `STRIPE_WEBHOOK_SECRET` | The signing secret for your production Stripe webhook. |
-| `BREVO_API_KEY` | Brevo API key for sending emails. |
-| `DEFAULT_FROM_EMAIL` | The email address used as the default sender. |
-| `CONTACT_EMAIL` | The email address used for contact enquiries. |
+| `DEBUG` | Controls whether Django debug mode is enabled. |
+| `DJANGO_SECRET_KEY` | Provides Django's secret key for security-related functionality. |
+| `ALLOWED_HOSTS` | Defines the hosts permitted to serve the application. |
+| `CSRF_TRUSTED_ORIGINS` | Defines trusted origins for Django CSRF protection. |
+| `DATABASE_URL` | Provides the connection details for the PostgreSQL database. |
+| `GOOGLE_KEY` | Provides the credentials required for Google authentication. |
+| `CLOUDINARY_URL` | Connects the application to Cloudinary for image storage. |
+| `WEATHER_API_KEY` | Provides access to the Visual Crossing weather API. |
+| `STRIPE_SECRET_KEY` | Provides the secret key used for Stripe payment operations. |
+| `STRIPE_PUBLISHABLE_KEY` | Provides the publishable key used by Stripe. |
+| `STRIPE_PREMIUM_PRICE_ID` | Identifies the relevant Stripe price configuration. |
+| `STRIPE_WEBHOOK_SECRET` | Verifies incoming Stripe webhook requests. |
+| `BREVO_API_KEY` | Provides access to Brevo for email functionality. |
+| `DEFAULT_FROM_EMAIL` | Defines the default sender address for application emails. |
+| `CONTACT_EMAIL` | Defines the contact email address used by the application. |
 
-A Django secret key can be generated using:
+The values must be obtained from the relevant service accounts and configured for the local environment.
 
+The `DATABASE_URL` variable must point to a PostgreSQL database that the local application can access. This can be the project's Neon database or a separately configured local PostgreSQL database.
 
-python -c "from django.core.management.utils import get_random_secret_key as g; print(g())"
+For local development, the Django configuration should use appropriate local settings, including `DEBUG=True` and the local development hostname in `ALLOWED_HOSTS`. Production credentials and settings should remain separate.
 
+#### Preparing the Database
 
-Use the correct variable names expected by the Django settings. Keep all secret values private and use production credentials for live services.
+Once the environment variables have been configured, apply the Django database migrations:
 
-#### 3. Configure the production database
-
-Set DATABASE_URL to the connection string for your production database. This project used Neon for its PostgreSQL database.
-
-Django migrations need to be applied to create or update the database tables. The command used to apply migrations is:
-
-
+```bash
 python manage.py migrate
+```
 
+This creates or updates the database tables in accordance with the project's Django models and migrations.
 
-The included Dockerfile runs migrations when the application starts, so this is handled automatically during deployment.
+To create an administrator account for accessing the Django administration interface, run:
 
-If you need to create a superuser for the Django admin area, run:
-
-
+```bash
 python manage.py createsuperuser
+```
 
+Follow the prompts to configure the account.
 
-Follow the terminal instructions to create the administrator account. This command should be run against the production database if you want the account to be available on your deployed application.
+#### Running the Application Locally
 
-#### 4. Build and serve the frontend
+The Django backend and Vite frontend development server are run separately during development.
 
-Vite is used to bundle the React components and their associated frontend assets for production.
+First, start the Django development server:
 
-The production frontend build can be generated using:
+```bash
+python manage.py runserver
+```
 
+Then, open a second terminal in the project directory, activate the Python virtual environment if necessary, and start the Vite development server:
 
+```bash
+npm run dev
+```
+
+Keeping both processes running allows Django to handle the backend functionality while Vite manages the frontend development assets.
+
+The application can then be accessed using the local address displayed by Django, normally:
+
+```text
+http://127.0.0.1:8000/
+```
+
+The Django administration interface is available at:
+
+```text
+http://127.0.0.1:8000/admin/
+```
+
+When development work is complete, both development servers can be stopped using `Ctrl + C` in their respective terminals.
+
+---
+
+### Production Deployment
+
+Plot My Path is deployed using Render, with the source code maintained in a GitHub repository. The application uses a Dockerfile to prepare the production environment, install dependencies, build the frontend assets, apply database migrations and collect static files before starting the Django application.
+
+The production database is hosted using Neon PostgreSQL. Cloudinary is used for image storage, while external services provide authentication, weather information, payment processing and email functionality.
+
+#### Deployment Architecture
+
+The production deployment uses the following services:
+
+- **GitHub:** Stores the application source code and provides the repository used for deployment.
+- **Render:** Hosts the Django application and runs the production deployment.
+- **Neon:** Provides the PostgreSQL database.
+- **Cloudinary:** Stores and serves uploaded images.
+- **Google OAuth:** Provides Google authentication.
+- **Visual Crossing:** Supplies weather information.
+- **Stripe:** Handles payment processing.
+- **Brevo:** Provides email functionality.
+
+#### Connecting the GitHub Repository
+
+The project repository is available at:
+
+```text
+https://github.com/devildex91/plot_my_path
+```
+
+The repository is connected to Render, allowing the application to be deployed from its source code. When a new deployment is triggered, Render retrieves the latest version of the repository and uses the project's Dockerfile to build the application.
+
+The repository can also be cloned locally using:
+
+```bash
+git clone https://github.com/devildex91/plot_my_path.git
+```
+
+#### Configuring Production Environment Variables
+
+The production environment variables are configured in the Render dashboard. They are not stored in the repository or uploaded as a `.env` file.
+
+The deployed application uses the same configuration variables listed in the local development section. Their production values must be obtained from the relevant service accounts and configured securely in Render. In particular:
+
+- Set `DEBUG=False`.
+- Set `DJANGO_SECRET_KEY` to a secure production-only secret.
+- Set `ALLOWED_HOSTS` and `CSRF_TRUSTED_ORIGINS` to the deployed application's domain.
+- Set `DATABASE_URL` to the Neon PostgreSQL connection string.
+- Add the production credentials for Google OAuth, Cloudinary, Visual Crossing, Stripe and Brevo.
+- Use the production Stripe webhook signing secret for `STRIPE_WEBHOOK_SECRET`.
+
+A new Django secret key can be generated with:
+
+```bash
+python -c "from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())"
+```
+
+Never commit real credentials or secret values to GitHub.
+
+#### Database Configuration
+
+The production database is hosted by Neon using PostgreSQL. Render connects to it through the `DATABASE_URL` environment variable.
+
+Database migrations are applied as part of the Docker deployment process to keep the database schema in step with the Django models. If migrations need to be run manually, the command is:
+
+```bash
+python manage.py migrate
+```
+
+An administrator account can be created with:
+
+```bash
+python manage.py createsuperuser
+```
+
+#### Building the Frontend and Collecting Static Files
+
+The Dockerfile installs the Node.js dependencies and builds the React components and frontend assets using Vite. The equivalent commands are:
+
+```bash
 npm install
 npm run build
+```
 
+Django's static files are collected using:
 
-The included Dockerfile performs the frontend build as part of the deployment process, so these commands do not normally need to be run manually on the hosting server.
-
-Unlike local development, the production application does not rely on running the Vite development server with `npm run dev`. Instead, Vite builds the React islands into static assets which are served as part of the Django application.
-
-#### 5. Collect static files and start the application
-
-Django's static files need to be collected for production. This is done using:
-
-
+```bash
 python manage.py collectstatic --noinput
+```
 
+The Dockerfile runs the required build and preparation steps during deployment. The production application uses the generated assets; it does not run the Vite development server.
 
-The application is then served using Gunicorn, rather than Django's development server.
+#### Starting the Application
 
-The included Dockerfile handles collecting static files and starting Gunicorn when the container starts. These steps are therefore part of the automated deployment process.
+Gunicorn is used as the production WSGI server to run Django. The Dockerfile starts the application using the configured Gunicorn command, allowing Render to serve the deployed site.
 
-#### 6. Configure third-party services
+#### Configuring Third-Party Services
 
-Some application features depend on external services, so their production settings need to be updated before testing the deployed website.
+The following external services also require production configuration:
 
-- **Google OAuth:** Add the production domain and callback URL to the Google OAuth configuration. The callback URL follows the format `/accounts/google/login/callback/`.
-- **Stripe:** Configure the production webhook endpoint in Stripe and add its signing secret to the environment variables. Use live API keys for the production application.
-- **Cloudinary:** Ensure the production Cloudinary credentials are configured so uploaded media can be stored correctly.
-- **Visual Crossing:** Add the production API key to enable weather information.
-- **Brevo:** Configure the production API key and sender email address to enable email functionality.
+- **Google OAuth:** Add the deployed site's callback URL to the Google OAuth configuration:
+  `/accounts/google/login/callback/`
+- **Stripe:** Configure the production API keys, price ID and webhook endpoint. Store the webhook signing secret in `STRIPE_WEBHOOK_SECRET`.
+- **Cloudinary:** Configure `CLOUDINARY_URL` to connect the application to image storage.
+- **Visual Crossing:** Configure `WEATHER_API_KEY` to enable weather forecasts.
+- **Brevo:** Configure `BREVO_API_KEY`, `DEFAULT_FROM_EMAIL` and `CONTACT_EMAIL` for email functionality.
 
-#### 7. Check the deployed application
+The credentials and callback/webhook URLs must correspond to the production environment.
 
-Once deployment has completed, visit the production URL and check that the main application features are working correctly.
+#### Post-Deployment Checks
 
-I recommend checking the following:
+After deployment, check that the application and its integrations are working as expected:
 
-- The homepage and Django templates load correctly.
-- The React components mount correctly within their respective Django template elements.
-- Vite-built JavaScript and CSS assets load without errors.
-- User registration, login and Google OAuth authentication work.
-- Database content and itinerary functionality are available.
-- Uploaded images load correctly through Cloudinary.
-- Weather information displays correctly.
-- Email functionality works.
-- Stripe checkout and webhook functionality work as expected.
-- The Django admin area is accessible.
-
-Check the deployment logs if any errors occur during the build or application startup.
+- Confirm that the deployed website loads successfully.
+- Test registration, login and Google authentication.
+- Confirm that the application connects to the Neon PostgreSQL database and displays its records correctly.
+- Test the main destination, trip-planning and itinerary features.
+- Confirm that images load through Cloudinary.
+- Check that weather information is retrieved successfully.
+- Test the Stripe payment process and confirm that webhook events are received.
+- Check that email functionality works through Brevo.
+- Confirm that static files and the Vite-built frontend assets load correctly.
+- Check that debug mode is disabled and that sensitive credentials are not exposed.
 
 [Back to top](#plot-my-path)
-### Credits
+
+## Credits
 ---
 
-[back to top](#plot-my-path)
+[Back to top](#plot-my-path)
 
-#### Content, Media, Code and Acknowledgements
+### Content, Media, Code and Acknowledgements
 
 ---
 
-##### AI and Learning Resources
+#### AI and Learning Resources
 
 I used AI tools as a learning aid throughout the development of this project. AI helped me understand and apply coding best practices, as well as explore different approaches to implementing features.
 
@@ -2521,7 +2850,7 @@ Rather than relying on AI to complete the work for me, I used it to explain conc
 
 AI was therefore used as a supportive learning tool, helping me build my confidence, improve my problem-solving skills and make more informed development decisions.
 
-##### Documentation and Tutorials
+#### Documentation and Tutorials
 
 When learning about the different features of **django-allauth** and **allauth UI**, I used the official documentation alongside practical examples to understand how the available features worked and how best to implement them within my project.
 
@@ -2529,4 +2858,4 @@ The tutorials and explanations provided by **BugBytes on YouTube** were also par
 
 Throughout development, I referred to the official documentation for the different technologies and libraries used in the project. This helped me understand their functionality, explore available features and implement them appropriately.
 
-[back to top](#plot-my-path)
+[Back to top](#plot-my-path)

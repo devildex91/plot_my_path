@@ -65,9 +65,7 @@ class CreateTripView(LoginRequiredMixin, SessionWizardView):
         destination_form = form_list[1]
         details_form = form_list[2]
 
-        preference, created = TravelPreference.objects.get_or_create(
-            user=self.request.user
-        )
+        preference, _ = TravelPreference.objects.get_or_create(user=self.request.user)
 
         for field, value in preference_form.cleaned_data.items():
             setattr(preference, field, value)

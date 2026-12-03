@@ -204,7 +204,7 @@ const setupGoBackButton = () => {
             if (window.history.length > 1) {
                 window.history.back();
             } else {
-                window.location.href = "/home/";
+                window.location.href = "/";
             }
         });
     });

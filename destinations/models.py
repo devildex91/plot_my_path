@@ -53,7 +53,7 @@ class Destination(models.Model):
 
     objects = DestinationManager()
 
-    # allows me to treat images like a database field when calling without storing image in db
+    # Generate Cloudinary URLs instead of storing image files in the database.
 
     @property
     def get_image_url(self):

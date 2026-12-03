@@ -7,8 +7,6 @@ from django.db import models
 
 from destinations.models import Destination
 
-# Create your models here.
-
 
 class TravelPreference(models.Model):
     """Store the travel style and interests used to personalize trips."""
