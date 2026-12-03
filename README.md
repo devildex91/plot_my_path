@@ -1091,6 +1091,8 @@ All done! ✨ 🍰 ✨
 54 files would be left unchanged.
 ```
 
+All code also linted with RUFF within VScode which also showed no errors or problems. 
+
 [Back to top](#plot-my-path)
 
 ### JSX Testing
