@@ -220,7 +220,7 @@ Acceptance criteria are listed beneath each user story.
 
 Plot My Path is a mobile-first travel planning app. Its interface helps users discover destinations, create trips, organise activities and make decisions while travelling.
 
-The design uses a clean, modern style with rounded cards, generous spacing, clear typography, imagery and a purple and blue colours for the light theme and black and orange for the dark theme scheme. These choices make the app feel approachable and easy to navigate while providing customisable options, while keeping travel information the main focus.
+The design uses a clean, modern style with rounded cards, generous spacing, clear typography, imagery and using whites and blues  for the light theme with black and orange for the dark theme scheme. These choices make the app feel approachable and easy to navigate while providing customisable options, while keeping travel information the main focus.
 
 The layout adapts progressively to larger screens rather than creating separate mobile, tablet and desktop experiences. On small screens, information is prioritised and shown one step at a time. On larger screens, related information can appear side by side, making better use of the space.
 
@@ -2553,11 +2553,11 @@ I intend to investigate and resolve this in a future update, but prioritised the
 
 The database currently contains more information and records for destinations and attractions than are displayed within the application. For the initial deployment, I deliberately limited the amount of available content rather than making all of the stored information immediately accessible.
 
-This was a considered decision to help manage the amount of information presented to users. Displaying too many destinations and attractions from the outset could make browsing more overwhelming, particularly for users who are still exploring their options or deciding where they would like to travel.
+This was a considered decision to help manage the amount of information presented to users. Displaying too much informati0on from the outset could make browsing more overwhelming, particularly for users who are still exploring their options or deciding where they would like to travel.
 
 By introducing the content progressively, I can maintain a more manageable selection while allowing the database to expand over time. This also provides an opportunity to review and improve the quality, consistency and relevance of the information before making additional records available.
 
-The intention is to gradually introduce more destinations and attractions in future updates, increasing the variety of available travel options without compromising the usability of the application. This approach also allows the content to grow alongside the project, rather than overwhelming users with a large amount of information during their first experience of the site.
+The intention is to gradually introduce more destinations, attractions and information on these in future updates, increasing the variety of available travel options as well as the information about them without compromising the usability of the application. This approach also allows the content to grow alongside the project, rather than overwhelming users with a large amount of information during their first experience of the site.
 
 As the application develops, the existing database provides a foundation for this expansion, allowing additional destinations and attractions to be made available without requiring the underlying data structure to be redesigned.
 
