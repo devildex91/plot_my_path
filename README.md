@@ -2848,7 +2848,7 @@ After deployment, check that the application and its integrations are working as
 
 I used AI tools as a learning aid throughout the development of this project. AI helped me understand and apply coding best practices, as well as explore different approaches to implementing features.
 
-Rather than relying on AI to complete the work for me, I used it to explain concepts, provide examples and help me understand unfamiliar areas of development. I used these examples as an opportunity to develop my own understanding of the technologies involved and apply that knowledge when building my project.
+ AI was used to explain concepts, provide examples and help me understand unfamiliar areas of development. I used these examples as an opportunity to develop my own understanding of the technologies involved and apply that knowledge when building my project.
 
 AI was therefore used as a supportive learning tool, helping me build my confidence, improve my problem-solving skills and make more informed development decisions.
 
@@ -2859,5 +2859,11 @@ When learning about the different features of **django-allauth** and **allauth U
 The tutorials and explanations provided by **BugBytes on YouTube** were also particularly helpful in developing my understanding of django-allauth and allauth UI, allowing me to make better use of the technologies I had chosen.
 
 Throughout development, I referred to the official documentation for the different technologies and libraries used in the project. This helped me understand their functionality, explore available features and implement them appropriately.
+
+#### Acknowledgements
+- **Pexels/Unsplash** - Images used in the project were sourced from Pexels and Unsplash.
+- **fontawesome** - All icons used in the project were sourced from fontawesome.
+- **openfreemap.org**- Maps were sourced from topenfreemaps
+- ****
 
 [Back to top](#plot-my-path)
