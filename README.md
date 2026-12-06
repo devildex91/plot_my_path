@@ -95,7 +95,7 @@ The user goals are:
 ### User Stories
 ---
 
-Acceptance criteria are listed beneath each user story.
+Acceptance criteria are listed beneath each user story or [click here](https://github.com/users/devildex91/projects/10/) to view the project board.
 
 **Accounts and onboarding**
 
